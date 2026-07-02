@@ -1,4 +1,3 @@
-# ufc-fighter-analytics-dashboard
 # UFC Fighter Analytics Dashboard
 
 ## Overview
