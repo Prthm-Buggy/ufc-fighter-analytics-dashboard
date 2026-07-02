@@ -1,0 +1,4774 @@
+event_id,event_date,weight_class
+EVT0001,"December 13, 2025",Flyweight
+EVT0002,"December 13, 2025",Featherweight
+EVT0003,"December 13, 2025",Middleweight
+EVT0004,"December 13, 2025",Heavyweight
+EVT0005,"December 13, 2025",Catch Weight
+EVT0006,"December 13, 2025",Welterweight
+EVT0007,"December 13, 2025",Women's Bantamweight
+EVT0008,"December 13, 2025",Women's Flyweight
+EVT0009,"December 06, 2025",Bantamweight
+EVT0010,"December 06, 2025",Flyweight
+EVT0011,"December 06, 2025",Light Heavyweight
+EVT0012,"December 06, 2025",Lightweight
+EVT0013,"December 06, 2025",Women's Flyweight
+EVT0014,"December 06, 2025",Middleweight
+EVT0015,"December 06, 2025",Featherweight
+EVT0016,"November 22, 2025",Lightweight
+EVT0017,"November 22, 2025",Welterweight
+EVT0018,"November 22, 2025",Light Heavyweight
+EVT0019,"November 22, 2025",Heavyweight
+EVT0020,"November 22, 2025",Flyweight
+EVT0021,"November 22, 2025",Featherweight
+EVT0022,"November 22, 2025",Bantamweight
+EVT0023,"November 22, 2025",Middleweight
+EVT0024,"November 15, 2025",Welterweight
+EVT0025,"November 15, 2025",Women's Flyweight
+EVT0026,"November 15, 2025",Lightweight
+EVT0027,"November 15, 2025",Middleweight
+EVT0028,"November 15, 2025",Featherweight
+EVT0029,"November 15, 2025",Women's Strawweight
+EVT0030,"November 08, 2025",Welterweight
+EVT0031,"November 08, 2025",Flyweight
+EVT0032,"November 08, 2025",Lightweight
+EVT0033,"November 08, 2025",Middleweight
+EVT0034,"November 08, 2025",Featherweight
+EVT0035,"November 08, 2025",Bantamweight
+EVT0036,"November 08, 2025",Women's Bantamweight
+EVT0037,"November 08, 2025",Heavyweight
+EVT0038,"November 08, 2025",Women's Strawweight
+EVT0039,"November 08, 2025",Catch Weight
+EVT0040,"November 01, 2025",Featherweight
+EVT0041,"November 01, 2025",Heavyweight
+EVT0042,"November 01, 2025",Welterweight
+EVT0043,"November 01, 2025",Catch Weight
+EVT0044,"November 01, 2025",Light Heavyweight
+EVT0045,"November 01, 2025",Bantamweight
+EVT0046,"November 01, 2025",Middleweight
+EVT0047,"November 01, 2025",Women's Bantamweight
+EVT0048,"November 01, 2025",Women's Strawweight
+EVT0049,"October 25, 2025",Heavyweight
+EVT0050,"October 25, 2025",Women's Strawweight
+EVT0051,"October 25, 2025",Bantamweight
+EVT0052,"October 25, 2025",Light Heavyweight
+EVT0053,"October 25, 2025",Lightweight
+EVT0054,"October 25, 2025",Middleweight
+EVT0055,"October 25, 2025",Featherweight
+EVT0056,"October 25, 2025",Flyweight
+EVT0057,"October 18, 2025",Middleweight
+EVT0058,"October 18, 2025",Welterweight
+EVT0059,"October 18, 2025",Bantamweight
+EVT0060,"October 18, 2025",Women's Flyweight
+EVT0061,"October 18, 2025",Lightweight
+EVT0062,"October 18, 2025",Flyweight
+EVT0063,"October 18, 2025",Women's Strawweight
+EVT0064,"October 18, 2025",Women's Bantamweight
+EVT0065,"October 11, 2025",Lightweight
+EVT0066,"October 11, 2025",Bantamweight
+EVT0067,"October 11, 2025",Welterweight
+EVT0068,"October 11, 2025",Heavyweight
+EVT0069,"October 11, 2025",Featherweight
+EVT0070,"October 11, 2025",Flyweight
+EVT0071,"October 11, 2025",Women's Bantamweight
+EVT0072,"October 11, 2025",Women's Strawweight
+EVT0073,"October 04, 2025",Light Heavyweight
+EVT0074,"October 04, 2025",Bantamweight
+EVT0075,"October 04, 2025",Featherweight
+EVT0076,"October 04, 2025",Middleweight
+EVT0077,"October 04, 2025",Catch Weight
+EVT0078,"October 04, 2025",Welterweight
+EVT0079,"October 04, 2025",Women's Bantamweight
+EVT0080,"October 04, 2025",Women's Flyweight
+EVT0081,"September 27, 2025",Light Heavyweight
+EVT0082,"September 27, 2025",Featherweight
+EVT0083,"September 27, 2025",Welterweight
+EVT0084,"September 27, 2025",Lightweight
+EVT0085,"September 27, 2025",Middleweight
+EVT0086,"September 27, 2025",Bantamweight
+EVT0087,"September 27, 2025",Women's Bantamweight
+EVT0088,"September 27, 2025",Heavyweight
+EVT0089,"September 27, 2025",Women's Strawweight
+EVT0090,"September 13, 2025",Featherweight
+EVT0091,"September 13, 2025",Bantamweight
+EVT0092,"September 13, 2025",Lightweight
+EVT0093,"September 13, 2025",Middleweight
+EVT0094,"September 13, 2025",Women's Strawweight
+EVT0095,"September 13, 2025",Flyweight
+EVT0096,"September 13, 2025",Women's Bantamweight
+EVT0097,"September 13, 2025",Welterweight
+EVT0098,"September 06, 2025",Middleweight
+EVT0099,"September 06, 2025",Lightweight
+EVT0100,"September 06, 2025",Light Heavyweight
+EVT0101,"September 06, 2025",Welterweight
+EVT0102,"September 06, 2025",Featherweight
+EVT0103,"September 06, 2025",Heavyweight
+EVT0104,"September 06, 2025",Women's Strawweight
+EVT0105,"August 23, 2025",Light Heavyweight
+EVT0106,"August 23, 2025",Catch Weight
+EVT0107,"August 23, 2025",Heavyweight
+EVT0108,"August 23, 2025",Flyweight
+EVT0109,"August 23, 2025",Welterweight
+EVT0110,"August 23, 2025",Lightweight
+EVT0111,"August 23, 2025",Middleweight
+EVT0112,"August 23, 2025",Featherweight
+EVT0113,"August 23, 2025",Bantamweight
+EVT0114,"August 16, 2025",Middleweight
+EVT0115,"August 16, 2025",Featherweight
+EVT0116,"August 16, 2025",Welterweight
+EVT0117,"August 16, 2025",Flyweight
+EVT0118,"August 16, 2025",Women's Strawweight
+EVT0119,"August 16, 2025",Lightweight
+EVT0120,"August 16, 2025",Women's Flyweight
+EVT0121,"August 09, 2025",Middleweight
+EVT0122,"August 09, 2025",Bantamweight
+EVT0123,"August 09, 2025",Women's Strawweight
+EVT0124,"August 09, 2025",Featherweight
+EVT0125,"August 09, 2025",Light Heavyweight
+EVT0126,"August 09, 2025",Women's Bantamweight
+EVT0127,"August 09, 2025",Welterweight
+EVT0128,"August 09, 2025",Women's Flyweight
+EVT0129,"August 02, 2025",Flyweight
+EVT0130,"August 02, 2025",Lightweight
+EVT0131,"August 02, 2025",Women's Bantamweight
+EVT0132,"August 02, 2025",Welterweight
+EVT0133,"August 02, 2025",Featherweight
+EVT0134,"August 02, 2025",Bantamweight
+EVT0135,"August 02, 2025",Middleweight
+EVT0136,"August 02, 2025",Women's Strawweight
+EVT0137,"July 26, 2025",Middleweight
+EVT0138,"July 26, 2025",Bantamweight
+EVT0139,"July 26, 2025",Flyweight
+EVT0140,"July 26, 2025",Light Heavyweight
+EVT0141,"July 26, 2025",Welterweight
+EVT0142,"July 26, 2025",Women's Strawweight
+EVT0143,"July 26, 2025",Featherweight
+EVT0144,"July 26, 2025",Heavyweight
+EVT0145,"July 19, 2025",Lightweight
+EVT0146,"July 19, 2025",Middleweight
+EVT0147,"July 19, 2025",Welterweight
+EVT0148,"July 19, 2025",Featherweight
+EVT0149,"July 19, 2025",Bantamweight
+EVT0150,"July 19, 2025",Light Heavyweight
+EVT0151,"July 19, 2025",Heavyweight
+EVT0152,"July 19, 2025",Women's Flyweight
+EVT0153,"July 12, 2025",Heavyweight
+EVT0154,"July 12, 2025",Welterweight
+EVT0155,"July 12, 2025",Featherweight
+EVT0156,"July 12, 2025",Light Heavyweight
+EVT0157,"July 12, 2025",Women's Flyweight
+EVT0158,"July 12, 2025",Lightweight
+EVT0159,"July 12, 2025",Women's Strawweight
+EVT0160,"June 28, 2025",Lightweight
+EVT0161,"June 28, 2025",Flyweight
+EVT0162,"June 28, 2025",Bantamweight
+EVT0163,"June 28, 2025",Middleweight
+EVT0164,"June 28, 2025",Featherweight
+EVT0165,"June 28, 2025",Women's Flyweight
+EVT0166,"June 28, 2025",Welterweight
+EVT0167,"June 28, 2025",Heavyweight
+EVT0168,"June 21, 2025",Light Heavyweight
+EVT0169,"June 21, 2025",Lightweight
+EVT0170,"June 21, 2025",Heavyweight
+EVT0171,"June 21, 2025",Catch Weight
+EVT0172,"June 21, 2025",Featherweight
+EVT0173,"June 21, 2025",Welterweight
+EVT0174,"June 21, 2025",Middleweight
+EVT0175,"June 21, 2025",Women's Bantamweight
+EVT0176,"June 21, 2025",Flyweight
+EVT0177,"June 14, 2025",Welterweight
+EVT0178,"June 14, 2025",Women's Flyweight
+EVT0179,"June 14, 2025",Middleweight
+EVT0180,"June 14, 2025",Bantamweight
+EVT0181,"June 14, 2025",Light Heavyweight
+EVT0182,"June 14, 2025",Flyweight
+EVT0183,"June 07, 2025",Bantamweight
+EVT0184,"June 07, 2025",Women's Bantamweight
+EVT0185,"June 07, 2025",Middleweight
+EVT0186,"June 07, 2025",Welterweight
+EVT0187,"June 07, 2025",Flyweight
+EVT0188,"June 07, 2025",Light Heavyweight
+EVT0189,"June 07, 2025",Heavyweight
+EVT0190,"June 07, 2025",Women's Flyweight
+EVT0191,"June 07, 2025",Featherweight
+EVT0192,"June 07, 2025",Lightweight
+EVT0193,"May 31, 2025",Lightweight
+EVT0194,"May 31, 2025",Welterweight
+EVT0195,"May 31, 2025",Light Heavyweight
+EVT0196,"May 31, 2025",Women's Featherweight
+EVT0197,"May 31, 2025",Middleweight
+EVT0198,"May 31, 2025",Flyweight
+EVT0199,"May 31, 2025",Women's Strawweight
+EVT0200,"May 17, 2025",Welterweight
+EVT0201,"May 17, 2025",Lightweight
+EVT0202,"May 17, 2025",Middleweight
+EVT0203,"May 17, 2025",Featherweight
+EVT0204,"May 17, 2025",Women's Bantamweight
+EVT0205,"May 17, 2025",Women's Strawweight
+EVT0206,"May 17, 2025",Flyweight
+EVT0207,"May 10, 2025",Welterweight
+EVT0208,"May 10, 2025",Women's Flyweight
+EVT0209,"May 10, 2025",Featherweight
+EVT0210,"May 10, 2025",Lightweight
+EVT0211,"May 10, 2025",Light Heavyweight
+EVT0212,"May 10, 2025",Middleweight
+EVT0213,"May 10, 2025",Bantamweight
+EVT0214,"May 03, 2025",Bantamweight
+EVT0215,"May 03, 2025",Middleweight
+EVT0216,"May 03, 2025",Welterweight
+EVT0217,"May 03, 2025",Lightweight
+EVT0218,"May 03, 2025",Women's Bantamweight
+EVT0219,"May 03, 2025",Women's Strawweight
+EVT0220,"May 03, 2025",Heavyweight
+EVT0221,"May 03, 2025",Women's Flyweight
+EVT0222,"April 26, 2025",Welterweight
+EVT0223,"April 26, 2025",Light Heavyweight
+EVT0224,"April 26, 2025",Featherweight
+EVT0225,"April 26, 2025",Middleweight
+EVT0226,"April 26, 2025",Flyweight
+EVT0227,"April 26, 2025",Lightweight
+EVT0228,"April 26, 2025",Bantamweight
+EVT0229,"April 26, 2025",Women's Strawweight
+EVT0230,"April 26, 2025",Women's Bantamweight
+EVT0231,"April 12, 2025",Featherweight
+EVT0232,"April 12, 2025",Lightweight
+EVT0233,"April 12, 2025",Light Heavyweight
+EVT0234,"April 12, 2025",Women's Strawweight
+EVT0235,"April 12, 2025",Middleweight
+EVT0236,"April 12, 2025",Flyweight
+EVT0237,"April 12, 2025",Women's Bantamweight
+EVT0238,"April 05, 2025",Featherweight
+EVT0239,"April 05, 2025",Bantamweight
+EVT0240,"April 05, 2025",Middleweight
+EVT0241,"April 05, 2025",Flyweight
+EVT0242,"April 05, 2025",Women's Flyweight
+EVT0243,"April 05, 2025",Welterweight
+EVT0244,"April 05, 2025",Women's Strawweight
+EVT0245,"April 05, 2025",Heavyweight
+EVT0246,"March 29, 2025",Flyweight
+EVT0247,"March 29, 2025",Lightweight
+EVT0248,"March 29, 2025",Bantamweight
+EVT0249,"March 29, 2025",Middleweight
+EVT0250,"March 29, 2025",Featherweight
+EVT0251,"March 29, 2025",Women's Strawweight
+EVT0252,"March 22, 2025",Welterweight
+EVT0253,"March 22, 2025",Light Heavyweight
+EVT0254,"March 22, 2025",Women's Strawweight
+EVT0255,"March 22, 2025",Lightweight
+EVT0256,"March 22, 2025",Featherweight
+EVT0257,"March 22, 2025",Flyweight
+EVT0258,"March 22, 2025",Heavyweight
+EVT0259,"March 22, 2025",Middleweight
+EVT0260,"March 22, 2025",Bantamweight
+EVT0261,"March 15, 2025",Middleweight
+EVT0262,"March 15, 2025",Welterweight
+EVT0263,"March 15, 2025",Lightweight
+EVT0264,"March 15, 2025",Bantamweight
+EVT0265,"March 15, 2025",Light Heavyweight
+EVT0266,"March 15, 2025",Featherweight
+EVT0267,"March 15, 2025",Heavyweight
+EVT0268,"March 15, 2025",Women's Strawweight
+EVT0269,"March 15, 2025",Flyweight
+EVT0270,"March 15, 2025",Women's Bantamweight
+EVT0271,"March 15, 2025",Women's Flyweight
+EVT0272,"March 08, 2025",Light Heavyweight
+EVT0273,"March 08, 2025",Lightweight
+EVT0274,"March 08, 2025",Women's Strawweight
+EVT0275,"March 08, 2025",Flyweight
+EVT0276,"March 08, 2025",Middleweight
+EVT0277,"March 08, 2025",Welterweight
+EVT0278,"March 08, 2025",Featherweight
+EVT0279,"March 01, 2025",Flyweight
+EVT0280,"March 01, 2025",Middleweight
+EVT0281,"March 01, 2025",Lightweight
+EVT0282,"March 01, 2025",Featherweight
+EVT0283,"March 01, 2025",Welterweight
+EVT0284,"March 01, 2025",Heavyweight
+EVT0285,"March 01, 2025",Women's Flyweight
+EVT0286,"February 22, 2025",Bantamweight
+EVT0287,"February 22, 2025",Middleweight
+EVT0288,"February 22, 2025",Catch Weight
+EVT0289,"February 22, 2025",Featherweight
+EVT0290,"February 22, 2025",Light Heavyweight
+EVT0291,"February 15, 2025",Middleweight
+EVT0292,"February 15, 2025",Featherweight
+EVT0293,"February 15, 2025",Lightweight
+EVT0294,"February 15, 2025",Women's Strawweight
+EVT0295,"February 15, 2025",Flyweight
+EVT0296,"February 15, 2025",Welterweight
+EVT0297,"February 15, 2025",Bantamweight
+EVT0298,"February 15, 2025",Heavyweight
+EVT0299,"February 15, 2025",Women's Bantamweight
+EVT0300,"February 08, 2025",Middleweight
+EVT0301,"February 08, 2025",Women's Strawweight
+EVT0302,"February 08, 2025",Heavyweight
+EVT0303,"February 08, 2025",Light Heavyweight
+EVT0304,"February 08, 2025",Welterweight
+EVT0305,"February 08, 2025",Featherweight
+EVT0306,"February 08, 2025",Lightweight
+EVT0307,"February 08, 2025",Women's Flyweight
+EVT0308,"February 08, 2025",Bantamweight
+EVT0309,"February 01, 2025",Middleweight
+EVT0310,"February 01, 2025",Heavyweight
+EVT0311,"February 01, 2025",Bantamweight
+EVT0312,"February 01, 2025",Lightweight
+EVT0313,"February 01, 2025",Featherweight
+EVT0314,"February 01, 2025",Women's Flyweight
+EVT0315,"January 18, 2025",Lightweight
+EVT0316,"January 18, 2025",Bantamweight
+EVT0317,"January 18, 2025",Light Heavyweight
+EVT0318,"January 18, 2025",Heavyweight
+EVT0319,"January 18, 2025",Middleweight
+EVT0320,"January 18, 2025",Women's Bantamweight
+EVT0321,"January 18, 2025",Flyweight
+EVT0322,"January 11, 2025",Women's Strawweight
+EVT0323,"January 11, 2025",Welterweight
+EVT0324,"January 11, 2025",Middleweight
+EVT0325,"January 11, 2025",Featherweight
+EVT0326,"January 11, 2025",Flyweight
+EVT0327,"January 11, 2025",Lightweight
+EVT0328,"January 11, 2025",Women's Flyweight
+EVT0329,"January 11, 2025",Light Heavyweight
+EVT0330,"December 14, 2024",Welterweight
+EVT0331,"December 14, 2024",Featherweight
+EVT0332,"December 14, 2024",Flyweight
+EVT0333,"December 14, 2024",Light Heavyweight
+EVT0334,"December 14, 2024",Bantamweight
+EVT0335,"December 14, 2024",Lightweight
+EVT0336,"December 14, 2024",Women's Flyweight
+EVT0337,"December 14, 2024",Women's Strawweight
+EVT0338,"December 07, 2024",Flyweight
+EVT0339,"December 07, 2024",Welterweight
+EVT0340,"December 07, 2024",Heavyweight
+EVT0341,"December 07, 2024",Featherweight
+EVT0342,"December 07, 2024",Light Heavyweight
+EVT0343,"December 07, 2024",Catch Weight
+EVT0344,"December 07, 2024",Lightweight
+EVT0345,"November 23, 2024",Bantamweight
+EVT0346,"November 23, 2024",Women's Strawweight
+EVT0347,"November 23, 2024",Welterweight
+EVT0348,"November 23, 2024",Women's Flyweight
+EVT0349,"November 23, 2024",Light Heavyweight
+EVT0350,"November 23, 2024",Flyweight
+EVT0351,"November 23, 2024",Lightweight
+EVT0352,"November 16, 2024",Heavyweight
+EVT0353,"November 16, 2024",Lightweight
+EVT0354,"November 16, 2024",Middleweight
+EVT0355,"November 16, 2024",Women's Flyweight
+EVT0356,"November 16, 2024",Catch Weight
+EVT0357,"November 16, 2024",Bantamweight
+EVT0358,"November 16, 2024",Welterweight
+EVT0359,"November 09, 2024",Welterweight
+EVT0360,"November 09, 2024",Middleweight
+EVT0361,"November 09, 2024",Bantamweight
+EVT0362,"November 09, 2024",Women's Strawweight
+EVT0363,"November 09, 2024",Women's Bantamweight
+EVT0364,"November 02, 2024",Flyweight
+EVT0365,"November 02, 2024",Women's Flyweight
+EVT0366,"November 02, 2024",Light Heavyweight
+EVT0367,"November 02, 2024",Middleweight
+EVT0368,"November 02, 2024",Welterweight
+EVT0369,"November 02, 2024",Bantamweight
+EVT0370,"November 02, 2024",Featherweight
+EVT0371,"November 02, 2024",Heavyweight
+EVT0372,"October 26, 2024",Featherweight
+EVT0373,"October 26, 2024",Middleweight
+EVT0374,"October 26, 2024",Light Heavyweight
+EVT0375,"October 26, 2024",Welterweight
+EVT0376,"October 26, 2024",Catch Weight
+EVT0377,"October 26, 2024",Heavyweight
+EVT0378,"October 19, 2024",Middleweight
+EVT0379,"October 19, 2024",Bantamweight
+EVT0380,"October 19, 2024",Flyweight
+EVT0381,"October 19, 2024",Featherweight
+EVT0382,"October 19, 2024",Women's Bantamweight
+EVT0383,"October 19, 2024",Women's Strawweight
+EVT0384,"October 19, 2024",Heavyweight
+EVT0385,"October 12, 2024",Flyweight
+EVT0386,"October 12, 2024",Middleweight
+EVT0387,"October 12, 2024",Welterweight
+EVT0388,"October 12, 2024",Lightweight
+EVT0389,"October 12, 2024",Featherweight
+EVT0390,"October 12, 2024",Heavyweight
+EVT0391,"October 12, 2024",Women's Strawweight
+EVT0392,"October 12, 2024",Bantamweight
+EVT0393,"October 05, 2024",Light Heavyweight
+EVT0394,"October 05, 2024",Women's Bantamweight
+EVT0395,"October 05, 2024",Bantamweight
+EVT0396,"October 05, 2024",Middleweight
+EVT0397,"October 05, 2024",Welterweight
+EVT0398,"October 05, 2024",Women's Strawweight
+EVT0399,"October 05, 2024",Lightweight
+EVT0400,"September 28, 2024",Lightweight
+EVT0401,"September 28, 2024",Middleweight
+EVT0402,"September 28, 2024",Featherweight
+EVT0403,"September 28, 2024",Welterweight
+EVT0404,"September 28, 2024",Light Heavyweight
+EVT0405,"September 28, 2024",Bantamweight
+EVT0406,"September 28, 2024",Women's Bantamweight
+EVT0407,"September 28, 2024",Flyweight
+EVT0408,"September 14, 2024",Bantamweight
+EVT0409,"September 14, 2024",Women's Flyweight
+EVT0410,"September 14, 2024",Featherweight
+EVT0411,"September 14, 2024",Lightweight
+EVT0412,"September 14, 2024",Flyweight
+EVT0413,"September 14, 2024",Women's Bantamweight
+EVT0414,"September 14, 2024",Women's Strawweight
+EVT0415,"September 07, 2024",Welterweight
+EVT0416,"September 07, 2024",Women's Flyweight
+EVT0417,"September 07, 2024",Featherweight
+EVT0418,"September 07, 2024",Bantamweight
+EVT0419,"September 07, 2024",Lightweight
+EVT0420,"September 07, 2024",Flyweight
+EVT0421,"September 07, 2024",Women's Strawweight
+EVT0422,"September 07, 2024",Middleweight
+EVT0423,"August 24, 2024",Middleweight
+EVT0424,"August 24, 2024",Women's Strawweight
+EVT0425,"August 24, 2024",Featherweight
+EVT0426,"August 24, 2024",Welterweight
+EVT0427,"August 24, 2024",Lightweight
+EVT0428,"August 24, 2024",Women's Bantamweight
+EVT0429,"August 24, 2024",Women's Flyweight
+EVT0430,"August 17, 2024",Middleweight
+EVT0431,"August 17, 2024",Flyweight
+EVT0432,"August 17, 2024",Lightweight
+EVT0433,"August 17, 2024",Heavyweight
+EVT0434,"August 17, 2024",Welterweight
+EVT0435,"August 17, 2024",Featherweight
+EVT0436,"August 17, 2024",Women's Flyweight
+EVT0437,"August 10, 2024",Heavyweight
+EVT0438,"August 10, 2024",Featherweight
+EVT0439,"August 10, 2024",Welterweight
+EVT0440,"August 10, 2024",Bantamweight
+EVT0441,"August 10, 2024",Women's Bantamweight
+EVT0442,"August 10, 2024",Women's Strawweight
+EVT0443,"August 03, 2024",Bantamweight
+EVT0444,"August 03, 2024",Middleweight
+EVT0445,"August 03, 2024",Welterweight
+EVT0446,"August 03, 2024",Women's Strawweight
+EVT0447,"August 03, 2024",Lightweight
+EVT0448,"August 03, 2024",Light Heavyweight
+EVT0449,"August 03, 2024",Heavyweight
+EVT0450,"July 27, 2024",Welterweight
+EVT0451,"July 27, 2024",Heavyweight
+EVT0452,"July 27, 2024",Lightweight
+EVT0453,"July 27, 2024",Middleweight
+EVT0454,"July 27, 2024",Featherweight
+EVT0455,"July 27, 2024",Women's Strawweight
+EVT0456,"July 27, 2024",Bantamweight
+EVT0457,"July 27, 2024",Flyweight
+EVT0458,"July 27, 2024",Light Heavyweight
+EVT0459,"July 20, 2024",Women's Strawweight
+EVT0460,"July 20, 2024",Featherweight
+EVT0461,"July 20, 2024",Lightweight
+EVT0462,"July 20, 2024",Flyweight
+EVT0463,"July 20, 2024",Bantamweight
+EVT0464,"July 20, 2024",Women's Flyweight
+EVT0465,"July 20, 2024",Heavyweight
+EVT0466,"July 13, 2024",Women's Flyweight
+EVT0467,"July 13, 2024",Welterweight
+EVT0468,"July 13, 2024",Lightweight
+EVT0469,"July 13, 2024",Featherweight
+EVT0470,"July 13, 2024",Middleweight
+EVT0471,"July 13, 2024",Flyweight
+EVT0472,"July 13, 2024",Bantamweight
+EVT0473,"June 29, 2024",Light Heavyweight
+EVT0474,"June 29, 2024",Catch Weight
+EVT0475,"June 29, 2024",Women's Bantamweight
+EVT0476,"June 29, 2024",Welterweight
+EVT0477,"June 29, 2024",Middleweight
+EVT0478,"June 29, 2024",Featherweight
+EVT0479,"June 29, 2024",Bantamweight
+EVT0480,"June 29, 2024",Women's Strawweight
+EVT0481,"June 29, 2024",Heavyweight
+EVT0482,"June 29, 2024",Flyweight
+EVT0483,"June 22, 2024",Middleweight
+EVT0484,"June 22, 2024",Heavyweight
+EVT0485,"June 22, 2024",Light Heavyweight
+EVT0486,"June 22, 2024",Lightweight
+EVT0487,"June 22, 2024",Featherweight
+EVT0488,"June 22, 2024",Welterweight
+EVT0489,"June 22, 2024",Bantamweight
+EVT0490,"June 15, 2024",Flyweight
+EVT0491,"June 15, 2024",Bantamweight
+EVT0492,"June 15, 2024",Featherweight
+EVT0493,"June 15, 2024",Welterweight
+EVT0494,"June 15, 2024",Women's Flyweight
+EVT0495,"June 15, 2024",Women's Strawweight
+EVT0496,"June 08, 2024",Middleweight
+EVT0497,"June 08, 2024",Light Heavyweight
+EVT0498,"June 08, 2024",Bantamweight
+EVT0499,"June 08, 2024",Welterweight
+EVT0500,"June 08, 2024",Lightweight
+EVT0501,"June 08, 2024",Women's Flyweight
+EVT0502,"June 08, 2024",Women's Strawweight
+EVT0503,"June 01, 2024",Lightweight
+EVT0504,"June 01, 2024",Middleweight
+EVT0505,"June 01, 2024",Welterweight
+EVT0506,"June 01, 2024",Heavyweight
+EVT0507,"June 01, 2024",Women's Bantamweight
+EVT0508,"June 01, 2024",Flyweight
+EVT0509,"May 18, 2024",Featherweight
+EVT0510,"May 18, 2024",Welterweight
+EVT0511,"May 18, 2024",Bantamweight
+EVT0512,"May 18, 2024",Women's Strawweight
+EVT0513,"May 18, 2024",Lightweight
+EVT0514,"May 18, 2024",Light Heavyweight
+EVT0515,"May 18, 2024",Women's Bantamweight
+EVT0516,"May 18, 2024",Middleweight
+EVT0517,"May 11, 2024",Heavyweight
+EVT0518,"May 11, 2024",Welterweight
+EVT0519,"May 11, 2024",Light Heavyweight
+EVT0520,"May 11, 2024",Lightweight
+EVT0521,"May 11, 2024",Featherweight
+EVT0522,"May 11, 2024",Women's Strawweight
+EVT0523,"May 11, 2024",Flyweight
+EVT0524,"May 11, 2024",Women's Flyweight
+EVT0525,"May 04, 2024",Flyweight
+EVT0526,"May 04, 2024",Bantamweight
+EVT0527,"May 04, 2024",Light Heavyweight
+EVT0528,"May 04, 2024",Middleweight
+EVT0529,"May 04, 2024",Featherweight
+EVT0530,"May 04, 2024",Women's Strawweight
+EVT0531,"May 04, 2024",Lightweight
+EVT0532,"May 04, 2024",Women's Flyweight
+EVT0533,"April 27, 2024",Flyweight
+EVT0534,"April 27, 2024",Light Heavyweight
+EVT0535,"April 27, 2024",Women's Flyweight
+EVT0536,"April 27, 2024",Heavyweight
+EVT0537,"April 27, 2024",Featherweight
+EVT0538,"April 27, 2024",Welterweight
+EVT0539,"April 27, 2024",Bantamweight
+EVT0540,"April 27, 2024",Lightweight
+EVT0541,"April 27, 2024",Women's Strawweight
+EVT0542,"April 13, 2024",Light Heavyweight
+EVT0543,"April 13, 2024",Women's Strawweight
+EVT0544,"April 13, 2024",Lightweight
+EVT0545,"April 13, 2024",Middleweight
+EVT0546,"April 13, 2024",Featherweight
+EVT0547,"April 13, 2024",Women's Bantamweight
+EVT0548,"April 13, 2024",Bantamweight
+EVT0549,"April 06, 2024",Middleweight
+EVT0550,"April 06, 2024",Featherweight
+EVT0551,"April 06, 2024",Lightweight
+EVT0552,"April 06, 2024",Welterweight
+EVT0553,"April 06, 2024",Heavyweight
+EVT0554,"April 06, 2024",Women's Bantamweight
+EVT0555,"April 06, 2024",Bantamweight
+EVT0556,"March 30, 2024",Women's Flyweight
+EVT0557,"March 30, 2024",Welterweight
+EVT0558,"March 30, 2024",Middleweight
+EVT0559,"March 30, 2024",Featherweight
+EVT0560,"March 30, 2024",Women's Strawweight
+EVT0561,"March 30, 2024",Light Heavyweight
+EVT0562,"March 30, 2024",Bantamweight
+EVT0563,"March 23, 2024",Women's Flyweight
+EVT0564,"March 23, 2024",Heavyweight
+EVT0565,"March 23, 2024",Middleweight
+EVT0566,"March 23, 2024",Bantamweight
+EVT0567,"March 23, 2024",Featherweight
+EVT0568,"March 23, 2024",Lightweight
+EVT0569,"March 23, 2024",Women's Bantamweight
+EVT0570,"March 23, 2024",Flyweight
+EVT0571,"March 16, 2024",Heavyweight
+EVT0572,"March 16, 2024",Welterweight
+EVT0573,"March 16, 2024",Light Heavyweight
+EVT0574,"March 16, 2024",Featherweight
+EVT0575,"March 16, 2024",Women's Bantamweight
+EVT0576,"March 16, 2024",Middleweight
+EVT0577,"March 16, 2024",Lightweight
+EVT0578,"March 16, 2024",Flyweight
+EVT0579,"March 16, 2024",Women's Strawweight
+EVT0580,"March 16, 2024",Bantamweight
+EVT0581,"March 09, 2024",Bantamweight
+EVT0582,"March 09, 2024",Lightweight
+EVT0583,"March 09, 2024",Welterweight
+EVT0584,"March 09, 2024",Heavyweight
+EVT0585,"March 09, 2024",Women's Flyweight
+EVT0586,"March 09, 2024",Light Heavyweight
+EVT0587,"March 09, 2024",Middleweight
+EVT0588,"March 09, 2024",Flyweight
+EVT0589,"March 02, 2024",Heavyweight
+EVT0590,"March 02, 2024",Light Heavyweight
+EVT0591,"March 02, 2024",Flyweight
+EVT0592,"March 02, 2024",Bantamweight
+EVT0593,"March 02, 2024",Middleweight
+EVT0594,"March 02, 2024",Lightweight
+EVT0595,"February 24, 2024",Flyweight
+EVT0596,"February 24, 2024",Featherweight
+EVT0597,"February 24, 2024",Lightweight
+EVT0598,"February 24, 2024",Women's Strawweight
+EVT0599,"February 24, 2024",Bantamweight
+EVT0600,"February 17, 2024",Featherweight
+EVT0601,"February 17, 2024",Middleweight
+EVT0602,"February 17, 2024",Welterweight
+EVT0603,"February 17, 2024",Bantamweight
+EVT0604,"February 17, 2024",Women's Strawweight
+EVT0605,"February 17, 2024",Heavyweight
+EVT0606,"February 17, 2024",Light Heavyweight
+EVT0607,"February 17, 2024",Women's Flyweight
+EVT0608,"February 10, 2024",Middleweight
+EVT0609,"February 10, 2024",Featherweight
+EVT0610,"February 10, 2024",Lightweight
+EVT0611,"February 10, 2024",Welterweight
+EVT0612,"February 10, 2024",Women's Strawweight
+EVT0613,"February 10, 2024",Light Heavyweight
+EVT0614,"February 10, 2024",Bantamweight
+EVT0615,"February 03, 2024",Middleweight
+EVT0616,"February 03, 2024",Lightweight
+EVT0617,"February 03, 2024",Welterweight
+EVT0618,"February 03, 2024",Women's Flyweight
+EVT0619,"February 03, 2024",Women's Strawweight
+EVT0620,"February 03, 2024",Flyweight
+EVT0621,"February 03, 2024",Featherweight
+EVT0622,"February 03, 2024",Heavyweight
+EVT0623,"January 20, 2024",Middleweight
+EVT0624,"January 20, 2024",Women's Bantamweight
+EVT0625,"January 20, 2024",Welterweight
+EVT0626,"January 20, 2024",Featherweight
+EVT0627,"January 20, 2024",Bantamweight
+EVT0628,"January 20, 2024",Women's Strawweight
+EVT0629,"January 20, 2024",Flyweight
+EVT0630,"January 13, 2024",Light Heavyweight
+EVT0631,"January 13, 2024",Lightweight
+EVT0632,"January 13, 2024",Bantamweight
+EVT0633,"January 13, 2024",Middleweight
+EVT0634,"January 13, 2024",Heavyweight
+EVT0635,"January 13, 2024",Welterweight
+EVT0636,"January 13, 2024",Featherweight
+EVT0637,"January 13, 2024",Flyweight
+EVT0638,"December 16, 2023",Welterweight
+EVT0639,"December 16, 2023",Flyweight
+EVT0640,"December 16, 2023",Lightweight
+EVT0641,"December 16, 2023",Featherweight
+EVT0642,"December 16, 2023",Light Heavyweight
+EVT0643,"December 16, 2023",Women's Bantamweight
+EVT0644,"December 16, 2023",Bantamweight
+EVT0645,"December 16, 2023",Women's Flyweight
+EVT0646,"December 16, 2023",Heavyweight
+EVT0647,"December 09, 2023",Bantamweight
+EVT0648,"December 09, 2023",Light Heavyweight
+EVT0649,"December 09, 2023",Lightweight
+EVT0650,"December 09, 2023",Middleweight
+EVT0651,"December 09, 2023",Welterweight
+EVT0652,"December 09, 2023",Flyweight
+EVT0653,"December 09, 2023",Women's Bantamweight
+EVT0654,"December 09, 2023",Women's Strawweight
+EVT0655,"December 02, 2023",Lightweight
+EVT0656,"December 02, 2023",Bantamweight
+EVT0657,"December 02, 2023",Welterweight
+EVT0658,"December 02, 2023",Middleweight
+EVT0659,"December 02, 2023",Women's Bantamweight
+EVT0660,"December 02, 2023",Light Heavyweight
+EVT0661,"December 02, 2023",Women's Flyweight
+EVT0662,"November 18, 2023",Middleweight
+EVT0663,"November 18, 2023",Welterweight
+EVT0664,"November 18, 2023",Lightweight
+EVT0665,"November 18, 2023",Bantamweight
+EVT0666,"November 18, 2023",Women's Strawweight
+EVT0667,"November 18, 2023",Featherweight
+EVT0668,"November 18, 2023",Heavyweight
+EVT0669,"November 18, 2023",Women's Bantamweight
+EVT0670,"November 18, 2023",Flyweight
+EVT0671,"November 11, 2023",Light Heavyweight
+EVT0672,"November 11, 2023",Heavyweight
+EVT0673,"November 11, 2023",Women's Strawweight
+EVT0674,"November 11, 2023",Lightweight
+EVT0675,"November 11, 2023",Featherweight
+EVT0676,"November 11, 2023",Flyweight
+EVT0677,"November 11, 2023",Catch Weight
+EVT0678,"November 04, 2023",Heavyweight
+EVT0679,"November 04, 2023",Welterweight
+EVT0680,"November 04, 2023",Middleweight
+EVT0681,"November 04, 2023",Catch Weight
+EVT0682,"November 04, 2023",Light Heavyweight
+EVT0683,"November 04, 2023",Women's Strawweight
+EVT0684,"November 04, 2023",Lightweight
+EVT0685,"October 21, 2023",Lightweight
+EVT0686,"October 21, 2023",Middleweight
+EVT0687,"October 21, 2023",Light Heavyweight
+EVT0688,"October 21, 2023",Bantamweight
+EVT0689,"October 21, 2023",Flyweight
+EVT0690,"October 21, 2023",Featherweight
+EVT0691,"October 21, 2023",Women's Strawweight
+EVT0692,"October 14, 2023",Featherweight
+EVT0693,"October 14, 2023",Women's Flyweight
+EVT0694,"October 14, 2023",Bantamweight
+EVT0695,"October 14, 2023",Middleweight
+EVT0696,"October 14, 2023",Women's Bantamweight
+EVT0697,"October 14, 2023",Lightweight
+EVT0698,"October 14, 2023",Women's Strawweight
+EVT0699,"October 07, 2023",Lightweight
+EVT0700,"October 07, 2023",Middleweight
+EVT0701,"October 07, 2023",Welterweight
+EVT0702,"October 07, 2023",Featherweight
+EVT0703,"October 07, 2023",Women's Strawweight
+EVT0704,"October 07, 2023",Flyweight
+EVT0705,"October 07, 2023",Bantamweight
+EVT0706,"October 07, 2023",Women's Flyweight
+EVT0707,"September 23, 2023",Lightweight
+EVT0708,"September 23, 2023",Featherweight
+EVT0709,"September 23, 2023",Women's Strawweight
+EVT0710,"September 23, 2023",Welterweight
+EVT0711,"September 23, 2023",Bantamweight
+EVT0712,"September 23, 2023",Middleweight
+EVT0713,"September 23, 2023",Heavyweight
+EVT0714,"September 23, 2023",Women's Bantamweight
+EVT0715,"September 16, 2023",Women's Flyweight
+EVT0716,"September 16, 2023",Welterweight
+EVT0717,"September 16, 2023",Bantamweight
+EVT0718,"September 16, 2023",Lightweight
+EVT0719,"September 16, 2023",Featherweight
+EVT0720,"September 16, 2023",Women's Strawweight
+EVT0721,"September 16, 2023",Middleweight
+EVT0722,"September 16, 2023",Flyweight
+EVT0723,"September 09, 2023",Middleweight
+EVT0724,"September 09, 2023",Heavyweight
+EVT0725,"September 09, 2023",Flyweight
+EVT0726,"September 09, 2023",Light Heavyweight
+EVT0727,"September 09, 2023",Featherweight
+EVT0728,"September 09, 2023",Lightweight
+EVT0729,"September 09, 2023",Welterweight
+EVT0730,"September 02, 2023",Heavyweight
+EVT0731,"September 02, 2023",Women's Flyweight
+EVT0732,"September 02, 2023",Lightweight
+EVT0733,"September 02, 2023",Light Heavyweight
+EVT0734,"September 02, 2023",Featherweight
+EVT0735,"September 02, 2023",Bantamweight
+EVT0736,"September 02, 2023",Welterweight
+EVT0737,"September 02, 2023",Women's Bantamweight
+EVT0738,"September 02, 2023",Catch Weight
+EVT0739,"August 26, 2023",Featherweight
+EVT0740,"August 26, 2023",Light Heavyweight
+EVT0741,"August 26, 2023",Bantamweight
+EVT0742,"August 26, 2023",Women's Flyweight
+EVT0743,"August 26, 2023",Heavyweight
+EVT0744,"August 26, 2023",Middleweight
+EVT0745,"August 26, 2023",Welterweight
+EVT0746,"August 19, 2023",Bantamweight
+EVT0747,"August 19, 2023",Women's Strawweight
+EVT0748,"August 19, 2023",Welterweight
+EVT0749,"August 19, 2023",Middleweight
+EVT0750,"August 19, 2023",Lightweight
+EVT0751,"August 19, 2023",Women's Flyweight
+EVT0752,"August 12, 2023",Welterweight
+EVT0753,"August 12, 2023",Featherweight
+EVT0754,"August 12, 2023",Light Heavyweight
+EVT0755,"August 12, 2023",Women's Strawweight
+EVT0756,"August 12, 2023",Middleweight
+EVT0757,"August 12, 2023",Bantamweight
+EVT0758,"August 12, 2023",Lightweight
+EVT0759,"August 12, 2023",Heavyweight
+EVT0760,"August 12, 2023",Women's Flyweight
+EVT0761,"August 05, 2023",Catch Weight
+EVT0762,"August 05, 2023",Women's Strawweight
+EVT0763,"August 05, 2023",Light Heavyweight
+EVT0764,"August 05, 2023",Featherweight
+EVT0765,"August 05, 2023",Lightweight
+EVT0766,"August 05, 2023",Bantamweight
+EVT0767,"August 05, 2023",Welterweight
+EVT0768,"August 05, 2023",Flyweight
+EVT0769,"July 29, 2023",Lightweight
+EVT0770,"July 29, 2023",Light Heavyweight
+EVT0771,"July 29, 2023",Heavyweight
+EVT0772,"July 29, 2023",Welterweight
+EVT0773,"July 29, 2023",Flyweight
+EVT0774,"July 29, 2023",Middleweight
+EVT0775,"July 29, 2023",Women's Flyweight
+EVT0776,"July 22, 2023",Heavyweight
+EVT0777,"July 22, 2023",Women's Flyweight
+EVT0778,"July 22, 2023",Featherweight
+EVT0779,"July 22, 2023",Middleweight
+EVT0780,"July 22, 2023",Lightweight
+EVT0781,"July 22, 2023",Bantamweight
+EVT0782,"July 22, 2023",Welterweight
+EVT0783,"July 22, 2023",Women's Bantamweight
+EVT0784,"July 22, 2023",Women's Strawweight
+EVT0785,"July 22, 2023",Flyweight
+EVT0786,"July 15, 2023",Women's Bantamweight
+EVT0787,"July 15, 2023",Welterweight
+EVT0788,"July 15, 2023",Lightweight
+EVT0789,"July 15, 2023",Middleweight
+EVT0790,"July 15, 2023",Women's Featherweight
+EVT0791,"July 15, 2023",Featherweight
+EVT0792,"July 15, 2023",Women's Strawweight
+EVT0793,"July 15, 2023",Flyweight
+EVT0794,"July 08, 2023",Featherweight
+EVT0795,"July 08, 2023",Flyweight
+EVT0796,"July 08, 2023",Middleweight
+EVT0797,"July 08, 2023",Lightweight
+EVT0798,"July 08, 2023",Welterweight
+EVT0799,"July 08, 2023",Catch Weight
+EVT0800,"July 08, 2023",Women's Strawweight
+EVT0801,"July 08, 2023",Light Heavyweight
+EVT0802,"July 08, 2023",Bantamweight
+EVT0803,"July 01, 2023",Middleweight
+EVT0804,"July 01, 2023",Lightweight
+EVT0805,"July 01, 2023",Welterweight
+EVT0806,"July 01, 2023",Women's Flyweight
+EVT0807,"July 01, 2023",Featherweight
+EVT0808,"July 01, 2023",Women's Featherweight
+EVT0809,"July 01, 2023",Heavyweight
+EVT0810,"June 24, 2023",Featherweight
+EVT0811,"June 24, 2023",Women's Flyweight
+EVT0812,"June 24, 2023",Heavyweight
+EVT0813,"June 24, 2023",Middleweight
+EVT0814,"June 24, 2023",Welterweight
+EVT0815,"June 24, 2023",Lightweight
+EVT0816,"June 24, 2023",Women's Strawweight
+EVT0817,"June 24, 2023",Flyweight
+EVT0818,"June 17, 2023",Middleweight
+EVT0819,"June 17, 2023",Lightweight
+EVT0820,"June 17, 2023",Featherweight
+EVT0821,"June 17, 2023",Welterweight
+EVT0822,"June 17, 2023",Flyweight
+EVT0823,"June 17, 2023",Bantamweight
+EVT0824,"June 17, 2023",Women's Flyweight
+EVT0825,"June 17, 2023",Light Heavyweight
+EVT0826,"June 10, 2023",Women's Bantamweight
+EVT0827,"June 10, 2023",Lightweight
+EVT0828,"June 10, 2023",Welterweight
+EVT0829,"June 10, 2023",Featherweight
+EVT0830,"June 10, 2023",Middleweight
+EVT0831,"June 10, 2023",Women's Flyweight
+EVT0832,"June 10, 2023",Bantamweight
+EVT0833,"June 10, 2023",Flyweight
+EVT0834,"June 10, 2023",Women's Strawweight
+EVT0835,"June 03, 2023",Flyweight
+EVT0836,"June 03, 2023",Featherweight
+EVT0837,"June 03, 2023",Lightweight
+EVT0838,"June 03, 2023",Women's Flyweight
+EVT0839,"June 03, 2023",Welterweight
+EVT0840,"June 03, 2023",Bantamweight
+EVT0841,"June 03, 2023",Heavyweight
+EVT0842,"June 03, 2023",Women's Strawweight
+EVT0843,"June 03, 2023",Light Heavyweight
+EVT0844,"May 20, 2023",Women's Strawweight
+EVT0845,"May 20, 2023",Middleweight
+EVT0846,"May 20, 2023",Catch Weight
+EVT0847,"May 20, 2023",Welterweight
+EVT0848,"May 20, 2023",Lightweight
+EVT0849,"May 20, 2023",Heavyweight
+EVT0850,"May 20, 2023",Women's Flyweight
+EVT0851,"May 13, 2023",Heavyweight
+EVT0852,"May 13, 2023",Light Heavyweight
+EVT0853,"May 13, 2023",Welterweight
+EVT0854,"May 13, 2023",Catch Weight
+EVT0855,"May 13, 2023",Women's Flyweight
+EVT0856,"May 13, 2023",Women's Bantamweight
+EVT0857,"May 06, 2023",Bantamweight
+EVT0858,"May 06, 2023",Welterweight
+EVT0859,"May 06, 2023",Women's Strawweight
+EVT0860,"May 06, 2023",Featherweight
+EVT0861,"May 06, 2023",Lightweight
+EVT0862,"May 06, 2023",Light Heavyweight
+EVT0863,"May 06, 2023",Heavyweight
+EVT0864,"May 06, 2023",Middleweight
+EVT0865,"April 29, 2023",Bantamweight
+EVT0866,"April 29, 2023",Middleweight
+EVT0867,"April 29, 2023",Featherweight
+EVT0868,"April 29, 2023",Heavyweight
+EVT0869,"April 29, 2023",Welterweight
+EVT0870,"April 29, 2023",Flyweight
+EVT0871,"April 29, 2023",Women's Bantamweight
+EVT0872,"April 29, 2023",Catch Weight
+EVT0873,"April 22, 2023",Heavyweight
+EVT0874,"April 22, 2023",Middleweight
+EVT0875,"April 22, 2023",Lightweight
+EVT0876,"April 22, 2023",Women's Flyweight
+EVT0877,"April 22, 2023",Welterweight
+EVT0878,"April 22, 2023",Bantamweight
+EVT0879,"April 22, 2023",Women's Featherweight
+EVT0880,"April 22, 2023",Featherweight
+EVT0881,"April 15, 2023",Featherweight
+EVT0882,"April 15, 2023",Light Heavyweight
+EVT0883,"April 15, 2023",Bantamweight
+EVT0884,"April 15, 2023",Lightweight
+EVT0885,"April 15, 2023",Flyweight
+EVT0886,"April 15, 2023",Women's Strawweight
+EVT0887,"April 15, 2023",Women's Bantamweight
+EVT0888,"April 08, 2023",Middleweight
+EVT0889,"April 08, 2023",Welterweight
+EVT0890,"April 08, 2023",Bantamweight
+EVT0891,"April 08, 2023",Women's Strawweight
+EVT0892,"April 08, 2023",Catch Weight
+EVT0893,"April 08, 2023",Featherweight
+EVT0894,"March 25, 2023",Bantamweight
+EVT0895,"March 25, 2023",Women's Bantamweight
+EVT0896,"March 25, 2023",Featherweight
+EVT0897,"March 25, 2023",Women's Flyweight
+EVT0898,"March 25, 2023",Middleweight
+EVT0899,"March 25, 2023",Welterweight
+EVT0900,"March 25, 2023",Flyweight
+EVT0901,"March 18, 2023",Welterweight
+EVT0902,"March 18, 2023",Lightweight
+EVT0903,"March 18, 2023",Women's Flyweight
+EVT0904,"March 18, 2023",Middleweight
+EVT0905,"March 18, 2023",Featherweight
+EVT0906,"March 18, 2023",Flyweight
+EVT0907,"March 11, 2023",Bantamweight
+EVT0908,"March 11, 2023",Heavyweight
+EVT0909,"March 11, 2023",Catch Weight
+EVT0910,"March 11, 2023",Light Heavyweight
+EVT0911,"March 11, 2023",Middleweight
+EVT0912,"March 11, 2023",Women's Flyweight
+EVT0913,"March 11, 2023",Flyweight
+EVT0914,"March 11, 2023",Welterweight
+EVT0915,"March 04, 2023",Heavyweight
+EVT0916,"March 04, 2023",Women's Flyweight
+EVT0917,"March 04, 2023",Welterweight
+EVT0918,"March 04, 2023",Lightweight
+EVT0919,"March 04, 2023",Middleweight
+EVT0920,"March 04, 2023",Bantamweight
+EVT0921,"March 04, 2023",Women's Strawweight
+EVT0922,"February 25, 2023",Middleweight
+EVT0923,"February 25, 2023",Heavyweight
+EVT0924,"February 25, 2023",Women's Flyweight
+EVT0925,"February 25, 2023",Welterweight
+EVT0926,"February 25, 2023",Lightweight
+EVT0927,"February 25, 2023",Catch Weight
+EVT0928,"February 18, 2023",Women's Flyweight
+EVT0929,"February 18, 2023",Light Heavyweight
+EVT0930,"February 18, 2023",Heavyweight
+EVT0931,"February 18, 2023",Lightweight
+EVT0932,"February 18, 2023",Women's Bantamweight
+EVT0933,"February 18, 2023",Featherweight
+EVT0934,"February 18, 2023",Welterweight
+EVT0935,"February 18, 2023",Flyweight
+EVT0936,"February 11, 2023",Lightweight
+EVT0937,"February 11, 2023",Featherweight
+EVT0938,"February 11, 2023",Welterweight
+EVT0939,"February 11, 2023",Heavyweight
+EVT0940,"February 11, 2023",Light Heavyweight
+EVT0941,"February 11, 2023",Flyweight
+EVT0942,"February 11, 2023",Women's Strawweight
+EVT0943,"February 04, 2023",Heavyweight
+EVT0944,"February 04, 2023",Light Heavyweight
+EVT0945,"February 04, 2023",Featherweight
+EVT0946,"February 04, 2023",Welterweight
+EVT0947,"February 04, 2023",Lightweight
+EVT0948,"February 04, 2023",Bantamweight
+EVT0949,"February 04, 2023",Flyweight
+EVT0950,"February 04, 2023",Middleweight
+EVT0951,"January 21, 2023",Light Heavyweight
+EVT0952,"January 21, 2023",Flyweight
+EVT0953,"January 21, 2023",Welterweight
+EVT0954,"January 21, 2023",Women's Flyweight
+EVT0955,"January 21, 2023",Middleweight
+EVT0956,"January 21, 2023",Lightweight
+EVT0957,"January 21, 2023",Heavyweight
+EVT0958,"January 21, 2023",Bantamweight
+EVT0959,"January 21, 2023",Women's Featherweight
+EVT0960,"January 14, 2023",Light Heavyweight
+EVT0961,"January 14, 2023",Featherweight
+EVT0962,"January 14, 2023",Middleweight
+EVT0963,"January 14, 2023",Women's Bantamweight
+EVT0964,"January 14, 2023",Bantamweight
+EVT0965,"January 14, 2023",Lightweight
+EVT0966,"January 14, 2023",Flyweight
+EVT0967,"December 17, 2022",Middleweight
+EVT0968,"December 17, 2022",Lightweight
+EVT0969,"December 17, 2022",Flyweight
+EVT0970,"December 17, 2022",Featherweight
+EVT0971,"December 17, 2022",Women's Strawweight
+EVT0972,"December 17, 2022",Welterweight
+EVT0973,"December 17, 2022",Bantamweight
+EVT0974,"December 10, 2022",Light Heavyweight
+EVT0975,"December 10, 2022",Lightweight
+EVT0976,"December 10, 2022",Catch Weight
+EVT0977,"December 10, 2022",Middleweight
+EVT0978,"December 10, 2022",Featherweight
+EVT0979,"December 10, 2022",Bantamweight
+EVT0980,"December 10, 2022",Heavyweight
+EVT0981,"December 03, 2022",Welterweight
+EVT0982,"December 03, 2022",Flyweight
+EVT0983,"December 03, 2022",Heavyweight
+EVT0984,"December 03, 2022",Middleweight
+EVT0985,"December 03, 2022",Women's Strawweight
+EVT0986,"December 03, 2022",Lightweight
+EVT0987,"December 03, 2022",Featherweight
+EVT0988,"November 19, 2022",Light Heavyweight
+EVT0989,"November 19, 2022",Heavyweight
+EVT0990,"November 19, 2022",Welterweight
+EVT0991,"November 19, 2022",Flyweight
+EVT0992,"November 19, 2022",Women's Flyweight
+EVT0993,"November 19, 2022",Bantamweight
+EVT0994,"November 19, 2022",Women's Strawweight
+EVT0995,"November 12, 2022",Middleweight
+EVT0996,"November 12, 2022",Women's Strawweight
+EVT0997,"November 12, 2022",Lightweight
+EVT0998,"November 12, 2022",Bantamweight
+EVT0999,"November 12, 2022",Light Heavyweight
+EVT1000,"November 12, 2022",Women's Flyweight
+EVT1001,"November 12, 2022",Featherweight
+EVT1002,"November 05, 2022",Women's Strawweight
+EVT1003,"November 05, 2022",Welterweight
+EVT1004,"November 05, 2022",Featherweight
+EVT1005,"November 05, 2022",Flyweight
+EVT1006,"November 05, 2022",Lightweight
+EVT1007,"November 05, 2022",Women's Flyweight
+EVT1008,"November 05, 2022",Bantamweight
+EVT1009,"November 05, 2022",Women's Bantamweight
+EVT1010,"October 29, 2022",Featherweight
+EVT1011,"October 29, 2022",Welterweight
+EVT1012,"October 29, 2022",Heavyweight
+EVT1013,"October 29, 2022",Middleweight
+EVT1014,"October 29, 2022",Light Heavyweight
+EVT1015,"October 29, 2022",Flyweight
+EVT1016,"October 29, 2022",Bantamweight
+EVT1017,"October 22, 2022",Lightweight
+EVT1018,"October 22, 2022",Bantamweight
+EVT1019,"October 22, 2022",Women's Flyweight
+EVT1020,"October 22, 2022",Welterweight
+EVT1021,"October 22, 2022",Middleweight
+EVT1022,"October 22, 2022",Light Heavyweight
+EVT1023,"October 22, 2022",Flyweight
+EVT1024,"October 22, 2022",Women's Bantamweight
+EVT1025,"October 15, 2022",Women's Flyweight
+EVT1026,"October 15, 2022",Bantamweight
+EVT1027,"October 15, 2022",Middleweight
+EVT1028,"October 15, 2022",Light Heavyweight
+EVT1029,"October 15, 2022",Featherweight
+EVT1030,"October 15, 2022",Women's Strawweight
+EVT1031,"October 15, 2022",Flyweight
+EVT1032,"October 15, 2022",Welterweight
+EVT1033,"October 01, 2022",Women's Strawweight
+EVT1034,"October 01, 2022",Welterweight
+EVT1035,"October 01, 2022",Bantamweight
+EVT1036,"October 01, 2022",Featherweight
+EVT1037,"October 01, 2022",Lightweight
+EVT1038,"October 01, 2022",Catch Weight
+EVT1039,"October 01, 2022",Heavyweight
+EVT1040,"October 01, 2022",Middleweight
+EVT1041,"September 17, 2022",Bantamweight
+EVT1042,"September 17, 2022",Middleweight
+EVT1043,"September 17, 2022",Featherweight
+EVT1044,"September 17, 2022",Heavyweight
+EVT1045,"September 17, 2022",Welterweight
+EVT1046,"September 17, 2022",Women's Strawweight
+EVT1047,"September 17, 2022",Lightweight
+EVT1048,"September 17, 2022",Women's Flyweight
+EVT1049,"September 10, 2022",Welterweight
+EVT1050,"September 10, 2022",Catch Weight
+EVT1051,"September 10, 2022",Light Heavyweight
+EVT1052,"September 10, 2022",Featherweight
+EVT1053,"September 10, 2022",Middleweight
+EVT1054,"September 10, 2022",Heavyweight
+EVT1055,"September 10, 2022",Women's Featherweight
+EVT1056,"September 10, 2022",Bantamweight
+EVT1057,"September 10, 2022",Women's Strawweight
+EVT1058,"September 03, 2022",Heavyweight
+EVT1059,"September 03, 2022",Middleweight
+EVT1060,"September 03, 2022",Featherweight
+EVT1061,"September 03, 2022",Lightweight
+EVT1062,"September 03, 2022",Bantamweight
+EVT1063,"September 03, 2022",Women's Featherweight
+EVT1064,"August 20, 2022",Welterweight
+EVT1065,"August 20, 2022",Middleweight
+EVT1066,"August 20, 2022",Bantamweight
+EVT1067,"August 20, 2022",Women's Bantamweight
+EVT1068,"August 20, 2022",Light Heavyweight
+EVT1069,"August 20, 2022",Heavyweight
+EVT1070,"August 20, 2022",Lightweight
+EVT1071,"August 20, 2022",Featherweight
+EVT1072,"August 20, 2022",Flyweight
+EVT1073,"August 13, 2022",Bantamweight
+EVT1074,"August 13, 2022",Featherweight
+EVT1075,"August 13, 2022",Women's Strawweight
+EVT1076,"August 13, 2022",Light Heavyweight
+EVT1077,"August 13, 2022",Women's Bantamweight
+EVT1078,"August 13, 2022",Middleweight
+EVT1079,"August 13, 2022",Catch Weight
+EVT1080,"August 13, 2022",Heavyweight
+EVT1081,"August 13, 2022",Women's Flyweight
+EVT1082,"August 13, 2022",Lightweight
+EVT1083,"August 13, 2022",Flyweight
+EVT1084,"August 06, 2022",Light Heavyweight
+EVT1085,"August 06, 2022",Welterweight
+EVT1086,"August 06, 2022",Heavyweight
+EVT1087,"August 06, 2022",Women's Flyweight
+EVT1088,"August 06, 2022",Lightweight
+EVT1089,"August 06, 2022",Middleweight
+EVT1090,"August 06, 2022",Women's Strawweight
+EVT1091,"August 06, 2022",Women's Bantamweight
+EVT1092,"July 30, 2022",Women's Bantamweight
+EVT1093,"July 30, 2022",Flyweight
+EVT1094,"July 30, 2022",Heavyweight
+EVT1095,"July 30, 2022",Light Heavyweight
+EVT1096,"July 30, 2022",Welterweight
+EVT1097,"July 30, 2022",Lightweight
+EVT1098,"July 23, 2022",Heavyweight
+EVT1099,"July 23, 2022",Middleweight
+EVT1100,"July 23, 2022",Lightweight
+EVT1101,"July 23, 2022",Light Heavyweight
+EVT1102,"July 23, 2022",Women's Flyweight
+EVT1103,"July 23, 2022",Featherweight
+EVT1104,"July 23, 2022",Flyweight
+EVT1105,"July 23, 2022",Welterweight
+EVT1106,"July 16, 2022",Featherweight
+EVT1107,"July 16, 2022",Women's Strawweight
+EVT1108,"July 16, 2022",Welterweight
+EVT1109,"July 16, 2022",Flyweight
+EVT1110,"July 16, 2022",Women's Flyweight
+EVT1111,"July 16, 2022",Middleweight
+EVT1112,"July 16, 2022",Bantamweight
+EVT1113,"July 16, 2022",Light Heavyweight
+EVT1114,"July 09, 2022",Lightweight
+EVT1115,"July 09, 2022",Middleweight
+EVT1116,"July 09, 2022",Bantamweight
+EVT1117,"July 09, 2022",Heavyweight
+EVT1118,"July 09, 2022",Women's Flyweight
+EVT1119,"July 09, 2022",Featherweight
+EVT1120,"July 09, 2022",Light Heavyweight
+EVT1121,"July 02, 2022",Middleweight
+EVT1122,"July 02, 2022",Featherweight
+EVT1123,"July 02, 2022",Welterweight
+EVT1124,"July 02, 2022",Bantamweight
+EVT1125,"July 02, 2022",Lightweight
+EVT1126,"July 02, 2022",Women's Flyweight
+EVT1127,"July 02, 2022",Women's Bantamweight
+EVT1128,"June 25, 2022",Lightweight
+EVT1129,"June 25, 2022",Welterweight
+EVT1130,"June 25, 2022",Heavyweight
+EVT1131,"June 25, 2022",Bantamweight
+EVT1132,"June 25, 2022",Middleweight
+EVT1133,"June 25, 2022",Light Heavyweight
+EVT1134,"June 25, 2022",Featherweight
+EVT1135,"June 25, 2022",Flyweight
+EVT1136,"June 25, 2022",Women's Strawweight
+EVT1137,"June 18, 2022",Featherweight
+EVT1138,"June 18, 2022",Welterweight
+EVT1139,"June 18, 2022",Middleweight
+EVT1140,"June 18, 2022",Lightweight
+EVT1141,"June 18, 2022",Bantamweight
+EVT1142,"June 18, 2022",Women's Flyweight
+EVT1143,"June 18, 2022",Women's Strawweight
+EVT1144,"June 11, 2022",Light Heavyweight
+EVT1145,"June 11, 2022",Women's Flyweight
+EVT1146,"June 11, 2022",Women's Strawweight
+EVT1147,"June 11, 2022",Welterweight
+EVT1148,"June 11, 2022",Featherweight
+EVT1149,"June 11, 2022",Lightweight
+EVT1150,"June 11, 2022",Middleweight
+EVT1151,"June 11, 2022",Bantamweight
+EVT1152,"June 11, 2022",Women's Featherweight
+EVT1153,"June 04, 2022",Heavyweight
+EVT1154,"June 04, 2022",Featherweight
+EVT1155,"June 04, 2022",Women's Flyweight
+EVT1156,"June 04, 2022",Flyweight
+EVT1157,"June 04, 2022",Light Heavyweight
+EVT1158,"June 04, 2022",Women's Strawweight
+EVT1159,"June 04, 2022",Lightweight
+EVT1160,"June 04, 2022",Bantamweight
+EVT1161,"June 04, 2022",Welterweight
+EVT1162,"May 21, 2022",Women's Bantamweight
+EVT1163,"May 21, 2022",Welterweight
+EVT1164,"May 21, 2022",Middleweight
+EVT1165,"May 21, 2022",Women's Strawweight
+EVT1166,"May 21, 2022",Heavyweight
+EVT1167,"May 21, 2022",Lightweight
+EVT1168,"May 21, 2022",Bantamweight
+EVT1169,"May 21, 2022",Featherweight
+EVT1170,"May 14, 2022",Light Heavyweight
+EVT1171,"May 14, 2022",Bantamweight
+EVT1172,"May 14, 2022",Women's Flyweight
+EVT1173,"May 14, 2022",Lightweight
+EVT1174,"May 14, 2022",Flyweight
+EVT1175,"May 14, 2022",Women's Strawweight
+EVT1176,"May 14, 2022",Middleweight
+EVT1177,"May 07, 2022",Lightweight
+EVT1178,"May 07, 2022",Women's Strawweight
+EVT1179,"May 07, 2022",Light Heavyweight
+EVT1180,"May 07, 2022",Welterweight
+EVT1181,"May 07, 2022",Women's Featherweight
+EVT1182,"May 07, 2022",Flyweight
+EVT1183,"May 07, 2022",Heavyweight
+EVT1184,"May 07, 2022",Women's Flyweight
+EVT1185,"May 07, 2022",Bantamweight
+EVT1186,"April 30, 2022",Bantamweight
+EVT1187,"April 30, 2022",Heavyweight
+EVT1188,"April 30, 2022",Featherweight
+EVT1189,"April 30, 2022",Lightweight
+EVT1190,"April 30, 2022",Middleweight
+EVT1191,"April 30, 2022",Flyweight
+EVT1192,"April 30, 2022",Welterweight
+EVT1193,"April 30, 2022",Women's Flyweight
+EVT1194,"April 23, 2022",Women's Strawweight
+EVT1195,"April 23, 2022",Lightweight
+EVT1196,"April 23, 2022",Women's Flyweight
+EVT1197,"April 23, 2022",Featherweight
+EVT1198,"April 23, 2022",Catch Weight
+EVT1199,"April 23, 2022",Welterweight
+EVT1200,"April 23, 2022",Light Heavyweight
+EVT1201,"April 23, 2022",Bantamweight
+EVT1202,"April 16, 2022",Welterweight
+EVT1203,"April 16, 2022",Middleweight
+EVT1204,"April 16, 2022",Women's Bantamweight
+EVT1205,"April 16, 2022",Featherweight
+EVT1206,"April 16, 2022",Heavyweight
+EVT1207,"April 16, 2022",Lightweight
+EVT1208,"April 16, 2022",Women's Strawweight
+EVT1209,"April 16, 2022",Bantamweight
+EVT1210,"April 09, 2022",Featherweight
+EVT1211,"April 09, 2022",Bantamweight
+EVT1212,"April 09, 2022",Welterweight
+EVT1213,"April 09, 2022",Women's Strawweight
+EVT1214,"April 09, 2022",Lightweight
+EVT1215,"April 09, 2022",Middleweight
+EVT1216,"April 09, 2022",Women's Bantamweight
+EVT1217,"April 09, 2022",Heavyweight
+EVT1218,"March 26, 2022",Heavyweight
+EVT1219,"March 26, 2022",Women's Flyweight
+EVT1220,"March 26, 2022",Welterweight
+EVT1221,"March 26, 2022",Flyweight
+EVT1222,"March 26, 2022",Lightweight
+EVT1223,"March 26, 2022",Women's Bantamweight
+EVT1224,"March 26, 2022",Bantamweight
+EVT1225,"March 26, 2022",Middleweight
+EVT1226,"March 26, 2022",Featherweight
+EVT1227,"March 19, 2022",Heavyweight
+EVT1228,"March 19, 2022",Featherweight
+EVT1229,"March 19, 2022",Lightweight
+EVT1230,"March 19, 2022",Welterweight
+EVT1231,"March 19, 2022",Women's Flyweight
+EVT1232,"March 19, 2022",Light Heavyweight
+EVT1233,"March 19, 2022",Bantamweight
+EVT1234,"March 19, 2022",Women's Strawweight
+EVT1235,"March 19, 2022",Flyweight
+EVT1236,"March 12, 2022",Light Heavyweight
+EVT1237,"March 12, 2022",Bantamweight
+EVT1238,"March 12, 2022",Featherweight
+EVT1239,"March 12, 2022",Lightweight
+EVT1240,"March 12, 2022",Middleweight
+EVT1241,"March 12, 2022",Welterweight
+EVT1242,"March 12, 2022",Women's Flyweight
+EVT1243,"March 05, 2022",Welterweight
+EVT1244,"March 05, 2022",Catch Weight
+EVT1245,"March 05, 2022",Featherweight
+EVT1246,"March 05, 2022",Heavyweight
+EVT1247,"March 05, 2022",Lightweight
+EVT1248,"March 05, 2022",Women's Strawweight
+EVT1249,"March 05, 2022",Light Heavyweight
+EVT1250,"March 05, 2022",Women's Flyweight
+EVT1251,"March 05, 2022",Flyweight
+EVT1252,"February 26, 2022",Catch Weight
+EVT1253,"February 26, 2022",Middleweight
+EVT1254,"February 26, 2022",Women's Flyweight
+EVT1255,"February 26, 2022",Lightweight
+EVT1256,"February 26, 2022",Women's Featherweight
+EVT1257,"February 26, 2022",Featherweight
+EVT1258,"February 26, 2022",Welterweight
+EVT1259,"February 26, 2022",Flyweight
+EVT1260,"February 19, 2022",Light Heavyweight
+EVT1261,"February 19, 2022",Catch Weight
+EVT1262,"February 19, 2022",Heavyweight
+EVT1263,"February 19, 2022",Lightweight
+EVT1264,"February 19, 2022",Middleweight
+EVT1265,"February 19, 2022",Featherweight
+EVT1266,"February 19, 2022",Women's Bantamweight
+EVT1267,"February 19, 2022",Women's Strawweight
+EVT1268,"February 19, 2022",Bantamweight
+EVT1269,"February 12, 2022",Middleweight
+EVT1270,"February 12, 2022",Heavyweight
+EVT1271,"February 12, 2022",Lightweight
+EVT1272,"February 12, 2022",Women's Flyweight
+EVT1273,"February 12, 2022",Bantamweight
+EVT1274,"February 12, 2022",Light Heavyweight
+EVT1275,"February 12, 2022",Welterweight
+EVT1276,"February 05, 2022",Middleweight
+EVT1277,"February 05, 2022",Welterweight
+EVT1278,"February 05, 2022",Light Heavyweight
+EVT1279,"February 05, 2022",Featherweight
+EVT1280,"February 05, 2022",Bantamweight
+EVT1281,"February 05, 2022",Women's Bantamweight
+EVT1282,"February 05, 2022",Flyweight
+EVT1283,"January 22, 2022",Heavyweight
+EVT1284,"January 22, 2022",Flyweight
+EVT1285,"January 22, 2022",Welterweight
+EVT1286,"January 22, 2022",Bantamweight
+EVT1287,"January 22, 2022",Lightweight
+EVT1288,"January 22, 2022",Women's Strawweight
+EVT1289,"January 22, 2022",Women's Flyweight
+EVT1290,"January 15, 2022",Featherweight
+EVT1291,"January 15, 2022",Heavyweight
+EVT1292,"January 15, 2022",Flyweight
+EVT1293,"January 15, 2022",Women's Flyweight
+EVT1294,"January 15, 2022",Lightweight
+EVT1295,"January 15, 2022",Middleweight
+EVT1296,"January 15, 2022",Welterweight
+EVT1297,"December 18, 2021",Heavyweight
+EVT1298,"December 18, 2021",Welterweight
+EVT1299,"December 18, 2021",Women's Strawweight
+EVT1300,"December 18, 2021",Bantamweight
+EVT1301,"December 18, 2021",Lightweight
+EVT1302,"December 18, 2021",Featherweight
+EVT1303,"December 18, 2021",Middleweight
+EVT1304,"December 18, 2021",Women's Flyweight
+EVT1305,"December 18, 2021",Women's Featherweight
+EVT1306,"December 11, 2021",Lightweight
+EVT1307,"December 11, 2021",Women's Bantamweight
+EVT1308,"December 11, 2021",Welterweight
+EVT1309,"December 11, 2021",Flyweight
+EVT1310,"December 11, 2021",Bantamweight
+EVT1311,"December 11, 2021",Featherweight
+EVT1312,"December 11, 2021",Heavyweight
+EVT1313,"December 11, 2021",Middleweight
+EVT1314,"December 11, 2021",Women's Flyweight
+EVT1315,"December 04, 2021",Bantamweight
+EVT1316,"December 04, 2021",Lightweight
+EVT1317,"December 04, 2021",Light Heavyweight
+EVT1318,"December 04, 2021",Middleweight
+EVT1319,"December 04, 2021",Welterweight
+EVT1320,"December 04, 2021",Flyweight
+EVT1321,"December 04, 2021",Women's Strawweight
+EVT1322,"November 20, 2021",Women's Bantamweight
+EVT1323,"November 20, 2021",Welterweight
+EVT1324,"November 20, 2021",Women's Flyweight
+EVT1325,"November 20, 2021",Bantamweight
+EVT1326,"November 20, 2021",Featherweight
+EVT1327,"November 20, 2021",Lightweight
+EVT1328,"November 20, 2021",Women's Strawweight
+EVT1329,"November 20, 2021",Flyweight
+EVT1330,"November 13, 2021",Featherweight
+EVT1331,"November 13, 2021",Heavyweight
+EVT1332,"November 13, 2021",Women's Featherweight
+EVT1333,"November 13, 2021",Welterweight
+EVT1334,"November 13, 2021",Bantamweight
+EVT1335,"November 13, 2021",Lightweight
+EVT1336,"November 13, 2021",Women's Flyweight
+EVT1337,"November 13, 2021",Light Heavyweight
+EVT1338,"November 06, 2021",Welterweight
+EVT1339,"November 06, 2021",Women's Strawweight
+EVT1340,"November 06, 2021",Bantamweight
+EVT1341,"November 06, 2021",Featherweight
+EVT1342,"November 06, 2021",Lightweight
+EVT1343,"November 06, 2021",Middleweight
+EVT1344,"November 06, 2021",Heavyweight
+EVT1345,"November 06, 2021",Light Heavyweight
+EVT1346,"November 06, 2021",Flyweight
+EVT1347,"October 30, 2021",Light Heavyweight
+EVT1348,"October 30, 2021",Bantamweight
+EVT1349,"October 30, 2021",Lightweight
+EVT1350,"October 30, 2021",Heavyweight
+EVT1351,"October 30, 2021",Welterweight
+EVT1352,"October 30, 2021",Women's Strawweight
+EVT1353,"October 30, 2021",Featherweight
+EVT1354,"October 30, 2021",Middleweight
+EVT1355,"October 30, 2021",Flyweight
+EVT1356,"October 23, 2021",Light Heavyweight
+EVT1357,"October 23, 2021",Lightweight
+EVT1358,"October 23, 2021",Women's Bantamweight
+EVT1359,"October 23, 2021",Featherweight
+EVT1360,"October 23, 2021",Welterweight
+EVT1361,"October 23, 2021",Middleweight
+EVT1362,"October 23, 2021",Women's Strawweight
+EVT1363,"October 23, 2021",Flyweight
+EVT1364,"October 23, 2021",Bantamweight
+EVT1365,"October 16, 2021",Women's Featherweight
+EVT1366,"October 16, 2021",Heavyweight
+EVT1367,"October 16, 2021",Lightweight
+EVT1368,"October 16, 2021",Women's Flyweight
+EVT1369,"October 16, 2021",Featherweight
+EVT1370,"October 16, 2021",Middleweight
+EVT1371,"October 16, 2021",Welterweight
+EVT1372,"October 16, 2021",Bantamweight
+EVT1373,"October 16, 2021",Women's Strawweight
+EVT1374,"October 09, 2021",Women's Strawweight
+EVT1375,"October 09, 2021",Welterweight
+EVT1376,"October 09, 2021",Flyweight
+EVT1377,"October 09, 2021",Women's Flyweight
+EVT1378,"October 09, 2021",Bantamweight
+EVT1379,"October 09, 2021",Heavyweight
+EVT1380,"October 09, 2021",Featherweight
+EVT1381,"October 09, 2021",Lightweight
+EVT1382,"October 02, 2021",Light Heavyweight
+EVT1383,"October 02, 2021",Middleweight
+EVT1384,"October 02, 2021",Welterweight
+EVT1385,"October 02, 2021",Lightweight
+EVT1386,"October 02, 2021",Women's Flyweight
+EVT1387,"October 02, 2021",Women's Bantamweight
+EVT1388,"October 02, 2021",Bantamweight
+EVT1389,"September 25, 2021",Featherweight
+EVT1390,"September 25, 2021",Women's Flyweight
+EVT1391,"September 25, 2021",Middleweight
+EVT1392,"September 25, 2021",Heavyweight
+EVT1393,"September 25, 2021",Bantamweight
+EVT1394,"September 25, 2021",Lightweight
+EVT1395,"September 25, 2021",Welterweight
+EVT1396,"September 18, 2021",Light Heavyweight
+EVT1397,"September 18, 2021",Women's Flyweight
+EVT1398,"September 18, 2021",Lightweight
+EVT1399,"September 18, 2021",Bantamweight
+EVT1400,"September 18, 2021",Middleweight
+EVT1401,"September 18, 2021",Women's Bantamweight
+EVT1402,"September 18, 2021",Welterweight
+EVT1403,"September 04, 2021",Middleweight
+EVT1404,"September 04, 2021",Heavyweight
+EVT1405,"September 04, 2021",Welterweight
+EVT1406,"September 04, 2021",Light Heavyweight
+EVT1407,"September 04, 2021",Lightweight
+EVT1408,"September 04, 2021",Women's Flyweight
+EVT1409,"September 04, 2021",Bantamweight
+EVT1410,"September 04, 2021",Catch Weight
+EVT1411,"August 28, 2021",Featherweight
+EVT1412,"August 28, 2021",Middleweight
+EVT1413,"August 28, 2021",Bantamweight
+EVT1414,"August 28, 2021",Welterweight
+EVT1415,"August 28, 2021",Light Heavyweight
+EVT1416,"August 28, 2021",Women's Flyweight
+EVT1417,"August 21, 2021",Middleweight
+EVT1418,"August 21, 2021",Lightweight
+EVT1419,"August 21, 2021",Heavyweight
+EVT1420,"August 21, 2021",Bantamweight
+EVT1421,"August 21, 2021",Flyweight
+EVT1422,"August 21, 2021",Featherweight
+EVT1423,"August 21, 2021",Women's Bantamweight
+EVT1424,"August 21, 2021",Light Heavyweight
+EVT1425,"August 21, 2021",Welterweight
+EVT1426,"August 07, 2021",Heavyweight
+EVT1427,"August 07, 2021",Bantamweight
+EVT1428,"August 07, 2021",Welterweight
+EVT1429,"August 07, 2021",Women's Strawweight
+EVT1430,"August 07, 2021",Lightweight
+EVT1431,"August 07, 2021",Light Heavyweight
+EVT1432,"August 07, 2021",Flyweight
+EVT1433,"August 07, 2021",Women's Flyweight
+EVT1434,"July 31, 2021",Middleweight
+EVT1435,"July 31, 2021",Women's Strawweight
+EVT1436,"July 31, 2021",Welterweight
+EVT1437,"July 31, 2021",Featherweight
+EVT1438,"July 31, 2021",Lightweight
+EVT1439,"July 31, 2021",Flyweight
+EVT1440,"July 24, 2021",Bantamweight
+EVT1441,"July 24, 2021",Featherweight
+EVT1442,"July 24, 2021",Women's Flyweight
+EVT1443,"July 24, 2021",Middleweight
+EVT1444,"July 24, 2021",Welterweight
+EVT1445,"July 24, 2021",Women's Strawweight
+EVT1446,"July 17, 2021",Lightweight
+EVT1447,"July 17, 2021",Women's Bantamweight
+EVT1448,"July 17, 2021",Middleweight
+EVT1449,"July 17, 2021",Featherweight
+EVT1450,"July 17, 2021",Welterweight
+EVT1451,"July 17, 2021",Women's Strawweight
+EVT1452,"July 17, 2021",Bantamweight
+EVT1453,"July 17, 2021",Flyweight
+EVT1454,"July 17, 2021",Heavyweight
+EVT1455,"July 10, 2021",Lightweight
+EVT1456,"July 10, 2021",Welterweight
+EVT1457,"July 10, 2021",Heavyweight
+EVT1458,"July 10, 2021",Women's Bantamweight
+EVT1459,"July 10, 2021",Bantamweight
+EVT1460,"July 10, 2021",Featherweight
+EVT1461,"July 10, 2021",Middleweight
+EVT1462,"July 10, 2021",Women's Flyweight
+EVT1463,"July 10, 2021",Flyweight
+EVT1464,"June 26, 2021",Heavyweight
+EVT1465,"June 26, 2021",Bantamweight
+EVT1466,"June 26, 2021",Featherweight
+EVT1467,"June 26, 2021",Welterweight
+EVT1468,"June 26, 2021",Lightweight
+EVT1469,"June 26, 2021",Light Heavyweight
+EVT1470,"June 26, 2021",Women's Bantamweight
+EVT1471,"June 19, 2021",Featherweight
+EVT1472,"June 19, 2021",Heavyweight
+EVT1473,"June 19, 2021",Bantamweight
+EVT1474,"June 19, 2021",Middleweight
+EVT1475,"June 19, 2021",Welterweight
+EVT1476,"June 19, 2021",Light Heavyweight
+EVT1477,"June 19, 2021",Women's Strawweight
+EVT1478,"June 19, 2021",Lightweight
+EVT1479,"June 19, 2021",Women's Flyweight
+EVT1480,"June 12, 2021",Middleweight
+EVT1481,"June 12, 2021",Flyweight
+EVT1482,"June 12, 2021",Welterweight
+EVT1483,"June 12, 2021",Light Heavyweight
+EVT1484,"June 12, 2021",Lightweight
+EVT1485,"June 12, 2021",Women's Flyweight
+EVT1486,"June 12, 2021",Featherweight
+EVT1487,"June 12, 2021",Women's Bantamweight
+EVT1488,"June 12, 2021",Heavyweight
+EVT1489,"June 05, 2021",Heavyweight
+EVT1490,"June 05, 2021",Middleweight
+EVT1491,"June 05, 2021",Welterweight
+EVT1492,"June 05, 2021",Women's Flyweight
+EVT1493,"June 05, 2021",Featherweight
+EVT1494,"June 05, 2021",Lightweight
+EVT1495,"May 22, 2021",Bantamweight
+EVT1496,"May 22, 2021",Women's Strawweight
+EVT1497,"May 22, 2021",Heavyweight
+EVT1498,"May 22, 2021",Women's Featherweight
+EVT1499,"May 22, 2021",Featherweight
+EVT1500,"May 22, 2021",Middleweight
+EVT1501,"May 22, 2021",Welterweight
+EVT1502,"May 22, 2021",Flyweight
+EVT1503,"May 22, 2021",Lightweight
+EVT1504,"May 15, 2021",Lightweight
+EVT1505,"May 15, 2021",Bantamweight
+EVT1506,"May 15, 2021",Women's Flyweight
+EVT1507,"May 15, 2021",Featherweight
+EVT1508,"May 15, 2021",Middleweight
+EVT1509,"May 08, 2021",Women's Flyweight
+EVT1510,"May 08, 2021",Welterweight
+EVT1511,"May 08, 2021",Heavyweight
+EVT1512,"May 08, 2021",Lightweight
+EVT1513,"May 08, 2021",Middleweight
+EVT1514,"May 08, 2021",Featherweight
+EVT1515,"May 01, 2021",Light Heavyweight
+EVT1516,"May 01, 2021",Featherweight
+EVT1517,"May 01, 2021",Middleweight
+EVT1518,"May 01, 2021",Bantamweight
+EVT1519,"May 01, 2021",Women's Strawweight
+EVT1520,"May 01, 2021",Women's Flyweight
+EVT1521,"April 24, 2021",Welterweight
+EVT1522,"April 24, 2021",Women's Strawweight
+EVT1523,"April 24, 2021",Women's Flyweight
+EVT1524,"April 24, 2021",Middleweight
+EVT1525,"April 24, 2021",Light Heavyweight
+EVT1526,"April 24, 2021",Featherweight
+EVT1527,"April 24, 2021",Bantamweight
+EVT1528,"April 24, 2021",Lightweight
+EVT1529,"April 24, 2021",Flyweight
+EVT1530,"April 17, 2021",Middleweight
+EVT1531,"April 17, 2021",Heavyweight
+EVT1532,"April 17, 2021",Women's Flyweight
+EVT1533,"April 17, 2021",Lightweight
+EVT1534,"April 17, 2021",Women's Strawweight
+EVT1535,"April 17, 2021",Bantamweight
+EVT1536,"April 10, 2021",Middleweight
+EVT1537,"April 10, 2021",Featherweight
+EVT1538,"April 10, 2021",Women's Strawweight
+EVT1539,"April 10, 2021",Welterweight
+EVT1540,"April 10, 2021",Lightweight
+EVT1541,"April 10, 2021",Heavyweight
+EVT1542,"April 10, 2021",Bantamweight
+EVT1543,"April 10, 2021",Light Heavyweight
+EVT1544,"March 27, 2021",Heavyweight
+EVT1545,"March 27, 2021",Welterweight
+EVT1546,"March 27, 2021",Bantamweight
+EVT1547,"March 27, 2021",Women's Flyweight
+EVT1548,"March 27, 2021",Lightweight
+EVT1549,"March 27, 2021",Light Heavyweight
+EVT1550,"March 27, 2021",Featherweight
+EVT1551,"March 27, 2021",Middleweight
+EVT1552,"March 20, 2021",Middleweight
+EVT1553,"March 20, 2021",Welterweight
+EVT1554,"March 20, 2021",Women's Strawweight
+EVT1555,"March 20, 2021",Bantamweight
+EVT1556,"March 20, 2021",Heavyweight
+EVT1557,"March 20, 2021",Women's Bantamweight
+EVT1558,"March 20, 2021",Lightweight
+EVT1559,"March 20, 2021",Flyweight
+EVT1560,"March 13, 2021",Welterweight
+EVT1561,"March 13, 2021",Light Heavyweight
+EVT1562,"March 13, 2021",Featherweight
+EVT1563,"March 13, 2021",Bantamweight
+EVT1564,"March 13, 2021",Flyweight
+EVT1565,"March 13, 2021",Middleweight
+EVT1566,"March 13, 2021",Women's Strawweight
+EVT1567,"March 13, 2021",Lightweight
+EVT1568,"March 13, 2021",Women's Flyweight
+EVT1569,"March 06, 2021",Light Heavyweight
+EVT1570,"March 06, 2021",Women's Featherweight
+EVT1571,"March 06, 2021",Bantamweight
+EVT1572,"March 06, 2021",Lightweight
+EVT1573,"March 06, 2021",Flyweight
+EVT1574,"March 06, 2021",Welterweight
+EVT1575,"March 06, 2021",Women's Strawweight
+EVT1576,"February 27, 2021",Heavyweight
+EVT1577,"February 27, 2021",Light Heavyweight
+EVT1578,"February 27, 2021",Women's Flyweight
+EVT1579,"February 27, 2021",Bantamweight
+EVT1580,"February 27, 2021",Featherweight
+EVT1581,"February 27, 2021",Lightweight
+EVT1582,"February 27, 2021",Women's Bantamweight
+EVT1583,"February 20, 2021",Heavyweight
+EVT1584,"February 20, 2021",Women's Bantamweight
+EVT1585,"February 20, 2021",Featherweight
+EVT1586,"February 20, 2021",Middleweight
+EVT1587,"February 20, 2021",Bantamweight
+EVT1588,"February 20, 2021",Women's Flyweight
+EVT1589,"February 13, 2021",Welterweight
+EVT1590,"February 13, 2021",Women's Flyweight
+EVT1591,"February 13, 2021",Middleweight
+EVT1592,"February 13, 2021",Featherweight
+EVT1593,"February 13, 2021",Women's Strawweight
+EVT1594,"February 13, 2021",Catch Weight
+EVT1595,"February 06, 2021",Heavyweight
+EVT1596,"February 06, 2021",Bantamweight
+EVT1597,"February 06, 2021",Lightweight
+EVT1598,"February 06, 2021",Flyweight
+EVT1599,"February 06, 2021",Light Heavyweight
+EVT1600,"February 06, 2021",Catch Weight
+EVT1601,"February 06, 2021",Women's Bantamweight
+EVT1602,"February 06, 2021",Women's Flyweight
+EVT1603,"February 06, 2021",Featherweight
+EVT1604,"January 23, 2021",Lightweight
+EVT1605,"January 23, 2021",Women's Flyweight
+EVT1606,"January 23, 2021",Middleweight
+EVT1607,"January 23, 2021",Women's Strawweight
+EVT1608,"January 23, 2021",Women's Bantamweight
+EVT1609,"January 23, 2021",Light Heavyweight
+EVT1610,"January 23, 2021",Catch Weight
+EVT1611,"January 23, 2021",Flyweight
+EVT1612,"January 20, 2021",Welterweight
+EVT1613,"January 20, 2021",Light Heavyweight
+EVT1614,"January 20, 2021",Women's Flyweight
+EVT1615,"January 20, 2021",Flyweight
+EVT1616,"January 20, 2021",Featherweight
+EVT1617,"January 20, 2021",Middleweight
+EVT1618,"January 20, 2021",Bantamweight
+EVT1619,"January 20, 2021",Lightweight
+EVT1620,"January 16, 2021",Featherweight
+EVT1621,"January 16, 2021",Welterweight
+EVT1622,"January 16, 2021",Middleweight
+EVT1623,"January 16, 2021",Women's Bantamweight
+EVT1624,"January 16, 2021",Heavyweight
+EVT1625,"December 19, 2020",Welterweight
+EVT1626,"December 19, 2020",Bantamweight
+EVT1627,"December 19, 2020",Heavyweight
+EVT1628,"December 19, 2020",Women's Bantamweight
+EVT1629,"December 19, 2020",Catch Weight
+EVT1630,"December 19, 2020",Women's Flyweight
+EVT1631,"December 19, 2020",Middleweight
+EVT1632,"December 19, 2020",Flyweight
+EVT1633,"December 12, 2020",Flyweight
+EVT1634,"December 12, 2020",Lightweight
+EVT1635,"December 12, 2020",Women's Strawweight
+EVT1636,"December 12, 2020",Middleweight
+EVT1637,"December 12, 2020",Heavyweight
+EVT1638,"December 12, 2020",Featherweight
+EVT1639,"December 05, 2020",Middleweight
+EVT1640,"December 05, 2020",Light Heavyweight
+EVT1641,"December 05, 2020",Lightweight
+EVT1642,"December 05, 2020",Bantamweight
+EVT1643,"December 05, 2020",Featherweight
+EVT1644,"December 05, 2020",Heavyweight
+EVT1645,"November 28, 2020",Light Heavyweight
+EVT1646,"November 28, 2020",Welterweight
+EVT1647,"November 28, 2020",Heavyweight
+EVT1648,"November 28, 2020",Featherweight
+EVT1649,"November 28, 2020",Women's Bantamweight
+EVT1650,"November 28, 2020",Bantamweight
+EVT1651,"November 28, 2020",Women's Flyweight
+EVT1652,"November 28, 2020",Flyweight
+EVT1653,"November 28, 2020",Catch Weight
+EVT1654,"November 21, 2020",Flyweight
+EVT1655,"November 21, 2020",Women's Flyweight
+EVT1656,"November 21, 2020",Welterweight
+EVT1657,"November 21, 2020",Light Heavyweight
+EVT1658,"November 21, 2020",Middleweight
+EVT1659,"November 14, 2020",Lightweight
+EVT1660,"November 14, 2020",Welterweight
+EVT1661,"November 14, 2020",Women's Strawweight
+EVT1662,"November 14, 2020",Catch Weight
+EVT1663,"November 14, 2020",Bantamweight
+EVT1664,"November 14, 2020",Heavyweight
+EVT1665,"November 07, 2020",Light Heavyweight
+EVT1666,"November 07, 2020",Heavyweight
+EVT1667,"November 07, 2020",Bantamweight
+EVT1668,"November 07, 2020",Featherweight
+EVT1669,"November 07, 2020",Women's Strawweight
+EVT1670,"November 07, 2020",Middleweight
+EVT1671,"November 07, 2020",Welterweight
+EVT1672,"October 31, 2020",Middleweight
+EVT1673,"October 31, 2020",Featherweight
+EVT1674,"October 31, 2020",Heavyweight
+EVT1675,"October 31, 2020",Lightweight
+EVT1676,"October 31, 2020",Bantamweight
+EVT1677,"October 31, 2020",Welterweight
+EVT1678,"October 31, 2020",Light Heavyweight
+EVT1679,"October 24, 2020",Lightweight
+EVT1680,"October 24, 2020",Middleweight
+EVT1681,"October 24, 2020",Heavyweight
+EVT1682,"October 24, 2020",Women's Flyweight
+EVT1683,"October 24, 2020",Light Heavyweight
+EVT1684,"October 24, 2020",Catch Weight
+EVT1685,"October 24, 2020",Welterweight
+EVT1686,"October 17, 2020",Featherweight
+EVT1687,"October 17, 2020",Women's Flyweight
+EVT1688,"October 17, 2020",Light Heavyweight
+EVT1689,"October 17, 2020",Welterweight
+EVT1690,"October 17, 2020",Lightweight
+EVT1691,"October 17, 2020",Middleweight
+EVT1692,"October 17, 2020",Bantamweight
+EVT1693,"October 10, 2020",Bantamweight
+EVT1694,"October 10, 2020",Featherweight
+EVT1695,"October 10, 2020",Heavyweight
+EVT1696,"October 10, 2020",Middleweight
+EVT1697,"October 10, 2020",Women's Bantamweight
+EVT1698,"October 10, 2020",Flyweight
+EVT1699,"October 03, 2020",Women's Bantamweight
+EVT1700,"October 03, 2020",Heavyweight
+EVT1701,"October 03, 2020",Bantamweight
+EVT1702,"October 03, 2020",Middleweight
+EVT1703,"October 03, 2020",Welterweight
+EVT1704,"October 03, 2020",Featherweight
+EVT1705,"October 03, 2020",Women's Strawweight
+EVT1706,"October 03, 2020",Lightweight
+EVT1707,"September 26, 2020",Middleweight
+EVT1708,"September 26, 2020",Light Heavyweight
+EVT1709,"September 26, 2020",Flyweight
+EVT1710,"September 26, 2020",Women's Bantamweight
+EVT1711,"September 26, 2020",Featherweight
+EVT1712,"September 26, 2020",Lightweight
+EVT1713,"September 26, 2020",Welterweight
+EVT1714,"September 26, 2020",Heavyweight
+EVT1715,"September 19, 2020",Welterweight
+EVT1716,"September 19, 2020",Middleweight
+EVT1717,"September 19, 2020",Light Heavyweight
+EVT1718,"September 19, 2020",Women's Strawweight
+EVT1719,"September 19, 2020",Flyweight
+EVT1720,"September 19, 2020",Featherweight
+EVT1721,"September 19, 2020",Women's Flyweight
+EVT1722,"September 19, 2020",Women's Bantamweight
+EVT1723,"September 19, 2020",Bantamweight
+EVT1724,"September 12, 2020",Women's Strawweight
+EVT1725,"September 12, 2020",Lightweight
+EVT1726,"September 12, 2020",Women's Flyweight
+EVT1727,"September 12, 2020",Light Heavyweight
+EVT1728,"September 12, 2020",Featherweight
+EVT1729,"September 12, 2020",Women's Bantamweight
+EVT1730,"September 12, 2020",Heavyweight
+EVT1731,"September 12, 2020",Catch Weight
+EVT1732,"September 12, 2020",Welterweight
+EVT1733,"September 05, 2020",Heavyweight
+EVT1734,"September 05, 2020",Light Heavyweight
+EVT1735,"September 05, 2020",Welterweight
+EVT1736,"September 05, 2020",Middleweight
+EVT1737,"September 05, 2020",Featherweight
+EVT1738,"September 05, 2020",Women's Flyweight
+EVT1739,"September 05, 2020",Bantamweight
+EVT1740,"August 29, 2020",Light Heavyweight
+EVT1741,"August 29, 2020",Welterweight
+EVT1742,"August 29, 2020",Women's Flyweight
+EVT1743,"August 29, 2020",Featherweight
+EVT1744,"August 29, 2020",Middleweight
+EVT1745,"August 29, 2020",Women's Strawweight
+EVT1746,"August 22, 2020",Bantamweight
+EVT1747,"August 22, 2020",Light Heavyweight
+EVT1748,"August 22, 2020",Lightweight
+EVT1749,"August 22, 2020",Women's Flyweight
+EVT1750,"August 22, 2020",Welterweight
+EVT1751,"August 22, 2020",Women's Strawweight
+EVT1752,"August 22, 2020",Catch Weight
+EVT1753,"August 15, 2020",Heavyweight
+EVT1754,"August 15, 2020",Bantamweight
+EVT1755,"August 15, 2020",Featherweight
+EVT1756,"August 15, 2020",Lightweight
+EVT1757,"August 15, 2020",Women's Strawweight
+EVT1758,"August 08, 2020",Heavyweight
+EVT1759,"August 08, 2020",Middleweight
+EVT1760,"August 08, 2020",Women's Bantamweight
+EVT1761,"August 08, 2020",Lightweight
+EVT1762,"August 08, 2020",Welterweight
+EVT1763,"August 08, 2020",Featherweight
+EVT1764,"August 08, 2020",Bantamweight
+EVT1765,"August 01, 2020",Middleweight
+EVT1766,"August 01, 2020",Women's Flyweight
+EVT1767,"August 01, 2020",Welterweight
+EVT1768,"August 01, 2020",Lightweight
+EVT1769,"August 01, 2020",Bantamweight
+EVT1770,"August 01, 2020",Featherweight
+EVT1771,"July 25, 2020",Middleweight
+EVT1772,"July 25, 2020",Light Heavyweight
+EVT1773,"July 25, 2020",Heavyweight
+EVT1774,"July 25, 2020",Women's Strawweight
+EVT1775,"July 25, 2020",Welterweight
+EVT1776,"July 25, 2020",Lightweight
+EVT1777,"July 25, 2020",Featherweight
+EVT1778,"July 25, 2020",Women's Bantamweight
+EVT1779,"July 25, 2020",Bantamweight
+EVT1780,"July 18, 2020",Flyweight
+EVT1781,"July 18, 2020",Middleweight
+EVT1782,"July 18, 2020",Lightweight
+EVT1783,"July 18, 2020",Women's Flyweight
+EVT1784,"July 18, 2020",Light Heavyweight
+EVT1785,"July 18, 2020",Catch Weight
+EVT1786,"July 18, 2020",Bantamweight
+EVT1787,"July 18, 2020",Heavyweight
+EVT1788,"July 15, 2020",Featherweight
+EVT1789,"July 15, 2020",Flyweight
+EVT1790,"July 15, 2020",Women's Flyweight
+EVT1791,"July 15, 2020",Welterweight
+EVT1792,"July 15, 2020",Middleweight
+EVT1793,"July 15, 2020",Light Heavyweight
+EVT1794,"July 15, 2020",Bantamweight
+EVT1795,"July 11, 2020",Welterweight
+EVT1796,"July 11, 2020",Featherweight
+EVT1797,"July 11, 2020",Bantamweight
+EVT1798,"July 11, 2020",Women's Strawweight
+EVT1799,"July 11, 2020",Women's Flyweight
+EVT1800,"July 11, 2020",Light Heavyweight
+EVT1801,"July 11, 2020",Lightweight
+EVT1802,"July 11, 2020",Heavyweight
+EVT1803,"July 11, 2020",Flyweight
+EVT1804,"July 11, 2020",Women's Bantamweight
+EVT1805,"June 27, 2020",Lightweight
+EVT1806,"June 27, 2020",Welterweight
+EVT1807,"June 27, 2020",Heavyweight
+EVT1808,"June 27, 2020",Middleweight
+EVT1809,"June 27, 2020",Catch Weight
+EVT1810,"June 27, 2020",Women's Strawweight
+EVT1811,"June 27, 2020",Featherweight
+EVT1812,"June 20, 2020",Heavyweight
+EVT1813,"June 20, 2020",Featherweight
+EVT1814,"June 20, 2020",Women's Bantamweight
+EVT1815,"June 20, 2020",Welterweight
+EVT1816,"June 20, 2020",Catch Weight
+EVT1817,"June 20, 2020",Lightweight
+EVT1818,"June 20, 2020",Women's Strawweight
+EVT1819,"June 20, 2020",Middleweight
+EVT1820,"June 20, 2020",Women's Flyweight
+EVT1821,"June 13, 2020",Women's Flyweight
+EVT1822,"June 13, 2020",Middleweight
+EVT1823,"June 13, 2020",Lightweight
+EVT1824,"June 13, 2020",Featherweight
+EVT1825,"June 13, 2020",Bantamweight
+EVT1826,"June 13, 2020",Catch Weight
+EVT1827,"June 13, 2020",Women's Bantamweight
+EVT1828,"June 13, 2020",Welterweight
+EVT1829,"June 06, 2020",Women's Featherweight
+EVT1830,"June 06, 2020",Bantamweight
+EVT1831,"June 06, 2020",Welterweight
+EVT1832,"June 06, 2020",Featherweight
+EVT1833,"June 06, 2020",Middleweight
+EVT1834,"June 06, 2020",Flyweight
+EVT1835,"June 06, 2020",Light Heavyweight
+EVT1836,"June 06, 2020",Catch Weight
+EVT1837,"May 30, 2020",Welterweight
+EVT1838,"May 30, 2020",Heavyweight
+EVT1839,"May 30, 2020",Catch Weight
+EVT1840,"May 30, 2020",Lightweight
+EVT1841,"May 30, 2020",Women's Strawweight
+EVT1842,"May 30, 2020",Women's Flyweight
+EVT1843,"May 30, 2020",Light Heavyweight
+EVT1844,"May 30, 2020",Flyweight
+EVT1845,"May 30, 2020",Bantamweight
+EVT1846,"May 30, 2020",Featherweight
+EVT1847,"May 16, 2020",Heavyweight
+EVT1848,"May 16, 2020",Women's Strawweight
+EVT1849,"May 16, 2020",Featherweight
+EVT1850,"May 16, 2020",Middleweight
+EVT1851,"May 16, 2020",Welterweight
+EVT1852,"May 16, 2020",Women's Flyweight
+EVT1853,"May 13, 2020",Light Heavyweight
+EVT1854,"May 13, 2020",Heavyweight
+EVT1855,"May 13, 2020",Lightweight
+EVT1856,"May 13, 2020",Bantamweight
+EVT1857,"May 13, 2020",Women's Bantamweight
+EVT1858,"May 13, 2020",Featherweight
+EVT1859,"May 09, 2020",Lightweight
+EVT1860,"May 09, 2020",Bantamweight
+EVT1861,"May 09, 2020",Heavyweight
+EVT1862,"May 09, 2020",Featherweight
+EVT1863,"May 09, 2020",Welterweight
+EVT1864,"May 09, 2020",Women's Strawweight
+EVT1865,"May 09, 2020",Light Heavyweight
+EVT1866,"March 14, 2020",Lightweight
+EVT1867,"March 14, 2020",Welterweight
+EVT1868,"March 14, 2020",Light Heavyweight
+EVT1869,"March 14, 2020",Flyweight
+EVT1870,"March 14, 2020",Women's Strawweight
+EVT1871,"March 14, 2020",Bantamweight
+EVT1872,"March 14, 2020",Women's Flyweight
+EVT1873,"March 14, 2020",Women's Bantamweight
+EVT1874,"March 07, 2020",Middleweight
+EVT1875,"March 07, 2020",Women's Strawweight
+EVT1876,"March 07, 2020",Lightweight
+EVT1877,"March 07, 2020",Welterweight
+EVT1878,"March 07, 2020",Bantamweight
+EVT1879,"March 07, 2020",Featherweight
+EVT1880,"February 29, 2020",Flyweight
+EVT1881,"February 29, 2020",Women's Featherweight
+EVT1882,"February 29, 2020",Light Heavyweight
+EVT1883,"February 29, 2020",Featherweight
+EVT1884,"February 29, 2020",Bantamweight
+EVT1885,"February 29, 2020",Middleweight
+EVT1886,"February 29, 2020",Heavyweight
+EVT1887,"February 29, 2020",Lightweight
+EVT1888,"February 29, 2020",Welterweight
+EVT1889,"February 22, 2020",Lightweight
+EVT1890,"February 22, 2020",Light Heavyweight
+EVT1891,"February 22, 2020",Women's Strawweight
+EVT1892,"February 22, 2020",Heavyweight
+EVT1893,"February 22, 2020",Featherweight
+EVT1894,"February 22, 2020",Welterweight
+EVT1895,"February 22, 2020",Flyweight
+EVT1896,"February 22, 2020",Women's Flyweight
+EVT1897,"February 15, 2020",Light Heavyweight
+EVT1898,"February 15, 2020",Welterweight
+EVT1899,"February 15, 2020",Women's Flyweight
+EVT1900,"February 15, 2020",Lightweight
+EVT1901,"February 15, 2020",Flyweight
+EVT1902,"February 15, 2020",Bantamweight
+EVT1903,"February 15, 2020",Women's Bantamweight
+EVT1904,"February 08, 2020",Light Heavyweight
+EVT1905,"February 08, 2020",Women's Flyweight
+EVT1906,"February 08, 2020",Heavyweight
+EVT1907,"February 08, 2020",Featherweight
+EVT1908,"February 08, 2020",Middleweight
+EVT1909,"February 08, 2020",Welterweight
+EVT1910,"February 08, 2020",Bantamweight
+EVT1911,"January 25, 2020",Heavyweight
+EVT1912,"January 25, 2020",Welterweight
+EVT1913,"January 25, 2020",Flyweight
+EVT1914,"January 25, 2020",Women's Strawweight
+EVT1915,"January 25, 2020",Light Heavyweight
+EVT1916,"January 25, 2020",Middleweight
+EVT1917,"January 25, 2020",Featherweight
+EVT1918,"January 25, 2020",Women's Flyweight
+EVT1919,"January 25, 2020",Bantamweight
+EVT1920,"January 25, 2020",Women's Bantamweight
+EVT1921,"January 18, 2020",Welterweight
+EVT1922,"January 18, 2020",Women's Bantamweight
+EVT1923,"January 18, 2020",Heavyweight
+EVT1924,"January 18, 2020",Bantamweight
+EVT1925,"January 18, 2020",Lightweight
+EVT1926,"January 18, 2020",Women's Flyweight
+EVT1927,"January 18, 2020",Featherweight
+EVT1928,"January 18, 2020",Flyweight
+EVT1929,"January 18, 2020",Light Heavyweight
+EVT1930,"December 21, 2019",Featherweight
+EVT1931,"December 21, 2019",Light Heavyweight
+EVT1932,"December 21, 2019",Middleweight
+EVT1933,"December 21, 2019",Bantamweight
+EVT1934,"December 21, 2019",Heavyweight
+EVT1935,"December 21, 2019",Lightweight
+EVT1936,"December 21, 2019",Flyweight
+EVT1937,"December 21, 2019",Women's Strawweight
+EVT1938,"December 14, 2019",Welterweight
+EVT1939,"December 14, 2019",Featherweight
+EVT1940,"December 14, 2019",Women's Bantamweight
+EVT1941,"December 14, 2019",Bantamweight
+EVT1942,"December 14, 2019",Middleweight
+EVT1943,"December 14, 2019",Flyweight
+EVT1944,"December 14, 2019",Women's Flyweight
+EVT1945,"December 07, 2019",Heavyweight
+EVT1946,"December 07, 2019",Women's Strawweight
+EVT1947,"December 07, 2019",Women's Bantamweight
+EVT1948,"December 07, 2019",Bantamweight
+EVT1949,"December 07, 2019",Welterweight
+EVT1950,"December 07, 2019",Featherweight
+EVT1951,"December 07, 2019",Lightweight
+EVT1952,"December 07, 2019",Middleweight
+EVT1953,"November 16, 2019",Light Heavyweight
+EVT1954,"November 16, 2019",Lightweight
+EVT1955,"November 16, 2019",Middleweight
+EVT1956,"November 16, 2019",Welterweight
+EVT1957,"November 16, 2019",Featherweight
+EVT1958,"November 16, 2019",Women's Flyweight
+EVT1959,"November 16, 2019",Women's Bantamweight
+EVT1960,"November 09, 2019",Featherweight
+EVT1961,"November 09, 2019",Heavyweight
+EVT1962,"November 09, 2019",Welterweight
+EVT1963,"November 09, 2019",Light Heavyweight
+EVT1964,"November 09, 2019",Middleweight
+EVT1965,"November 09, 2019",Lightweight
+EVT1966,"November 09, 2019",Women's Bantamweight
+EVT1967,"November 09, 2019",Bantamweight
+EVT1968,"November 02, 2019",Welterweight
+EVT1969,"November 02, 2019",Middleweight
+EVT1970,"November 02, 2019",Heavyweight
+EVT1971,"November 02, 2019",Lightweight
+EVT1972,"November 02, 2019",Light Heavyweight
+EVT1973,"November 02, 2019",Featherweight
+EVT1974,"November 02, 2019",Women's Flyweight
+EVT1975,"October 26, 2019",Welterweight
+EVT1976,"October 26, 2019",Lightweight
+EVT1977,"October 26, 2019",Heavyweight
+EVT1978,"October 26, 2019",Women's Strawweight
+EVT1979,"October 26, 2019",Featherweight
+EVT1980,"October 18, 2019",Light Heavyweight
+EVT1981,"October 18, 2019",Featherweight
+EVT1982,"October 18, 2019",Heavyweight
+EVT1983,"October 18, 2019",Lightweight
+EVT1984,"October 18, 2019",Women's Flyweight
+EVT1985,"October 18, 2019",Middleweight
+EVT1986,"October 18, 2019",Bantamweight
+EVT1987,"October 18, 2019",Welterweight
+EVT1988,"October 12, 2019",Women's Strawweight
+EVT1989,"October 12, 2019",Featherweight
+EVT1990,"October 12, 2019",Welterweight
+EVT1991,"October 12, 2019",Lightweight
+EVT1992,"October 12, 2019",Middleweight
+EVT1993,"October 12, 2019",Light Heavyweight
+EVT1994,"October 12, 2019",Flyweight
+EVT1995,"October 12, 2019",Bantamweight
+EVT1996,"October 12, 2019",Women's Flyweight
+EVT1997,"October 05, 2019",Middleweight
+EVT1998,"October 05, 2019",Lightweight
+EVT1999,"October 05, 2019",Heavyweight
+EVT2000,"October 05, 2019",Welterweight
+EVT2001,"October 05, 2019",Women's Featherweight
+EVT2002,"October 05, 2019",Women's Flyweight
+EVT2003,"October 05, 2019",Bantamweight
+EVT2004,"September 28, 2019",Middleweight
+EVT2005,"September 28, 2019",Lightweight
+EVT2006,"September 28, 2019",Welterweight
+EVT2007,"September 28, 2019",Light Heavyweight
+EVT2008,"September 28, 2019",Featherweight
+EVT2009,"September 28, 2019",Women's Bantamweight
+EVT2010,"September 28, 2019",Bantamweight
+EVT2011,"September 21, 2019",Featherweight
+EVT2012,"September 21, 2019",Women's Strawweight
+EVT2013,"September 21, 2019",Flyweight
+EVT2014,"September 21, 2019",Women's Bantamweight
+EVT2015,"September 21, 2019",Bantamweight
+EVT2016,"September 21, 2019",Light Heavyweight
+EVT2017,"September 21, 2019",Lightweight
+EVT2018,"September 14, 2019",Lightweight
+EVT2019,"September 14, 2019",Light Heavyweight
+EVT2020,"September 14, 2019",Heavyweight
+EVT2021,"September 14, 2019",Welterweight
+EVT2022,"September 14, 2019",Middleweight
+EVT2023,"September 14, 2019",Bantamweight
+EVT2024,"September 14, 2019",Featherweight
+EVT2025,"September 07, 2019",Lightweight
+EVT2026,"September 07, 2019",Heavyweight
+EVT2027,"September 07, 2019",Women's Flyweight
+EVT2028,"September 07, 2019",Featherweight
+EVT2029,"September 07, 2019",Women's Bantamweight
+EVT2030,"September 07, 2019",Welterweight
+EVT2031,"September 07, 2019",Middleweight
+EVT2032,"August 31, 2019",Women's Strawweight
+EVT2033,"August 31, 2019",Welterweight
+EVT2034,"August 31, 2019",Flyweight
+EVT2035,"August 31, 2019",Women's Flyweight
+EVT2036,"August 31, 2019",Middleweight
+EVT2037,"August 31, 2019",Bantamweight
+EVT2038,"August 31, 2019",Light Heavyweight
+EVT2039,"August 31, 2019",Lightweight
+EVT2040,"August 31, 2019",Women's Bantamweight
+EVT2041,"August 17, 2019",Heavyweight
+EVT2042,"August 17, 2019",Welterweight
+EVT2043,"August 17, 2019",Middleweight
+EVT2044,"August 17, 2019",Featherweight
+EVT2045,"August 17, 2019",Lightweight
+EVT2046,"August 17, 2019",Bantamweight
+EVT2047,"August 17, 2019",Catch Weight
+EVT2048,"August 17, 2019",Women's Strawweight
+EVT2049,"August 17, 2019",Women's Flyweight
+EVT2050,"August 10, 2019",Women's Flyweight
+EVT2051,"August 10, 2019",Welterweight
+EVT2052,"August 10, 2019",Featherweight
+EVT2053,"August 10, 2019",Light Heavyweight
+EVT2054,"August 10, 2019",Middleweight
+EVT2055,"August 10, 2019",Heavyweight
+EVT2056,"August 10, 2019",Women's Strawweight
+EVT2057,"August 10, 2019",Flyweight
+EVT2058,"August 10, 2019",Bantamweight
+EVT2059,"August 10, 2019",Lightweight
+EVT2060,"August 03, 2019",Welterweight
+EVT2061,"August 03, 2019",Lightweight
+EVT2062,"August 03, 2019",Middleweight
+EVT2063,"August 03, 2019",Light Heavyweight
+EVT2064,"August 03, 2019",Women's Flyweight
+EVT2065,"August 03, 2019",Flyweight
+EVT2066,"July 27, 2019",Featherweight
+EVT2067,"July 27, 2019",Women's Featherweight
+EVT2068,"July 27, 2019",Welterweight
+EVT2069,"July 27, 2019",Lightweight
+EVT2070,"July 27, 2019",Middleweight
+EVT2071,"July 27, 2019",Women's Flyweight
+EVT2072,"July 27, 2019",Flyweight
+EVT2073,"July 20, 2019",Welterweight
+EVT2074,"July 20, 2019",Heavyweight
+EVT2075,"July 20, 2019",Lightweight
+EVT2076,"July 20, 2019",Featherweight
+EVT2077,"July 20, 2019",Women's Bantamweight
+EVT2078,"July 20, 2019",Light Heavyweight
+EVT2079,"July 20, 2019",Women's Flyweight
+EVT2080,"July 20, 2019",Bantamweight
+EVT2081,"July 13, 2019",Women's Bantamweight
+EVT2082,"July 13, 2019",Bantamweight
+EVT2083,"July 13, 2019",Featherweight
+EVT2084,"July 13, 2019",Middleweight
+EVT2085,"July 13, 2019",Light Heavyweight
+EVT2086,"July 13, 2019",Women's Strawweight
+EVT2087,"July 06, 2019",Light Heavyweight
+EVT2088,"July 06, 2019",Women's Bantamweight
+EVT2089,"July 06, 2019",Welterweight
+EVT2090,"July 06, 2019",Featherweight
+EVT2091,"July 06, 2019",Bantamweight
+EVT2092,"July 06, 2019",Women's Strawweight
+EVT2093,"July 06, 2019",Middleweight
+EVT2094,"June 29, 2019",Heavyweight
+EVT2095,"June 29, 2019",Flyweight
+EVT2096,"June 29, 2019",Welterweight
+EVT2097,"June 29, 2019",Lightweight
+EVT2098,"June 29, 2019",Light Heavyweight
+EVT2099,"June 29, 2019",Bantamweight
+EVT2100,"June 29, 2019",Women's Strawweight
+EVT2101,"June 22, 2019",Featherweight
+EVT2102,"June 22, 2019",Welterweight
+EVT2103,"June 22, 2019",Bantamweight
+EVT2104,"June 22, 2019",Women's Flyweight
+EVT2105,"June 22, 2019",Middleweight
+EVT2106,"June 22, 2019",Women's Strawweight
+EVT2107,"June 22, 2019",Lightweight
+EVT2108,"June 22, 2019",Heavyweight
+EVT2109,"June 08, 2019",Bantamweight
+EVT2110,"June 08, 2019",Women's Flyweight
+EVT2111,"June 08, 2019",Lightweight
+EVT2112,"June 08, 2019",Heavyweight
+EVT2113,"June 08, 2019",Women's Strawweight
+EVT2114,"June 08, 2019",Featherweight
+EVT2115,"June 08, 2019",Middleweight
+EVT2116,"June 01, 2019",Light Heavyweight
+EVT2117,"June 01, 2019",Featherweight
+EVT2118,"June 01, 2019",Lightweight
+EVT2119,"June 01, 2019",Welterweight
+EVT2120,"June 01, 2019",Women's Bantamweight
+EVT2121,"May 18, 2019",Welterweight
+EVT2122,"May 18, 2019",Middleweight
+EVT2123,"May 18, 2019",Women's Featherweight
+EVT2124,"May 18, 2019",Lightweight
+EVT2125,"May 18, 2019",Women's Bantamweight
+EVT2126,"May 18, 2019",Featherweight
+EVT2127,"May 18, 2019",Light Heavyweight
+EVT2128,"May 11, 2019",Women's Strawweight
+EVT2129,"May 11, 2019",Middleweight
+EVT2130,"May 11, 2019",Featherweight
+EVT2131,"May 11, 2019",Welterweight
+EVT2132,"May 11, 2019",Women's Bantamweight
+EVT2133,"May 11, 2019",Light Heavyweight
+EVT2134,"May 11, 2019",Lightweight
+EVT2135,"May 11, 2019",Women's Flyweight
+EVT2136,"May 11, 2019",Bantamweight
+EVT2137,"May 04, 2019",Lightweight
+EVT2138,"May 04, 2019",Middleweight
+EVT2139,"May 04, 2019",Featherweight
+EVT2140,"May 04, 2019",Bantamweight
+EVT2141,"May 04, 2019",Heavyweight
+EVT2142,"May 04, 2019",Women's Bantamweight
+EVT2143,"May 04, 2019",Welterweight
+EVT2144,"April 27, 2019",Middleweight
+EVT2145,"April 27, 2019",Heavyweight
+EVT2146,"April 27, 2019",Welterweight
+EVT2147,"April 27, 2019",Light Heavyweight
+EVT2148,"April 27, 2019",Bantamweight
+EVT2149,"April 27, 2019",Lightweight
+EVT2150,"April 27, 2019",Women's Strawweight
+EVT2151,"April 20, 2019",Heavyweight
+EVT2152,"April 20, 2019",Lightweight
+EVT2153,"April 20, 2019",Women's Flyweight
+EVT2154,"April 20, 2019",Middleweight
+EVT2155,"April 20, 2019",Featherweight
+EVT2156,"April 20, 2019",Welterweight
+EVT2157,"April 20, 2019",Light Heavyweight
+EVT2158,"April 13, 2019",Lightweight
+EVT2159,"April 13, 2019",Middleweight
+EVT2160,"April 13, 2019",Light Heavyweight
+EVT2161,"April 13, 2019",Welterweight
+EVT2162,"April 13, 2019",Flyweight
+EVT2163,"April 13, 2019",Bantamweight
+EVT2164,"April 13, 2019",Women's Flyweight
+EVT2165,"March 30, 2019",Lightweight
+EVT2166,"March 30, 2019",Middleweight
+EVT2167,"March 30, 2019",Featherweight
+EVT2168,"March 30, 2019",Women's Strawweight
+EVT2169,"March 30, 2019",Light Heavyweight
+EVT2170,"March 30, 2019",Bantamweight
+EVT2171,"March 30, 2019",Women's Flyweight
+EVT2172,"March 23, 2019",Welterweight
+EVT2173,"March 23, 2019",Heavyweight
+EVT2174,"March 23, 2019",Lightweight
+EVT2175,"March 23, 2019",Flyweight
+EVT2176,"March 23, 2019",Featherweight
+EVT2177,"March 23, 2019",Women's Flyweight
+EVT2178,"March 23, 2019",Bantamweight
+EVT2179,"March 23, 2019",Women's Strawweight
+EVT2180,"March 16, 2019",Welterweight
+EVT2181,"March 16, 2019",Light Heavyweight
+EVT2182,"March 16, 2019",Bantamweight
+EVT2183,"March 16, 2019",Middleweight
+EVT2184,"March 16, 2019",Featherweight
+EVT2185,"March 16, 2019",Lightweight
+EVT2186,"March 16, 2019",Women's Flyweight
+EVT2187,"March 09, 2019",Heavyweight
+EVT2188,"March 09, 2019",Welterweight
+EVT2189,"March 09, 2019",Lightweight
+EVT2190,"March 09, 2019",Middleweight
+EVT2191,"March 09, 2019",Women's Bantamweight
+EVT2192,"March 09, 2019",Featherweight
+EVT2193,"March 09, 2019",Bantamweight
+EVT2194,"March 02, 2019",Light Heavyweight
+EVT2195,"March 02, 2019",Welterweight
+EVT2196,"March 02, 2019",Women's Strawweight
+EVT2197,"March 02, 2019",Bantamweight
+EVT2198,"March 02, 2019",Featherweight
+EVT2199,"March 02, 2019",Middleweight
+EVT2200,"March 02, 2019",Women's Bantamweight
+EVT2201,"February 23, 2019",Light Heavyweight
+EVT2202,"February 23, 2019",Heavyweight
+EVT2203,"February 23, 2019",Women's Flyweight
+EVT2204,"February 23, 2019",Bantamweight
+EVT2205,"February 23, 2019",Welterweight
+EVT2206,"February 23, 2019",Featherweight
+EVT2207,"February 23, 2019",Lightweight
+EVT2208,"February 17, 2019",Heavyweight
+EVT2209,"February 17, 2019",Lightweight
+EVT2210,"February 17, 2019",Women's Strawweight
+EVT2211,"February 17, 2019",Featherweight
+EVT2212,"February 17, 2019",Welterweight
+EVT2213,"February 17, 2019",Bantamweight
+EVT2214,"February 17, 2019",Women's Flyweight
+EVT2215,"February 09, 2019",Middleweight
+EVT2216,"February 09, 2019",Lightweight
+EVT2217,"February 09, 2019",Bantamweight
+EVT2218,"February 09, 2019",Women's Flyweight
+EVT2219,"February 09, 2019",Light Heavyweight
+EVT2220,"February 09, 2019",Featherweight
+EVT2221,"February 09, 2019",Flyweight
+EVT2222,"February 02, 2019",Bantamweight
+EVT2223,"February 02, 2019",Featherweight
+EVT2224,"February 02, 2019",Welterweight
+EVT2225,"February 02, 2019",Lightweight
+EVT2226,"February 02, 2019",Light Heavyweight
+EVT2227,"February 02, 2019",Women's Strawweight
+EVT2228,"February 02, 2019",Middleweight
+EVT2229,"February 02, 2019",Women's Flyweight
+EVT2230,"February 02, 2019",Heavyweight
+EVT2231,"February 02, 2019",Flyweight
+EVT2232,"January 19, 2019",Flyweight
+EVT2233,"January 19, 2019",Heavyweight
+EVT2234,"January 19, 2019",Lightweight
+EVT2235,"January 19, 2019",Women's Flyweight
+EVT2236,"January 19, 2019",Light Heavyweight
+EVT2237,"January 19, 2019",Bantamweight
+EVT2238,"January 19, 2019",Welterweight
+EVT2239,"December 29, 2018",Light Heavyweight
+EVT2240,"December 29, 2018",Women's Featherweight
+EVT2241,"December 29, 2018",Welterweight
+EVT2242,"December 29, 2018",Featherweight
+EVT2243,"December 29, 2018",Heavyweight
+EVT2244,"December 29, 2018",Bantamweight
+EVT2245,"December 29, 2018",Lightweight
+EVT2246,"December 29, 2018",Middleweight
+EVT2247,"December 15, 2018",Lightweight
+EVT2248,"December 15, 2018",Bantamweight
+EVT2249,"December 15, 2018",Welterweight
+EVT2250,"December 15, 2018",Middleweight
+EVT2251,"December 15, 2018",Featherweight
+EVT2252,"December 15, 2018",Light Heavyweight
+EVT2253,"December 15, 2018",Heavyweight
+EVT2254,"December 08, 2018",Featherweight
+EVT2255,"December 08, 2018",Women's Flyweight
+EVT2256,"December 08, 2018",Welterweight
+EVT2257,"December 08, 2018",Light Heavyweight
+EVT2258,"December 08, 2018",Women's Strawweight
+EVT2259,"December 08, 2018",Lightweight
+EVT2260,"December 08, 2018",Middleweight
+EVT2261,"December 08, 2018",Bantamweight
+EVT2262,"December 01, 2018",Heavyweight
+EVT2263,"December 01, 2018",Light Heavyweight
+EVT2264,"December 01, 2018",Welterweight
+EVT2265,"December 01, 2018",Featherweight
+EVT2266,"December 01, 2018",Flyweight
+EVT2267,"December 01, 2018",Lightweight
+EVT2268,"November 30, 2018",Welterweight
+EVT2269,"November 30, 2018",Heavyweight
+EVT2270,"November 30, 2018",Women's Featherweight
+EVT2271,"November 30, 2018",Bantamweight
+EVT2272,"November 30, 2018",Middleweight
+EVT2273,"November 30, 2018",Women's Flyweight
+EVT2274,"November 30, 2018",Featherweight
+EVT2275,"November 30, 2018",Flyweight
+EVT2276,"November 30, 2018",Lightweight
+EVT2277,"November 24, 2018",Heavyweight
+EVT2278,"November 24, 2018",Bantamweight
+EVT2279,"November 24, 2018",Welterweight
+EVT2280,"November 24, 2018",Women's Flyweight
+EVT2281,"November 24, 2018",Light Heavyweight
+EVT2282,"November 24, 2018",Women's Strawweight
+EVT2283,"November 24, 2018",Middleweight
+EVT2284,"November 17, 2018",Welterweight
+EVT2285,"November 17, 2018",Featherweight
+EVT2286,"November 17, 2018",Light Heavyweight
+EVT2287,"November 17, 2018",Middleweight
+EVT2288,"November 17, 2018",Bantamweight
+EVT2289,"November 17, 2018",Women's Strawweight
+EVT2290,"November 17, 2018",Flyweight
+EVT2291,"November 17, 2018",Lightweight
+EVT2292,"November 10, 2018",Featherweight
+EVT2293,"November 10, 2018",Welterweight
+EVT2294,"November 10, 2018",Women's Bantamweight
+EVT2295,"November 10, 2018",Lightweight
+EVT2296,"November 10, 2018",Women's Strawweight
+EVT2297,"November 10, 2018",Flyweight
+EVT2298,"November 10, 2018",Bantamweight
+EVT2299,"November 03, 2018",Heavyweight
+EVT2300,"November 03, 2018",Middleweight
+EVT2301,"November 03, 2018",Featherweight
+EVT2302,"November 03, 2018",Women's Flyweight
+EVT2303,"November 03, 2018",Welterweight
+EVT2304,"November 03, 2018",Lightweight
+EVT2305,"October 27, 2018",Light Heavyweight
+EVT2306,"October 27, 2018",Featherweight
+EVT2307,"October 27, 2018",Bantamweight
+EVT2308,"October 27, 2018",Welterweight
+EVT2309,"October 27, 2018",Lightweight
+EVT2310,"October 27, 2018",Women's Bantamweight
+EVT2311,"October 27, 2018",Heavyweight
+EVT2312,"October 06, 2018",Lightweight
+EVT2313,"October 06, 2018",Light Heavyweight
+EVT2314,"October 06, 2018",Heavyweight
+EVT2315,"October 06, 2018",Women's Strawweight
+EVT2316,"October 06, 2018",Flyweight
+EVT2317,"October 06, 2018",Welterweight
+EVT2318,"October 06, 2018",Women's Bantamweight
+EVT2319,"September 22, 2018",Light Heavyweight
+EVT2320,"September 22, 2018",Welterweight
+EVT2321,"September 22, 2018",Bantamweight
+EVT2322,"September 22, 2018",Women's Strawweight
+EVT2323,"September 22, 2018",Lightweight
+EVT2324,"September 22, 2018",Heavyweight
+EVT2325,"September 22, 2018",Women's Flyweight
+EVT2326,"September 22, 2018",Middleweight
+EVT2327,"September 15, 2018",Heavyweight
+EVT2328,"September 15, 2018",Light Heavyweight
+EVT2329,"September 15, 2018",Welterweight
+EVT2330,"September 15, 2018",Middleweight
+EVT2331,"September 15, 2018",Bantamweight
+EVT2332,"September 15, 2018",Lightweight
+EVT2333,"September 08, 2018",Welterweight
+EVT2334,"September 08, 2018",Women's Strawweight
+EVT2335,"September 08, 2018",Featherweight
+EVT2336,"September 08, 2018",Bantamweight
+EVT2337,"September 08, 2018",Middleweight
+EVT2338,"September 08, 2018",Lightweight
+EVT2339,"September 08, 2018",Women's Bantamweight
+EVT2340,"September 08, 2018",Flyweight
+EVT2341,"August 25, 2018",Lightweight
+EVT2342,"August 25, 2018",Featherweight
+EVT2343,"August 25, 2018",Women's Strawweight
+EVT2344,"August 25, 2018",Welterweight
+EVT2345,"August 25, 2018",Flyweight
+EVT2346,"August 25, 2018",Middleweight
+EVT2347,"August 25, 2018",Bantamweight
+EVT2348,"August 25, 2018",Women's Flyweight
+EVT2349,"August 04, 2018",Bantamweight
+EVT2350,"August 04, 2018",Flyweight
+EVT2351,"August 04, 2018",Featherweight
+EVT2352,"August 04, 2018",Women's Strawweight
+EVT2353,"August 04, 2018",Middleweight
+EVT2354,"July 28, 2018",Lightweight
+EVT2355,"July 28, 2018",Featherweight
+EVT2356,"July 28, 2018",Women's Strawweight
+EVT2357,"July 28, 2018",Welterweight
+EVT2358,"July 28, 2018",Light Heavyweight
+EVT2359,"July 28, 2018",Women's Flyweight
+EVT2360,"July 28, 2018",Flyweight
+EVT2361,"July 22, 2018",Light Heavyweight
+EVT2362,"July 22, 2018",Middleweight
+EVT2363,"July 22, 2018",Heavyweight
+EVT2364,"July 22, 2018",Welterweight
+EVT2365,"July 22, 2018",Lightweight
+EVT2366,"July 22, 2018",Featherweight
+EVT2367,"July 22, 2018",Bantamweight
+EVT2368,"July 14, 2018",Heavyweight
+EVT2369,"July 14, 2018",Welterweight
+EVT2370,"July 14, 2018",Featherweight
+EVT2371,"July 14, 2018",Women's Bantamweight
+EVT2372,"July 14, 2018",Bantamweight
+EVT2373,"July 14, 2018",Flyweight
+EVT2374,"July 14, 2018",Women's Flyweight
+EVT2375,"July 14, 2018",Women's Strawweight
+EVT2376,"July 07, 2018",Heavyweight
+EVT2377,"July 07, 2018",Welterweight
+EVT2378,"July 07, 2018",Lightweight
+EVT2379,"July 07, 2018",Light Heavyweight
+EVT2380,"July 07, 2018",Middleweight
+EVT2381,"July 07, 2018",Bantamweight
+EVT2382,"July 07, 2018",Women's Strawweight
+EVT2383,"July 06, 2018",Middleweight
+EVT2384,"July 06, 2018",Lightweight
+EVT2385,"July 06, 2018",Featherweight
+EVT2386,"July 06, 2018",Women's Flyweight
+EVT2387,"June 23, 2018",Welterweight
+EVT2388,"June 23, 2018",Light Heavyweight
+EVT2389,"June 23, 2018",Women's Flyweight
+EVT2390,"June 23, 2018",Bantamweight
+EVT2391,"June 23, 2018",Featherweight
+EVT2392,"June 23, 2018",Women's Strawweight
+EVT2393,"June 23, 2018",Flyweight
+EVT2394,"June 09, 2018",Middleweight
+EVT2395,"June 09, 2018",Welterweight
+EVT2396,"June 09, 2018",Women's Featherweight
+EVT2397,"June 09, 2018",Heavyweight
+EVT2398,"June 09, 2018",Women's Strawweight
+EVT2399,"June 09, 2018",Featherweight
+EVT2400,"June 09, 2018",Light Heavyweight
+EVT2401,"June 09, 2018",Flyweight
+EVT2402,"June 09, 2018",Lightweight
+EVT2403,"June 01, 2018",Bantamweight
+EVT2404,"June 01, 2018",Lightweight
+EVT2405,"June 01, 2018",Heavyweight
+EVT2406,"June 01, 2018",Welterweight
+EVT2407,"June 01, 2018",Featherweight
+EVT2408,"June 01, 2018",Light Heavyweight
+EVT2409,"June 01, 2018",Women's Flyweight
+EVT2410,"June 01, 2018",Flyweight
+EVT2411,"May 27, 2018",Welterweight
+EVT2412,"May 27, 2018",Featherweight
+EVT2413,"May 27, 2018",Middleweight
+EVT2414,"May 27, 2018",Women's Bantamweight
+EVT2415,"May 27, 2018",Women's Flyweight
+EVT2416,"May 19, 2018",Welterweight
+EVT2417,"May 19, 2018",Women's Strawweight
+EVT2418,"May 19, 2018",Light Heavyweight
+EVT2419,"May 19, 2018",Bantamweight
+EVT2420,"May 19, 2018",Women's Flyweight
+EVT2421,"May 19, 2018",Flyweight
+EVT2422,"May 19, 2018",Featherweight
+EVT2423,"May 19, 2018",Lightweight
+EVT2424,"May 12, 2018",Women's Bantamweight
+EVT2425,"May 12, 2018",Middleweight
+EVT2426,"May 12, 2018",Women's Strawweight
+EVT2427,"May 12, 2018",Bantamweight
+EVT2428,"May 12, 2018",Heavyweight
+EVT2429,"May 12, 2018",Lightweight
+EVT2430,"May 12, 2018",Welterweight
+EVT2431,"April 21, 2018",Lightweight
+EVT2432,"April 21, 2018",Featherweight
+EVT2433,"April 21, 2018",Heavyweight
+EVT2434,"April 21, 2018",Middleweight
+EVT2435,"April 21, 2018",Bantamweight
+EVT2436,"April 21, 2018",Welterweight
+EVT2437,"April 21, 2018",Light Heavyweight
+EVT2438,"April 14, 2018",Lightweight
+EVT2439,"April 14, 2018",Welterweight
+EVT2440,"April 14, 2018",Middleweight
+EVT2441,"April 14, 2018",Women's Strawweight
+EVT2442,"April 14, 2018",Flyweight
+EVT2443,"April 14, 2018",Women's Flyweight
+EVT2444,"April 14, 2018",Heavyweight
+EVT2445,"April 14, 2018",Bantamweight
+EVT2446,"April 07, 2018",Lightweight
+EVT2447,"April 07, 2018",Women's Strawweight
+EVT2448,"April 07, 2018",Featherweight
+EVT2449,"April 07, 2018",Women's Flyweight
+EVT2450,"April 07, 2018",Light Heavyweight
+EVT2451,"March 17, 2018",Heavyweight
+EVT2452,"March 17, 2018",Light Heavyweight
+EVT2453,"March 17, 2018",Bantamweight
+EVT2454,"March 17, 2018",Welterweight
+EVT2455,"March 17, 2018",Middleweight
+EVT2456,"March 17, 2018",Featherweight
+EVT2457,"March 17, 2018",Lightweight
+EVT2458,"March 03, 2018",Women's Featherweight
+EVT2459,"March 03, 2018",Featherweight
+EVT2460,"March 03, 2018",Bantamweight
+EVT2461,"March 03, 2018",Heavyweight
+EVT2462,"March 03, 2018",Women's Bantamweight
+EVT2463,"March 03, 2018",Women's Strawweight
+EVT2464,"March 03, 2018",Lightweight
+EVT2465,"March 03, 2018",Middleweight
+EVT2466,"March 03, 2018",Welterweight
+EVT2467,"March 03, 2018",Light Heavyweight
+EVT2468,"February 24, 2018",Featherweight
+EVT2469,"February 24, 2018",Women's Strawweight
+EVT2470,"February 24, 2018",Light Heavyweight
+EVT2471,"February 24, 2018",Welterweight
+EVT2472,"February 24, 2018",Bantamweight
+EVT2473,"February 24, 2018",Women's Bantamweight
+EVT2474,"February 24, 2018",Flyweight
+EVT2475,"February 18, 2018",Welterweight
+EVT2476,"February 18, 2018",Heavyweight
+EVT2477,"February 18, 2018",Lightweight
+EVT2478,"February 18, 2018",Featherweight
+EVT2479,"February 18, 2018",Flyweight
+EVT2480,"February 18, 2018",Women's Bantamweight
+EVT2481,"February 18, 2018",Middleweight
+EVT2482,"February 10, 2018",Middleweight
+EVT2483,"February 10, 2018",Heavyweight
+EVT2484,"February 10, 2018",Welterweight
+EVT2485,"February 10, 2018",Light Heavyweight
+EVT2486,"February 10, 2018",Lightweight
+EVT2487,"February 10, 2018",Featherweight
+EVT2488,"February 10, 2018",Flyweight
+EVT2489,"February 10, 2018",Bantamweight
+EVT2490,"February 03, 2018",Middleweight
+EVT2491,"February 03, 2018",Women's Flyweight
+EVT2492,"February 03, 2018",Lightweight
+EVT2493,"February 03, 2018",Heavyweight
+EVT2494,"February 03, 2018",Bantamweight
+EVT2495,"February 03, 2018",Welterweight
+EVT2496,"February 03, 2018",Women's Strawweight
+EVT2497,"February 03, 2018",Flyweight
+EVT2498,"January 27, 2018",Middleweight
+EVT2499,"January 27, 2018",Featherweight
+EVT2500,"January 27, 2018",Lightweight
+EVT2501,"January 27, 2018",Welterweight
+EVT2502,"January 27, 2018",Women's Flyweight
+EVT2503,"January 27, 2018",Women's Strawweight
+EVT2504,"January 20, 2018",Heavyweight
+EVT2505,"January 20, 2018",Light Heavyweight
+EVT2506,"January 20, 2018",Featherweight
+EVT2507,"January 20, 2018",Bantamweight
+EVT2508,"January 20, 2018",Welterweight
+EVT2509,"January 20, 2018",Flyweight
+EVT2510,"January 20, 2018",Lightweight
+EVT2511,"January 14, 2018",Featherweight
+EVT2512,"January 14, 2018",Women's Flyweight
+EVT2513,"January 14, 2018",Welterweight
+EVT2514,"January 14, 2018",Lightweight
+EVT2515,"January 14, 2018",Women's Bantamweight
+EVT2516,"January 14, 2018",Bantamweight
+EVT2517,"January 14, 2018",Women's Strawweight
+EVT2518,"December 30, 2017",Women's Featherweight
+EVT2519,"December 30, 2017",Lightweight
+EVT2520,"December 30, 2017",Women's Strawweight
+EVT2521,"December 30, 2017",Welterweight
+EVT2522,"December 30, 2017",Light Heavyweight
+EVT2523,"December 30, 2017",Featherweight
+EVT2524,"December 30, 2017",Middleweight
+EVT2525,"December 30, 2017",Flyweight
+EVT2526,"December 30, 2017",Bantamweight
+EVT2527,"December 16, 2017",Welterweight
+EVT2528,"December 16, 2017",Featherweight
+EVT2529,"December 16, 2017",Light Heavyweight
+EVT2530,"December 16, 2017",Middleweight
+EVT2531,"December 16, 2017",Lightweight
+EVT2532,"December 09, 2017",Featherweight
+EVT2533,"December 09, 2017",Bantamweight
+EVT2534,"December 09, 2017",Lightweight
+EVT2535,"December 09, 2017",Middleweight
+EVT2536,"December 09, 2017",Women's Flyweight
+EVT2537,"December 02, 2017",Featherweight
+EVT2538,"December 02, 2017",Heavyweight
+EVT2539,"December 02, 2017",Flyweight
+EVT2540,"December 02, 2017",Lightweight
+EVT2541,"December 02, 2017",Women's Strawweight
+EVT2542,"December 02, 2017",Welterweight
+EVT2543,"December 02, 2017",Light Heavyweight
+EVT2544,"December 01, 2017",Women's Flyweight
+EVT2545,"December 01, 2017",Bantamweight
+EVT2546,"December 01, 2017",Middleweight
+EVT2547,"November 25, 2017",Middleweight
+EVT2548,"November 25, 2017",Welterweight
+EVT2549,"November 25, 2017",Featherweight
+EVT2550,"November 25, 2017",Women's Strawweight
+EVT2551,"November 25, 2017",Heavyweight
+EVT2552,"November 25, 2017",Women's Bantamweight
+EVT2553,"November 18, 2017",Heavyweight
+EVT2554,"November 18, 2017",Women's Flyweight
+EVT2555,"November 18, 2017",Welterweight
+EVT2556,"November 18, 2017",Middleweight
+EVT2557,"November 18, 2017",Catch Weight
+EVT2558,"November 18, 2017",Flyweight
+EVT2559,"November 18, 2017",Lightweight
+EVT2560,"November 18, 2017",Women's Strawweight
+EVT2561,"November 11, 2017",Lightweight
+EVT2562,"November 11, 2017",Welterweight
+EVT2563,"November 11, 2017",Heavyweight
+EVT2564,"November 11, 2017",Middleweight
+EVT2565,"November 11, 2017",Bantamweight
+EVT2566,"November 11, 2017",Women's Strawweight
+EVT2567,"November 11, 2017",Light Heavyweight
+EVT2568,"November 04, 2017",Middleweight
+EVT2569,"November 04, 2017",Bantamweight
+EVT2570,"November 04, 2017",Women's Strawweight
+EVT2571,"November 04, 2017",Welterweight
+EVT2572,"November 04, 2017",Lightweight
+EVT2573,"November 04, 2017",Heavyweight
+EVT2574,"November 04, 2017",Light Heavyweight
+EVT2575,"October 28, 2017",Middleweight
+EVT2576,"October 28, 2017",Welterweight
+EVT2577,"October 28, 2017",Bantamweight
+EVT2578,"October 28, 2017",Lightweight
+EVT2579,"October 28, 2017",Flyweight
+EVT2580,"October 28, 2017",Heavyweight
+EVT2581,"October 21, 2017",Welterweight
+EVT2582,"October 21, 2017",Women's Strawweight
+EVT2583,"October 21, 2017",Light Heavyweight
+EVT2584,"October 21, 2017",Middleweight
+EVT2585,"October 21, 2017",Lightweight
+EVT2586,"October 21, 2017",Bantamweight
+EVT2587,"October 21, 2017",Featherweight
+EVT2588,"October 21, 2017",Women's Bantamweight
+EVT2589,"October 07, 2017",Lightweight
+EVT2590,"October 07, 2017",Flyweight
+EVT2591,"October 07, 2017",Heavyweight
+EVT2592,"October 07, 2017",Women's Flyweight
+EVT2593,"October 07, 2017",Bantamweight
+EVT2594,"October 07, 2017",Women's Strawweight
+EVT2595,"October 07, 2017",Middleweight
+EVT2596,"September 22, 2017",Light Heavyweight
+EVT2597,"September 22, 2017",Women's Strawweight
+EVT2598,"September 22, 2017",Lightweight
+EVT2599,"September 22, 2017",Featherweight
+EVT2600,"September 22, 2017",Flyweight
+EVT2601,"September 22, 2017",Welterweight
+EVT2602,"September 16, 2017",Middleweight
+EVT2603,"September 16, 2017",Welterweight
+EVT2604,"September 16, 2017",Lightweight
+EVT2605,"September 16, 2017",Heavyweight
+EVT2606,"September 09, 2017",Women's Bantamweight
+EVT2607,"September 09, 2017",Welterweight
+EVT2608,"September 09, 2017",Flyweight
+EVT2609,"September 09, 2017",Light Heavyweight
+EVT2610,"September 09, 2017",Featherweight
+EVT2611,"September 09, 2017",Lightweight
+EVT2612,"September 09, 2017",Heavyweight
+EVT2613,"September 02, 2017",Heavyweight
+EVT2614,"September 02, 2017",Middleweight
+EVT2615,"September 02, 2017",Women's Bantamweight
+EVT2616,"September 02, 2017",Welterweight
+EVT2617,"September 02, 2017",Lightweight
+EVT2618,"September 02, 2017",Light Heavyweight
+EVT2619,"September 02, 2017",Featherweight
+EVT2620,"August 05, 2017",Flyweight
+EVT2621,"August 05, 2017",Women's Strawweight
+EVT2622,"August 05, 2017",Welterweight
+EVT2623,"August 05, 2017",Featherweight
+EVT2624,"August 05, 2017",Middleweight
+EVT2625,"August 05, 2017",Bantamweight
+EVT2626,"August 05, 2017",Lightweight
+EVT2627,"July 29, 2017",Light Heavyweight
+EVT2628,"July 29, 2017",Welterweight
+EVT2629,"July 29, 2017",Women's Featherweight
+EVT2630,"July 29, 2017",Featherweight
+EVT2631,"July 29, 2017",Catch Weight
+EVT2632,"July 29, 2017",Women's Strawweight
+EVT2633,"July 29, 2017",Flyweight
+EVT2634,"July 29, 2017",Lightweight
+EVT2635,"July 22, 2017",Middleweight
+EVT2636,"July 22, 2017",Featherweight
+EVT2637,"July 22, 2017",Light Heavyweight
+EVT2638,"July 22, 2017",Bantamweight
+EVT2639,"July 22, 2017",Welterweight
+EVT2640,"July 22, 2017",Heavyweight
+EVT2641,"July 22, 2017",Lightweight
+EVT2642,"July 16, 2017",Welterweight
+EVT2643,"July 16, 2017",Women's Strawweight
+EVT2644,"July 16, 2017",Lightweight
+EVT2645,"July 16, 2017",Middleweight
+EVT2646,"July 16, 2017",Light Heavyweight
+EVT2647,"July 16, 2017",Heavyweight
+EVT2648,"July 16, 2017",Flyweight
+EVT2649,"July 16, 2017",Bantamweight
+EVT2650,"July 16, 2017",Women's Bantamweight
+EVT2651,"July 08, 2017",Middleweight
+EVT2652,"July 08, 2017",Heavyweight
+EVT2653,"July 08, 2017",Lightweight
+EVT2654,"July 08, 2017",Bantamweight
+EVT2655,"July 08, 2017",Welterweight
+EVT2656,"July 08, 2017",Featherweight
+EVT2657,"July 08, 2017",Light Heavyweight
+EVT2658,"July 07, 2017",Lightweight
+EVT2659,"July 07, 2017",Welterweight
+EVT2660,"July 07, 2017",Light Heavyweight
+EVT2661,"July 07, 2017",Middleweight
+EVT2662,"July 07, 2017",Women's Strawweight
+EVT2663,"July 07, 2017",Featherweight
+EVT2664,"June 25, 2017",Lightweight
+EVT2665,"June 25, 2017",Middleweight
+EVT2666,"June 25, 2017",Women's Strawweight
+EVT2667,"June 25, 2017",Light Heavyweight
+EVT2668,"June 25, 2017",Welterweight
+EVT2669,"June 25, 2017",Featherweight
+EVT2670,"June 17, 2017",Women's Bantamweight
+EVT2671,"June 17, 2017",Heavyweight
+EVT2672,"June 17, 2017",Welterweight
+EVT2673,"June 17, 2017",Lightweight
+EVT2674,"June 17, 2017",Featherweight
+EVT2675,"June 17, 2017",Flyweight
+EVT2676,"June 17, 2017",Bantamweight
+EVT2677,"June 10, 2017",Heavyweight
+EVT2678,"June 10, 2017",Middleweight
+EVT2679,"June 10, 2017",Lightweight
+EVT2680,"June 10, 2017",Light Heavyweight
+EVT2681,"June 10, 2017",Flyweight
+EVT2682,"June 10, 2017",Featherweight
+EVT2683,"June 10, 2017",Welterweight
+EVT2684,"June 10, 2017",Women's Strawweight
+EVT2685,"June 03, 2017",Featherweight
+EVT2686,"June 03, 2017",Women's Strawweight
+EVT2687,"June 03, 2017",Middleweight
+EVT2688,"June 03, 2017",Welterweight
+EVT2689,"June 03, 2017",Bantamweight
+EVT2690,"June 03, 2017",Flyweight
+EVT2691,"May 28, 2017",Light Heavyweight
+EVT2692,"May 28, 2017",Welterweight
+EVT2693,"May 28, 2017",Middleweight
+EVT2694,"May 28, 2017",Bantamweight
+EVT2695,"May 28, 2017",Lightweight
+EVT2696,"May 13, 2017",Heavyweight
+EVT2697,"May 13, 2017",Women's Strawweight
+EVT2698,"May 13, 2017",Welterweight
+EVT2699,"May 13, 2017",Featherweight
+EVT2700,"May 13, 2017",Middleweight
+EVT2701,"May 13, 2017",Lightweight
+EVT2702,"May 13, 2017",Light Heavyweight
+EVT2703,"April 22, 2017",Featherweight
+EVT2704,"April 22, 2017",Lightweight
+EVT2705,"April 22, 2017",Light Heavyweight
+EVT2706,"April 22, 2017",Bantamweight
+EVT2707,"April 22, 2017",Welterweight
+EVT2708,"April 22, 2017",Middleweight
+EVT2709,"April 22, 2017",Flyweight
+EVT2710,"April 22, 2017",Women's Strawweight
+EVT2711,"April 22, 2017",Women's Bantamweight
+EVT2712,"April 15, 2017",Flyweight
+EVT2713,"April 15, 2017",Women's Strawweight
+EVT2714,"April 15, 2017",Middleweight
+EVT2715,"April 15, 2017",Featherweight
+EVT2716,"April 15, 2017",Heavyweight
+EVT2717,"April 15, 2017",Bantamweight
+EVT2718,"April 15, 2017",Lightweight
+EVT2719,"April 15, 2017",Light Heavyweight
+EVT2720,"April 15, 2017",Welterweight
+EVT2721,"April 15, 2017",Women's Bantamweight
+EVT2722,"April 08, 2017",Light Heavyweight
+EVT2723,"April 08, 2017",Middleweight
+EVT2724,"April 08, 2017",Women's Strawweight
+EVT2725,"April 08, 2017",Welterweight
+EVT2726,"April 08, 2017",Lightweight
+EVT2727,"April 08, 2017",Featherweight
+EVT2728,"April 08, 2017",Women's Bantamweight
+EVT2729,"April 08, 2017",Flyweight
+EVT2730,"March 18, 2017",Light Heavyweight
+EVT2731,"March 18, 2017",Welterweight
+EVT2732,"March 18, 2017",Catch Weight
+EVT2733,"March 18, 2017",Featherweight
+EVT2734,"March 18, 2017",Lightweight
+EVT2735,"March 18, 2017",Heavyweight
+EVT2736,"March 18, 2017",Middleweight
+EVT2737,"March 18, 2017",Women's Bantamweight
+EVT2738,"March 11, 2017",Middleweight
+EVT2739,"March 11, 2017",Light Heavyweight
+EVT2740,"March 11, 2017",Lightweight
+EVT2741,"March 11, 2017",Flyweight
+EVT2742,"March 11, 2017",Women's Bantamweight
+EVT2743,"March 11, 2017",Welterweight
+EVT2744,"March 11, 2017",Bantamweight
+EVT2745,"March 11, 2017",Featherweight
+EVT2746,"March 04, 2017",Welterweight
+EVT2747,"March 04, 2017",Lightweight
+EVT2748,"March 04, 2017",Middleweight
+EVT2749,"March 04, 2017",Women's Strawweight
+EVT2750,"March 04, 2017",Heavyweight
+EVT2751,"March 04, 2017",Featherweight
+EVT2752,"March 04, 2017",Bantamweight
+EVT2753,"March 04, 2017",Light Heavyweight
+EVT2754,"February 19, 2017",Heavyweight
+EVT2755,"February 19, 2017",Middleweight
+EVT2756,"February 19, 2017",Featherweight
+EVT2757,"February 19, 2017",Women's Bantamweight
+EVT2758,"February 19, 2017",Lightweight
+EVT2759,"February 19, 2017",Welterweight
+EVT2760,"February 19, 2017",Women's Strawweight
+EVT2761,"February 19, 2017",Bantamweight
+EVT2762,"February 11, 2017",Women's Featherweight
+EVT2763,"February 11, 2017",Middleweight
+EVT2764,"February 11, 2017",Light Heavyweight
+EVT2765,"February 11, 2017",Lightweight
+EVT2766,"February 11, 2017",Welterweight
+EVT2767,"February 11, 2017",Flyweight
+EVT2768,"February 11, 2017",Featherweight
+EVT2769,"February 04, 2017",Featherweight
+EVT2770,"February 04, 2017",Women's Strawweight
+EVT2771,"February 04, 2017",Lightweight
+EVT2772,"February 04, 2017",Light Heavyweight
+EVT2773,"February 04, 2017",Heavyweight
+EVT2774,"February 04, 2017",Bantamweight
+EVT2775,"February 04, 2017",Welterweight
+EVT2776,"January 28, 2017",Women's Bantamweight
+EVT2777,"January 28, 2017",Welterweight
+EVT2778,"January 28, 2017",Heavyweight
+EVT2779,"January 28, 2017",Featherweight
+EVT2780,"January 28, 2017",Middleweight
+EVT2781,"January 28, 2017",Bantamweight
+EVT2782,"January 28, 2017",Light Heavyweight
+EVT2783,"January 28, 2017",Flyweight
+EVT2784,"January 28, 2017",Lightweight
+EVT2785,"January 15, 2017",Featherweight
+EVT2786,"January 15, 2017",Lightweight
+EVT2787,"January 15, 2017",Welterweight
+EVT2788,"January 15, 2017",Flyweight
+EVT2789,"January 15, 2017",Bantamweight
+EVT2790,"January 15, 2017",Heavyweight
+EVT2791,"January 15, 2017",Women's Strawweight
+EVT2792,"January 15, 2017",Light Heavyweight
+EVT2793,"December 30, 2016",Women's Bantamweight
+EVT2794,"December 30, 2016",Bantamweight
+EVT2795,"December 30, 2016",Welterweight
+EVT2796,"December 30, 2016",Flyweight
+EVT2797,"December 30, 2016",Middleweight
+EVT2798,"December 17, 2016",Women's Strawweight
+EVT2799,"December 17, 2016",Welterweight
+EVT2800,"December 17, 2016",Bantamweight
+EVT2801,"December 17, 2016",Light Heavyweight
+EVT2802,"December 17, 2016",Featherweight
+EVT2803,"December 17, 2016",Lightweight
+EVT2804,"December 17, 2016",Women's Bantamweight
+EVT2805,"December 17, 2016",Flyweight
+EVT2806,"December 10, 2016",Featherweight
+EVT2807,"December 10, 2016",Welterweight
+EVT2808,"December 10, 2016",Middleweight
+EVT2809,"December 10, 2016",Light Heavyweight
+EVT2810,"December 10, 2016",Lightweight
+EVT2811,"December 10, 2016",Women's Strawweight
+EVT2812,"December 10, 2016",Bantamweight
+EVT2813,"December 10, 2016",Flyweight
+EVT2814,"December 09, 2016",Heavyweight
+EVT2815,"December 09, 2016",Light Heavyweight
+EVT2816,"December 09, 2016",Women's Strawweight
+EVT2817,"December 09, 2016",Welterweight
+EVT2818,"December 09, 2016",Middleweight
+EVT2819,"December 09, 2016",Featherweight
+EVT2820,"December 09, 2016",Lightweight
+EVT2821,"December 03, 2016",Flyweight
+EVT2822,"December 03, 2016",Welterweight
+EVT2823,"December 03, 2016",Light Heavyweight
+EVT2824,"December 03, 2016",Women's Bantamweight
+EVT2825,"December 03, 2016",Featherweight
+EVT2826,"December 03, 2016",Bantamweight
+EVT2827,"December 03, 2016",Lightweight
+EVT2828,"December 03, 2016",Women's Strawweight
+EVT2829,"December 03, 2016",Middleweight
+EVT2830,"November 26, 2016",Middleweight
+EVT2831,"November 26, 2016",Lightweight
+EVT2832,"November 26, 2016",Welterweight
+EVT2833,"November 26, 2016",Light Heavyweight
+EVT2834,"November 26, 2016",Women's Strawweight
+EVT2835,"November 26, 2016",Flyweight
+EVT2836,"November 26, 2016",Featherweight
+EVT2837,"November 19, 2016",Light Heavyweight
+EVT2838,"November 19, 2016",Bantamweight
+EVT2839,"November 19, 2016",Women's Strawweight
+EVT2840,"November 19, 2016",Middleweight
+EVT2841,"November 19, 2016",Welterweight
+EVT2842,"November 19, 2016",Heavyweight
+EVT2843,"November 19, 2016",Lightweight
+EVT2844,"November 19, 2016",Featherweight
+EVT2845,"November 19, 2016",Flyweight
+EVT2846,"November 19, 2016",Women's Bantamweight
+EVT2847,"November 12, 2016",Lightweight
+EVT2848,"November 12, 2016",Welterweight
+EVT2849,"November 12, 2016",Women's Strawweight
+EVT2850,"November 12, 2016",Middleweight
+EVT2851,"November 12, 2016",Women's Bantamweight
+EVT2852,"November 12, 2016",Featherweight
+EVT2853,"November 12, 2016",Catch Weight
+EVT2854,"November 05, 2016",Lightweight
+EVT2855,"November 05, 2016",Featherweight
+EVT2856,"November 05, 2016",Women's Strawweight
+EVT2857,"November 05, 2016",Bantamweight
+EVT2858,"November 05, 2016",Catch Weight
+EVT2859,"November 05, 2016",Welterweight
+EVT2860,"November 05, 2016",Middleweight
+EVT2861,"October 08, 2016",Middleweight
+EVT2862,"October 08, 2016",Light Heavyweight
+EVT2863,"October 08, 2016",Heavyweight
+EVT2864,"October 08, 2016",Featherweight
+EVT2865,"October 08, 2016",Bantamweight
+EVT2866,"October 08, 2016",Welterweight
+EVT2867,"October 08, 2016",Lightweight
+EVT2868,"October 01, 2016",Bantamweight
+EVT2869,"October 01, 2016",Lightweight
+EVT2870,"October 01, 2016",Welterweight
+EVT2871,"October 01, 2016",Flyweight
+EVT2872,"October 01, 2016",Light Heavyweight
+EVT2873,"October 01, 2016",Featherweight
+EVT2874,"October 01, 2016",Heavyweight
+EVT2875,"October 01, 2016",Middleweight
+EVT2876,"October 01, 2016",Women's Bantamweight
+EVT2877,"September 24, 2016",Catch Weight
+EVT2878,"September 24, 2016",Featherweight
+EVT2879,"September 24, 2016",Heavyweight
+EVT2880,"September 24, 2016",Lightweight
+EVT2881,"September 24, 2016",Middleweight
+EVT2882,"September 24, 2016",Bantamweight
+EVT2883,"September 24, 2016",Flyweight
+EVT2884,"September 24, 2016",Welterweight
+EVT2885,"September 17, 2016",Lightweight
+EVT2886,"September 17, 2016",Middleweight
+EVT2887,"September 17, 2016",Welterweight
+EVT2888,"September 17, 2016",Featherweight
+EVT2889,"September 17, 2016",Bantamweight
+EVT2890,"September 10, 2016",Heavyweight
+EVT2891,"September 10, 2016",Welterweight
+EVT2892,"September 10, 2016",Bantamweight
+EVT2893,"September 10, 2016",Women's Strawweight
+EVT2894,"September 10, 2016",Women's Bantamweight
+EVT2895,"September 10, 2016",Middleweight
+EVT2896,"September 10, 2016",Lightweight
+EVT2897,"September 03, 2016",Heavyweight
+EVT2898,"September 03, 2016",Light Heavyweight
+EVT2899,"September 03, 2016",Lightweight
+EVT2900,"September 03, 2016",Welterweight
+EVT2901,"September 03, 2016",Women's Bantamweight
+EVT2902,"September 03, 2016",Bantamweight
+EVT2903,"September 03, 2016",Middleweight
+EVT2904,"August 27, 2016",Welterweight
+EVT2905,"August 27, 2016",Featherweight
+EVT2906,"August 27, 2016",Women's Strawweight
+EVT2907,"August 27, 2016",Lightweight
+EVT2908,"August 27, 2016",Middleweight
+EVT2909,"August 20, 2016",Welterweight
+EVT2910,"August 20, 2016",Light Heavyweight
+EVT2911,"August 20, 2016",Bantamweight
+EVT2912,"August 20, 2016",Women's Bantamweight
+EVT2913,"August 20, 2016",Featherweight
+EVT2914,"August 20, 2016",Women's Strawweight
+EVT2915,"August 20, 2016",Middleweight
+EVT2916,"August 06, 2016",Featherweight
+EVT2917,"August 06, 2016",Middleweight
+EVT2918,"August 06, 2016",Welterweight
+EVT2919,"August 06, 2016",Women's Strawweight
+EVT2920,"August 06, 2016",Heavyweight
+EVT2921,"August 06, 2016",Lightweight
+EVT2922,"July 30, 2016",Welterweight
+EVT2923,"July 30, 2016",Women's Strawweight
+EVT2924,"July 30, 2016",Bantamweight
+EVT2925,"July 30, 2016",Flyweight
+EVT2926,"July 30, 2016",Light Heavyweight
+EVT2927,"July 30, 2016",Heavyweight
+EVT2928,"July 30, 2016",Lightweight
+EVT2929,"July 23, 2016",Women's Bantamweight
+EVT2930,"July 23, 2016",Lightweight
+EVT2931,"July 23, 2016",Heavyweight
+EVT2932,"July 23, 2016",Women's Strawweight
+EVT2933,"July 23, 2016",Bantamweight
+EVT2934,"July 23, 2016",Featherweight
+EVT2935,"July 23, 2016",Welterweight
+EVT2936,"July 13, 2016",Bantamweight
+EVT2937,"July 13, 2016",Lightweight
+EVT2938,"July 13, 2016",Middleweight
+EVT2939,"July 13, 2016",Heavyweight
+EVT2940,"July 13, 2016",Welterweight
+EVT2941,"July 13, 2016",Flyweight
+EVT2942,"July 13, 2016",Women's Bantamweight
+EVT2943,"July 13, 2016",Women's Strawweight
+EVT2944,"July 09, 2016",Women's Bantamweight
+EVT2945,"July 09, 2016",Heavyweight
+EVT2946,"July 09, 2016",Light Heavyweight
+EVT2947,"July 09, 2016",Featherweight
+EVT2948,"July 09, 2016",Welterweight
+EVT2949,"July 09, 2016",Bantamweight
+EVT2950,"July 09, 2016",Lightweight
+EVT2951,"July 09, 2016",Middleweight
+EVT2952,"July 08, 2016",Women's Strawweight
+EVT2953,"July 08, 2016",Light Heavyweight
+EVT2954,"July 08, 2016",Lightweight
+EVT2955,"July 08, 2016",Featherweight
+EVT2956,"July 08, 2016",Flyweight
+EVT2957,"July 08, 2016",Middleweight
+EVT2958,"July 08, 2016",Welterweight
+EVT2959,"July 07, 2016",Lightweight
+EVT2960,"July 07, 2016",Heavyweight
+EVT2961,"July 07, 2016",Welterweight
+EVT2962,"July 07, 2016",Bantamweight
+EVT2963,"June 18, 2016",Welterweight
+EVT2964,"June 18, 2016",Light Heavyweight
+EVT2965,"June 18, 2016",Lightweight
+EVT2966,"June 18, 2016",Women's Flyweight
+EVT2967,"June 18, 2016",Middleweight
+EVT2968,"June 18, 2016",Bantamweight
+EVT2969,"June 18, 2016",Women's Strawweight
+EVT2970,"June 18, 2016",Flyweight
+EVT2971,"June 04, 2016",Middleweight
+EVT2972,"June 04, 2016",Bantamweight
+EVT2973,"June 04, 2016",Featherweight
+EVT2974,"June 04, 2016",Lightweight
+EVT2975,"June 04, 2016",Women's Strawweight
+EVT2976,"June 04, 2016",Welterweight
+EVT2977,"June 04, 2016",Light Heavyweight
+EVT2978,"May 29, 2016",Bantamweight
+EVT2979,"May 29, 2016",Featherweight
+EVT2980,"May 29, 2016",Welterweight
+EVT2981,"May 29, 2016",Middleweight
+EVT2982,"May 29, 2016",Lightweight
+EVT2983,"May 29, 2016",Women's Bantamweight
+EVT2984,"May 29, 2016",Heavyweight
+EVT2985,"May 14, 2016",Heavyweight
+EVT2986,"May 14, 2016",Middleweight
+EVT2987,"May 14, 2016",Catch Weight
+EVT2988,"May 14, 2016",Light Heavyweight
+EVT2989,"May 14, 2016",Welterweight
+EVT2990,"May 14, 2016",Lightweight
+EVT2991,"May 14, 2016",Bantamweight
+EVT2992,"May 14, 2016",Featherweight
+EVT2993,"May 08, 2016",Heavyweight
+EVT2994,"May 08, 2016",Welterweight
+EVT2995,"May 08, 2016",Women's Bantamweight
+EVT2996,"May 08, 2016",Light Heavyweight
+EVT2997,"May 08, 2016",Women's Strawweight
+EVT2998,"May 08, 2016",Lightweight
+EVT2999,"May 08, 2016",Middleweight
+EVT3000,"May 08, 2016",Flyweight
+EVT3001,"April 23, 2016",Light Heavyweight
+EVT3002,"April 23, 2016",Flyweight
+EVT3003,"April 23, 2016",Lightweight
+EVT3004,"April 23, 2016",Middleweight
+EVT3005,"April 23, 2016",Featherweight
+EVT3006,"April 23, 2016",Welterweight
+EVT3007,"April 23, 2016",Women's Strawweight
+EVT3008,"April 23, 2016",Heavyweight
+EVT3009,"April 16, 2016",Light Heavyweight
+EVT3010,"April 16, 2016",Women's Strawweight
+EVT3011,"April 16, 2016",Catch Weight
+EVT3012,"April 16, 2016",Featherweight
+EVT3013,"April 16, 2016",Lightweight
+EVT3014,"April 16, 2016",Women's Bantamweight
+EVT3015,"April 16, 2016",Welterweight
+EVT3016,"April 16, 2016",Bantamweight
+EVT3017,"April 16, 2016",Middleweight
+EVT3018,"April 10, 2016",Heavyweight
+EVT3019,"April 10, 2016",Light Heavyweight
+EVT3020,"April 10, 2016",Women's Strawweight
+EVT3021,"April 10, 2016",Welterweight
+EVT3022,"April 10, 2016",Bantamweight
+EVT3023,"April 10, 2016",Lightweight
+EVT3024,"April 10, 2016",Featherweight
+EVT3025,"April 10, 2016",Middleweight
+EVT3026,"March 19, 2016",Heavyweight
+EVT3027,"March 19, 2016",Welterweight
+EVT3028,"March 19, 2016",Lightweight
+EVT3029,"March 19, 2016",Middleweight
+EVT3030,"March 19, 2016",Light Heavyweight
+EVT3031,"March 19, 2016",Women's Strawweight
+EVT3032,"March 19, 2016",Featherweight
+EVT3033,"March 19, 2016",Women's Bantamweight
+EVT3034,"March 05, 2016",Welterweight
+EVT3035,"March 05, 2016",Women's Bantamweight
+EVT3036,"March 05, 2016",Light Heavyweight
+EVT3037,"March 05, 2016",Middleweight
+EVT3038,"March 05, 2016",Featherweight
+EVT3039,"March 05, 2016",Lightweight
+EVT3040,"February 27, 2016",Middleweight
+EVT3041,"February 27, 2016",Welterweight
+EVT3042,"February 27, 2016",Bantamweight
+EVT3043,"February 27, 2016",Featherweight
+EVT3044,"February 27, 2016",Lightweight
+EVT3045,"February 27, 2016",Heavyweight
+EVT3046,"February 21, 2016",Welterweight
+EVT3047,"February 21, 2016",Middleweight
+EVT3048,"February 21, 2016",Catch Weight
+EVT3049,"February 21, 2016",Featherweight
+EVT3050,"February 21, 2016",Lightweight
+EVT3051,"February 21, 2016",Women's Bantamweight
+EVT3052,"February 21, 2016",Heavyweight
+EVT3053,"February 06, 2016",Welterweight
+EVT3054,"February 06, 2016",Heavyweight
+EVT3055,"February 06, 2016",Light Heavyweight
+EVT3056,"February 06, 2016",Flyweight
+EVT3057,"February 06, 2016",Lightweight
+EVT3058,"February 06, 2016",Featherweight
+EVT3059,"January 30, 2016",Light Heavyweight
+EVT3060,"January 30, 2016",Heavyweight
+EVT3061,"January 30, 2016",Bantamweight
+EVT3062,"January 30, 2016",Welterweight
+EVT3063,"January 30, 2016",Lightweight
+EVT3064,"January 30, 2016",Middleweight
+EVT3065,"January 30, 2016",Flyweight
+EVT3066,"January 30, 2016",Featherweight
+EVT3067,"January 17, 2016",Bantamweight
+EVT3068,"January 17, 2016",Lightweight
+EVT3069,"January 17, 2016",Heavyweight
+EVT3070,"January 17, 2016",Welterweight
+EVT3071,"January 17, 2016",Light Heavyweight
+EVT3072,"January 17, 2016",Featherweight
+EVT3073,"January 02, 2016",Welterweight
+EVT3074,"January 02, 2016",Heavyweight
+EVT3075,"January 02, 2016",Featherweight
+EVT3076,"January 02, 2016",Lightweight
+EVT3077,"January 02, 2016",Bantamweight
+EVT3078,"January 02, 2016",Women's Strawweight
+EVT3079,"December 19, 2015",Lightweight
+EVT3080,"December 19, 2015",Heavyweight
+EVT3081,"December 19, 2015",Women's Strawweight
+EVT3082,"December 19, 2015",Featherweight
+EVT3083,"December 19, 2015",Middleweight
+EVT3084,"December 19, 2015",Women's Bantamweight
+EVT3085,"December 19, 2015",Welterweight
+EVT3086,"December 12, 2015",Featherweight
+EVT3087,"December 12, 2015",Middleweight
+EVT3088,"December 12, 2015",Welterweight
+EVT3089,"December 12, 2015",Bantamweight
+EVT3090,"December 12, 2015",Women's Strawweight
+EVT3091,"December 12, 2015",Lightweight
+EVT3092,"December 11, 2015",Featherweight
+EVT3093,"December 11, 2015",Lightweight
+EVT3094,"December 11, 2015",Heavyweight
+EVT3095,"December 11, 2015",Welterweight
+EVT3096,"December 11, 2015",Flyweight
+EVT3097,"December 10, 2015",Women's Strawweight
+EVT3098,"December 10, 2015",Lightweight
+EVT3099,"December 10, 2015",Middleweight
+EVT3100,"December 10, 2015",Welterweight
+EVT3101,"December 10, 2015",Bantamweight
+EVT3102,"December 10, 2015",Featherweight
+EVT3103,"November 28, 2015",Welterweight
+EVT3104,"November 28, 2015",Featherweight
+EVT3105,"November 28, 2015",Middleweight
+EVT3106,"November 28, 2015",Lightweight
+EVT3107,"November 28, 2015",Women's Strawweight
+EVT3108,"November 28, 2015",Flyweight
+EVT3109,"November 28, 2015",Bantamweight
+EVT3110,"November 21, 2015",Welterweight
+EVT3111,"November 21, 2015",Featherweight
+EVT3112,"November 21, 2015",Flyweight
+EVT3113,"November 21, 2015",Lightweight
+EVT3114,"November 21, 2015",Bantamweight
+EVT3115,"November 14, 2015",Women's Bantamweight
+EVT3116,"November 14, 2015",Women's Strawweight
+EVT3117,"November 14, 2015",Heavyweight
+EVT3118,"November 14, 2015",Middleweight
+EVT3119,"November 14, 2015",Lightweight
+EVT3120,"November 14, 2015",Welterweight
+EVT3121,"November 14, 2015",Light Heavyweight
+EVT3122,"November 14, 2015",Flyweight
+EVT3123,"November 07, 2015",Middleweight
+EVT3124,"November 07, 2015",Light Heavyweight
+EVT3125,"November 07, 2015",Bantamweight
+EVT3126,"November 07, 2015",Lightweight
+EVT3127,"November 07, 2015",Featherweight
+EVT3128,"November 07, 2015",Welterweight
+EVT3129,"October 24, 2015",Flyweight
+EVT3130,"October 24, 2015",Lightweight
+EVT3131,"October 24, 2015",Welterweight
+EVT3132,"October 24, 2015",Women's Strawweight
+EVT3133,"October 24, 2015",Middleweight
+EVT3134,"October 24, 2015",Featherweight
+EVT3135,"October 03, 2015",Light Heavyweight
+EVT3136,"October 03, 2015",Heavyweight
+EVT3137,"October 03, 2015",Flyweight
+EVT3138,"October 03, 2015",Women's Bantamweight
+EVT3139,"October 03, 2015",Featherweight
+EVT3140,"October 03, 2015",Welterweight
+EVT3141,"October 03, 2015",Lightweight
+EVT3142,"October 03, 2015",Women's Strawweight
+EVT3143,"September 26, 2015",Heavyweight
+EVT3144,"September 26, 2015",Middleweight
+EVT3145,"September 26, 2015",Flyweight
+EVT3146,"September 26, 2015",Bantamweight
+EVT3147,"September 26, 2015",Featherweight
+EVT3148,"September 26, 2015",Welterweight
+EVT3149,"September 26, 2015",Lightweight
+EVT3150,"September 05, 2015",Flyweight
+EVT3151,"September 05, 2015",Heavyweight
+EVT3152,"September 05, 2015",Light Heavyweight
+EVT3153,"September 05, 2015",Women's Strawweight
+EVT3154,"September 05, 2015",Lightweight
+EVT3155,"September 05, 2015",Bantamweight
+EVT3156,"September 05, 2015",Women's Bantamweight
+EVT3157,"September 05, 2015",Featherweight
+EVT3158,"September 05, 2015",Middleweight
+EVT3159,"August 23, 2015",Featherweight
+EVT3160,"August 23, 2015",Welterweight
+EVT3161,"August 23, 2015",Lightweight
+EVT3162,"August 23, 2015",Women's Strawweight
+EVT3163,"August 23, 2015",Bantamweight
+EVT3164,"August 23, 2015",Light Heavyweight
+EVT3165,"August 23, 2015",Flyweight
+EVT3166,"August 08, 2015",Light Heavyweight
+EVT3167,"August 08, 2015",Lightweight
+EVT3168,"August 08, 2015",Middleweight
+EVT3169,"August 08, 2015",Heavyweight
+EVT3170,"August 08, 2015",Women's Bantamweight
+EVT3171,"August 08, 2015",Flyweight
+EVT3172,"August 08, 2015",Bantamweight
+EVT3173,"August 01, 2015",Women's Bantamweight
+EVT3174,"August 01, 2015",Light Heavyweight
+EVT3175,"August 01, 2015",Lightweight
+EVT3176,"August 01, 2015",Bantamweight
+EVT3177,"August 01, 2015",Heavyweight
+EVT3178,"August 01, 2015",Women's Strawweight
+EVT3179,"August 01, 2015",Welterweight
+EVT3180,"August 01, 2015",Middleweight
+EVT3181,"July 25, 2015",Bantamweight
+EVT3182,"July 25, 2015",Women's Bantamweight
+EVT3183,"July 25, 2015",Lightweight
+EVT3184,"July 25, 2015",Light Heavyweight
+EVT3185,"July 25, 2015",Welterweight
+EVT3186,"July 25, 2015",Middleweight
+EVT3187,"July 18, 2015",Middleweight
+EVT3188,"July 18, 2015",Lightweight
+EVT3189,"July 18, 2015",Women's Strawweight
+EVT3190,"July 18, 2015",Welterweight
+EVT3191,"July 18, 2015",Flyweight
+EVT3192,"July 18, 2015",Light Heavyweight
+EVT3193,"July 18, 2015",Featherweight
+EVT3194,"July 18, 2015",Bantamweight
+EVT3195,"July 18, 2015",Heavyweight
+EVT3196,"July 15, 2015",Heavyweight
+EVT3197,"July 15, 2015",Lightweight
+EVT3198,"July 15, 2015",Women's Bantamweight
+EVT3199,"July 15, 2015",Bantamweight
+EVT3200,"July 15, 2015",Welterweight
+EVT3201,"July 15, 2015",Featherweight
+EVT3202,"July 15, 2015",Middleweight
+EVT3203,"July 12, 2015",Welterweight
+EVT3204,"July 12, 2015",Women's Strawweight
+EVT3205,"July 12, 2015",Featherweight
+EVT3206,"July 12, 2015",Middleweight
+EVT3207,"July 12, 2015",Bantamweight
+EVT3208,"July 12, 2015",Flyweight
+EVT3209,"July 11, 2015",Featherweight
+EVT3210,"July 11, 2015",Welterweight
+EVT3211,"July 11, 2015",Bantamweight
+EVT3212,"July 11, 2015",Flyweight
+EVT3213,"July 11, 2015",Lightweight
+EVT3214,"June 27, 2015",Middleweight
+EVT3215,"June 27, 2015",Welterweight
+EVT3216,"June 27, 2015",Featherweight
+EVT3217,"June 27, 2015",Bantamweight
+EVT3218,"June 20, 2015",Women's Strawweight
+EVT3219,"June 20, 2015",Featherweight
+EVT3220,"June 20, 2015",Welterweight
+EVT3221,"June 20, 2015",Lightweight
+EVT3222,"June 20, 2015",Middleweight
+EVT3223,"June 20, 2015",Bantamweight
+EVT3224,"June 13, 2015",Heavyweight
+EVT3225,"June 13, 2015",Lightweight
+EVT3226,"June 13, 2015",Middleweight
+EVT3227,"June 13, 2015",Featherweight
+EVT3228,"June 13, 2015",Women's Strawweight
+EVT3229,"June 13, 2015",Flyweight
+EVT3230,"June 13, 2015",Bantamweight
+EVT3231,"June 13, 2015",Welterweight
+EVT3232,"June 06, 2015",Middleweight
+EVT3233,"June 06, 2015",Heavyweight
+EVT3234,"June 06, 2015",Lightweight
+EVT3235,"June 06, 2015",Featherweight
+EVT3236,"June 06, 2015",Bantamweight
+EVT3237,"June 06, 2015",Welterweight
+EVT3238,"May 30, 2015",Welterweight
+EVT3239,"May 30, 2015",Featherweight
+EVT3240,"May 30, 2015",Light Heavyweight
+EVT3241,"May 30, 2015",Lightweight
+EVT3242,"May 30, 2015",Flyweight
+EVT3243,"May 30, 2015",Women's Strawweight
+EVT3244,"May 23, 2015",Light Heavyweight
+EVT3245,"May 23, 2015",Middleweight
+EVT3246,"May 23, 2015",Lightweight
+EVT3247,"May 23, 2015",Heavyweight
+EVT3248,"May 23, 2015",Flyweight
+EVT3249,"May 23, 2015",Welterweight
+EVT3250,"May 16, 2015",Featherweight
+EVT3251,"May 16, 2015",Middleweight
+EVT3252,"May 16, 2015",Welterweight
+EVT3253,"May 16, 2015",Lightweight
+EVT3254,"May 16, 2015",Bantamweight
+EVT3255,"May 16, 2015",Flyweight
+EVT3256,"May 09, 2015",Heavyweight
+EVT3257,"May 09, 2015",Middleweight
+EVT3258,"May 09, 2015",Light Heavyweight
+EVT3259,"May 09, 2015",Lightweight
+EVT3260,"May 09, 2015",Featherweight
+EVT3261,"May 09, 2015",Welterweight
+EVT3262,"May 09, 2015",Women's Strawweight
+EVT3263,"May 09, 2015",Flyweight
+EVT3264,"April 25, 2015",Flyweight
+EVT3265,"April 25, 2015",Catch Weight
+EVT3266,"April 25, 2015",Middleweight
+EVT3267,"April 25, 2015",Bantamweight
+EVT3268,"April 25, 2015",Welterweight
+EVT3269,"April 25, 2015",Women's Bantamweight
+EVT3270,"April 25, 2015",Lightweight
+EVT3271,"April 25, 2015",Women's Strawweight
+EVT3272,"April 18, 2015",Middleweight
+EVT3273,"April 18, 2015",Featherweight
+EVT3274,"April 18, 2015",Women's Strawweight
+EVT3275,"April 18, 2015",Lightweight
+EVT3276,"April 18, 2015",Light Heavyweight
+EVT3277,"April 18, 2015",Bantamweight
+EVT3278,"April 18, 2015",Welterweight
+EVT3279,"April 11, 2015",Heavyweight
+EVT3280,"April 11, 2015",Light Heavyweight
+EVT3281,"April 11, 2015",Welterweight
+EVT3282,"April 11, 2015",Women's Strawweight
+EVT3283,"April 11, 2015",Middleweight
+EVT3284,"April 11, 2015",Featherweight
+EVT3285,"April 11, 2015",Lightweight
+EVT3286,"April 04, 2015",Featherweight
+EVT3287,"April 04, 2015",Lightweight
+EVT3288,"April 04, 2015",Women's Bantamweight
+EVT3289,"April 04, 2015",Heavyweight
+EVT3290,"April 04, 2015",Middleweight
+EVT3291,"March 21, 2015",Welterweight
+EVT3292,"March 21, 2015",Lightweight
+EVT3293,"March 21, 2015",Women's Bantamweight
+EVT3294,"March 21, 2015",Featherweight
+EVT3295,"March 21, 2015",Flyweight
+EVT3296,"March 14, 2015",Lightweight
+EVT3297,"March 14, 2015",Women's Strawweight
+EVT3298,"March 14, 2015",Welterweight
+EVT3299,"March 14, 2015",Heavyweight
+EVT3300,"March 14, 2015",Flyweight
+EVT3301,"March 14, 2015",Middleweight
+EVT3302,"March 14, 2015",Women's Bantamweight
+EVT3303,"February 28, 2015",Women's Bantamweight
+EVT3304,"February 28, 2015",Welterweight
+EVT3305,"February 28, 2015",Lightweight
+EVT3306,"February 28, 2015",Middleweight
+EVT3307,"February 28, 2015",Bantamweight
+EVT3308,"February 28, 2015",Heavyweight
+EVT3309,"February 28, 2015",Featherweight
+EVT3310,"February 22, 2015",Heavyweight
+EVT3311,"February 22, 2015",Lightweight
+EVT3312,"February 22, 2015",Middleweight
+EVT3313,"February 22, 2015",Bantamweight
+EVT3314,"February 22, 2015",Welterweight
+EVT3315,"February 22, 2015",Women's Bantamweight
+EVT3316,"February 22, 2015",Featherweight
+EVT3317,"February 14, 2015",Welterweight
+EVT3318,"February 14, 2015",Featherweight
+EVT3319,"February 14, 2015",Middleweight
+EVT3320,"February 14, 2015",Lightweight
+EVT3321,"February 14, 2015",Flyweight
+EVT3322,"January 31, 2015",Middleweight
+EVT3323,"January 31, 2015",Welterweight
+EVT3324,"January 31, 2015",Lightweight
+EVT3325,"January 31, 2015",Women's Bantamweight
+EVT3326,"January 31, 2015",Flyweight
+EVT3327,"January 24, 2015",Light Heavyweight
+EVT3328,"January 24, 2015",Middleweight
+EVT3329,"January 24, 2015",Featherweight
+EVT3330,"January 24, 2015",Welterweight
+EVT3331,"January 24, 2015",Lightweight
+EVT3332,"January 24, 2015",Heavyweight
+EVT3333,"January 24, 2015",Flyweight
+EVT3334,"January 18, 2015",Featherweight
+EVT3335,"January 18, 2015",Lightweight
+EVT3336,"January 18, 2015",Middleweight
+EVT3337,"January 18, 2015",Welterweight
+EVT3338,"January 18, 2015",Flyweight
+EVT3339,"January 18, 2015",Light Heavyweight
+EVT3340,"January 03, 2015",Light Heavyweight
+EVT3341,"January 03, 2015",Lightweight
+EVT3342,"January 03, 2015",Middleweight
+EVT3343,"January 03, 2015",Flyweight
+EVT3344,"January 03, 2015",Welterweight
+EVT3345,"January 03, 2015",Bantamweight
+EVT3346,"January 03, 2015",Heavyweight
+EVT3347,"January 03, 2015",Women's Bantamweight
+EVT3348,"December 20, 2014",Middleweight
+EVT3349,"December 20, 2014",Bantamweight
+EVT3350,"December 20, 2014",Light Heavyweight
+EVT3351,"December 20, 2014",Lightweight
+EVT3352,"December 20, 2014",Welterweight
+EVT3353,"December 20, 2014",Featherweight
+EVT3354,"December 13, 2014",Heavyweight
+EVT3355,"December 13, 2014",Lightweight
+EVT3356,"December 13, 2014",Women's Strawweight
+EVT3357,"December 13, 2014",Flyweight
+EVT3358,"December 13, 2014",Welterweight
+EVT3359,"December 13, 2014",Bantamweight
+EVT3360,"December 12, 2014",Women's Strawweight
+EVT3361,"December 12, 2014",Featherweight
+EVT3362,"December 12, 2014",Lightweight
+EVT3363,"December 06, 2014",Welterweight
+EVT3364,"December 06, 2014",Lightweight
+EVT3365,"December 06, 2014",Heavyweight
+EVT3366,"December 06, 2014",Bantamweight
+EVT3367,"December 06, 2014",Middleweight
+EVT3368,"December 06, 2014",Light Heavyweight
+EVT3369,"December 06, 2014",Women's Bantamweight
+EVT3370,"December 06, 2014",Featherweight
+EVT3371,"November 22, 2014",Featherweight
+EVT3372,"November 22, 2014",Lightweight
+EVT3373,"November 22, 2014",Flyweight
+EVT3374,"November 22, 2014",Heavyweight
+EVT3375,"November 22, 2014",Middleweight
+EVT3376,"November 22, 2014",Women's Strawweight
+EVT3377,"November 15, 2014",Heavyweight
+EVT3378,"November 15, 2014",Welterweight
+EVT3379,"November 15, 2014",Featherweight
+EVT3380,"November 15, 2014",Bantamweight
+EVT3381,"November 15, 2014",Women's Bantamweight
+EVT3382,"November 08, 2014",Light Heavyweight
+EVT3383,"November 08, 2014",Welterweight
+EVT3384,"November 08, 2014",Women's Strawweight
+EVT3385,"November 08, 2014",Featherweight
+EVT3386,"November 08, 2014",Middleweight
+EVT3387,"November 08, 2014",Lightweight
+EVT3388,"November 08, 2014",Bantamweight
+EVT3389,"November 07, 2014",Middleweight
+EVT3390,"November 07, 2014",Lightweight
+EVT3391,"November 07, 2014",Heavyweight
+EVT3392,"November 07, 2014",Light Heavyweight
+EVT3393,"November 07, 2014",Flyweight
+EVT3394,"November 07, 2014",Welterweight
+EVT3395,"November 07, 2014",Bantamweight
+EVT3396,"October 25, 2014",Featherweight
+EVT3397,"October 25, 2014",Light Heavyweight
+EVT3398,"October 25, 2014",Lightweight
+EVT3399,"October 25, 2014",Welterweight
+EVT3400,"October 25, 2014",Flyweight
+EVT3401,"October 04, 2014",Welterweight
+EVT3402,"October 04, 2014",Bantamweight
+EVT3403,"October 04, 2014",Lightweight
+EVT3404,"October 04, 2014",Middleweight
+EVT3405,"October 04, 2014",Flyweight
+EVT3406,"October 04, 2014",Featherweight
+EVT3407,"October 04, 2014",Light Heavyweight
+EVT3408,"September 27, 2014",Flyweight
+EVT3409,"September 27, 2014",Lightweight
+EVT3410,"September 27, 2014",Featherweight
+EVT3411,"September 27, 2014",Middleweight
+EVT3412,"September 27, 2014",Women's Bantamweight
+EVT3413,"September 27, 2014",Bantamweight
+EVT3414,"September 27, 2014",Welterweight
+EVT3415,"September 20, 2014",Heavyweight
+EVT3416,"September 20, 2014",Lightweight
+EVT3417,"September 20, 2014",Welterweight
+EVT3418,"September 20, 2014",Women's Bantamweight
+EVT3419,"September 20, 2014",Flyweight
+EVT3420,"September 20, 2014",Bantamweight
+EVT3421,"September 20, 2014",Featherweight
+EVT3422,"September 13, 2014",Heavyweight
+EVT3423,"September 13, 2014",Lightweight
+EVT3424,"September 13, 2014",Welterweight
+EVT3425,"September 13, 2014",Bantamweight
+EVT3426,"September 13, 2014",Women's Bantamweight
+EVT3427,"September 13, 2014",Featherweight
+EVT3428,"September 05, 2014",Middleweight
+EVT3429,"September 05, 2014",Heavyweight
+EVT3430,"September 05, 2014",Lightweight
+EVT3431,"September 05, 2014",Flyweight
+EVT3432,"September 05, 2014",Bantamweight
+EVT3433,"September 05, 2014",Featherweight
+EVT3434,"August 30, 2014",Bantamweight
+EVT3435,"August 30, 2014",Lightweight
+EVT3436,"August 30, 2014",Women's Bantamweight
+EVT3437,"August 30, 2014",Middleweight
+EVT3438,"August 30, 2014",Heavyweight
+EVT3439,"August 23, 2014",Lightweight
+EVT3440,"August 23, 2014",Welterweight
+EVT3441,"August 23, 2014",Middleweight
+EVT3442,"August 23, 2014",Catch Weight
+EVT3443,"August 23, 2014",Featherweight
+EVT3444,"August 23, 2014",Bantamweight
+EVT3445,"August 23, 2014",Flyweight
+EVT3446,"August 23, 2014",Women's Bantamweight
+EVT3447,"August 16, 2014",Light Heavyweight
+EVT3448,"August 16, 2014",Lightweight
+EVT3449,"August 16, 2014",Middleweight
+EVT3450,"August 16, 2014",Welterweight
+EVT3451,"August 16, 2014",Heavyweight
+EVT3452,"August 16, 2014",Featherweight
+EVT3453,"August 16, 2014",Flyweight
+EVT3454,"August 16, 2014",Women's Bantamweight
+EVT3455,"August 16, 2014",Bantamweight
+EVT3456,"July 26, 2014",Welterweight
+EVT3457,"July 26, 2014",Light Heavyweight
+EVT3458,"July 26, 2014",Featherweight
+EVT3459,"July 26, 2014",Lightweight
+EVT3460,"July 26, 2014",Women's Strawweight
+EVT3461,"July 19, 2014",Featherweight
+EVT3462,"July 19, 2014",Welterweight
+EVT3463,"July 19, 2014",Flyweight
+EVT3464,"July 19, 2014",Lightweight
+EVT3465,"July 19, 2014",Light Heavyweight
+EVT3466,"July 19, 2014",Middleweight
+EVT3467,"July 16, 2014",Lightweight
+EVT3468,"July 16, 2014",Welterweight
+EVT3469,"July 16, 2014",Flyweight
+EVT3470,"July 16, 2014",Featherweight
+EVT3471,"July 16, 2014",Women's Bantamweight
+EVT3472,"July 16, 2014",Bantamweight
+EVT3473,"July 16, 2014",Women's Strawweight
+EVT3474,"July 06, 2014",Featherweight
+EVT3475,"July 06, 2014",Light Heavyweight
+EVT3476,"July 06, 2014",Middleweight
+EVT3477,"July 06, 2014",Heavyweight
+EVT3478,"July 06, 2014",Flyweight
+EVT3479,"July 06, 2014",Lightweight
+EVT3480,"July 06, 2014",Bantamweight
+EVT3481,"July 06, 2014",Catch Weight
+EVT3482,"July 05, 2014",Middleweight
+EVT3483,"July 05, 2014",Women's Bantamweight
+EVT3484,"July 05, 2014",Bantamweight
+EVT3485,"July 05, 2014",Welterweight
+EVT3486,"June 28, 2014",Featherweight
+EVT3487,"June 28, 2014",Welterweight
+EVT3488,"June 28, 2014",Middleweight
+EVT3489,"June 28, 2014",Lightweight
+EVT3490,"June 28, 2014",Bantamweight
+EVT3491,"June 28, 2014",Flyweight
+EVT3492,"June 28, 2014",Heavyweight
+EVT3493,"June 28, 2014",Light Heavyweight
+EVT3494,"June 14, 2014",Flyweight
+EVT3495,"June 14, 2014",Welterweight
+EVT3496,"June 14, 2014",Light Heavyweight
+EVT3497,"June 14, 2014",Heavyweight
+EVT3498,"June 14, 2014",Women's Bantamweight
+EVT3499,"June 14, 2014",Bantamweight
+EVT3500,"June 14, 2014",Lightweight
+EVT3501,"June 07, 2014",Lightweight
+EVT3502,"June 07, 2014",Flyweight
+EVT3503,"June 07, 2014",Bantamweight
+EVT3504,"June 07, 2014",Welterweight
+EVT3505,"June 07, 2014",Light Heavyweight
+EVT3506,"May 31, 2014",Heavyweight
+EVT3507,"May 31, 2014",Middleweight
+EVT3508,"May 31, 2014",Welterweight
+EVT3509,"May 31, 2014",Featherweight
+EVT3510,"May 31, 2014",Lightweight
+EVT3511,"May 31, 2014",Bantamweight
+EVT3512,"May 24, 2014",Bantamweight
+EVT3513,"May 24, 2014",Light Heavyweight
+EVT3514,"May 24, 2014",Welterweight
+EVT3515,"May 24, 2014",Lightweight
+EVT3516,"May 24, 2014",Featherweight
+EVT3517,"May 10, 2014",Welterweight
+EVT3518,"May 10, 2014",Middleweight
+EVT3519,"May 10, 2014",Lightweight
+EVT3520,"May 10, 2014",Heavyweight
+EVT3521,"May 10, 2014",Flyweight
+EVT3522,"May 10, 2014",Bantamweight
+EVT3523,"May 10, 2014",Featherweight
+EVT3524,"April 26, 2014",Light Heavyweight
+EVT3525,"April 26, 2014",Middleweight
+EVT3526,"April 26, 2014",Lightweight
+EVT3527,"April 26, 2014",Featherweight
+EVT3528,"April 26, 2014",Flyweight
+EVT3529,"April 26, 2014",Women's Bantamweight
+EVT3530,"April 26, 2014",Bantamweight
+EVT3531,"April 19, 2014",Heavyweight
+EVT3532,"April 19, 2014",Women's Bantamweight
+EVT3533,"April 19, 2014",Lightweight
+EVT3534,"April 19, 2014",Middleweight
+EVT3535,"April 19, 2014",Welterweight
+EVT3536,"April 19, 2014",Featherweight
+EVT3537,"April 19, 2014",Flyweight
+EVT3538,"April 16, 2014",Middleweight
+EVT3539,"April 16, 2014",Welterweight
+EVT3540,"April 16, 2014",Featherweight
+EVT3541,"April 16, 2014",Women's Bantamweight
+EVT3542,"April 16, 2014",Light Heavyweight
+EVT3543,"April 16, 2014",Bantamweight
+EVT3544,"April 16, 2014",Lightweight
+EVT3545,"April 11, 2014",Heavyweight
+EVT3546,"April 11, 2014",Featherweight
+EVT3547,"April 11, 2014",Welterweight
+EVT3548,"April 11, 2014",Lightweight
+EVT3549,"April 11, 2014",Middleweight
+EVT3550,"April 11, 2014",Bantamweight
+EVT3551,"March 23, 2014",Light Heavyweight
+EVT3552,"March 23, 2014",Middleweight
+EVT3553,"March 23, 2014",Lightweight
+EVT3554,"March 23, 2014",Featherweight
+EVT3555,"March 23, 2014",Flyweight
+EVT3556,"March 23, 2014",Welterweight
+EVT3557,"March 15, 2014",Welterweight
+EVT3558,"March 15, 2014",Lightweight
+EVT3559,"March 15, 2014",Light Heavyweight
+EVT3560,"March 15, 2014",Women's Bantamweight
+EVT3561,"March 15, 2014",Featherweight
+EVT3562,"March 15, 2014",Flyweight
+EVT3563,"March 15, 2014",Middleweight
+EVT3564,"March 08, 2014",Light Heavyweight
+EVT3565,"March 08, 2014",Lightweight
+EVT3566,"March 08, 2014",Flyweight
+EVT3567,"March 08, 2014",Welterweight
+EVT3568,"March 08, 2014",Middleweight
+EVT3569,"March 01, 2014",Welterweight
+EVT3570,"March 01, 2014",Heavyweight
+EVT3571,"March 01, 2014",Featherweight
+EVT3572,"March 01, 2014",Lightweight
+EVT3573,"March 01, 2014",Bantamweight
+EVT3574,"February 22, 2014",Women's Bantamweight
+EVT3575,"February 22, 2014",Light Heavyweight
+EVT3576,"February 22, 2014",Welterweight
+EVT3577,"February 22, 2014",Bantamweight
+EVT3578,"February 22, 2014",Flyweight
+EVT3579,"February 22, 2014",Lightweight
+EVT3580,"February 15, 2014",Middleweight
+EVT3581,"February 15, 2014",Welterweight
+EVT3582,"February 15, 2014",Featherweight
+EVT3583,"February 15, 2014",Lightweight
+EVT3584,"February 15, 2014",Bantamweight
+EVT3585,"February 01, 2014",Bantamweight
+EVT3586,"February 01, 2014",Featherweight
+EVT3587,"February 01, 2014",Heavyweight
+EVT3588,"February 01, 2014",Flyweight
+EVT3589,"February 01, 2014",Lightweight
+EVT3590,"February 01, 2014",Middleweight
+EVT3591,"February 01, 2014",Welterweight
+EVT3592,"January 25, 2014",Lightweight
+EVT3593,"January 25, 2014",Heavyweight
+EVT3594,"January 25, 2014",Featherweight
+EVT3595,"January 25, 2014",Bantamweight
+EVT3596,"January 25, 2014",Welterweight
+EVT3597,"January 15, 2014",Middleweight
+EVT3598,"January 15, 2014",Bantamweight
+EVT3599,"January 15, 2014",Flyweight
+EVT3600,"January 15, 2014",Featherweight
+EVT3601,"January 15, 2014",Lightweight
+EVT3602,"January 04, 2014",Welterweight
+EVT3603,"January 04, 2014",Featherweight
+EVT3604,"January 04, 2014",Bantamweight
+EVT3605,"January 04, 2014",Lightweight
+EVT3606,"December 28, 2013",Middleweight
+EVT3607,"December 28, 2013",Women's Bantamweight
+EVT3608,"December 28, 2013",Heavyweight
+EVT3609,"December 28, 2013",Lightweight
+EVT3610,"December 28, 2013",Featherweight
+EVT3611,"December 28, 2013",Welterweight
+EVT3612,"December 14, 2013",Flyweight
+EVT3613,"December 14, 2013",Bantamweight
+EVT3614,"December 14, 2013",Featherweight
+EVT3615,"December 14, 2013",Lightweight
+EVT3616,"December 14, 2013",Welterweight
+EVT3617,"December 06, 2013",Heavyweight
+EVT3618,"December 06, 2013",Light Heavyweight
+EVT3619,"December 06, 2013",Middleweight
+EVT3620,"December 06, 2013",Women's Bantamweight
+EVT3621,"December 06, 2013",Bantamweight
+EVT3622,"December 06, 2013",Flyweight
+EVT3623,"December 06, 2013",Welterweight
+EVT3624,"November 30, 2013",Lightweight
+EVT3625,"November 30, 2013",Women's Bantamweight
+EVT3626,"November 30, 2013",Bantamweight
+EVT3627,"November 30, 2013",Featherweight
+EVT3628,"November 30, 2013",Heavyweight
+EVT3629,"November 30, 2013",Welterweight
+EVT3630,"November 30, 2013",Flyweight
+EVT3631,"November 16, 2013",Welterweight
+EVT3632,"November 16, 2013",Light Heavyweight
+EVT3633,"November 16, 2013",Flyweight
+EVT3634,"November 16, 2013",Lightweight
+EVT3635,"November 16, 2013",Middleweight
+EVT3636,"November 16, 2013",Bantamweight
+EVT3637,"November 09, 2013",Light Heavyweight
+EVT3638,"November 09, 2013",Middleweight
+EVT3639,"November 09, 2013",Welterweight
+EVT3640,"November 09, 2013",Featherweight
+EVT3641,"November 09, 2013",Lightweight
+EVT3642,"November 09, 2013",Flyweight
+EVT3643,"November 06, 2013",Middleweight
+EVT3644,"November 06, 2013",Women's Bantamweight
+EVT3645,"November 06, 2013",Lightweight
+EVT3646,"November 06, 2013",Bantamweight
+EVT3647,"November 06, 2013",Featherweight
+EVT3648,"November 06, 2013",Welterweight
+EVT3649,"October 26, 2013",Middleweight
+EVT3650,"October 26, 2013",Lightweight
+EVT3651,"October 26, 2013",Light Heavyweight
+EVT3652,"October 26, 2013",Flyweight
+EVT3653,"October 26, 2013",Women's Bantamweight
+EVT3654,"October 26, 2013",Featherweight
+EVT3655,"October 19, 2013",Heavyweight
+EVT3656,"October 19, 2013",Lightweight
+EVT3657,"October 19, 2013",Flyweight
+EVT3658,"October 19, 2013",Middleweight
+EVT3659,"October 19, 2013",Welterweight
+EVT3660,"October 19, 2013",Women's Bantamweight
+EVT3661,"October 19, 2013",Featherweight
+EVT3662,"October 19, 2013",Bantamweight
+EVT3663,"October 09, 2013",Welterweight
+EVT3664,"October 09, 2013",Light Heavyweight
+EVT3665,"October 09, 2013",Bantamweight
+EVT3666,"October 09, 2013",Flyweight
+EVT3667,"October 09, 2013",Lightweight
+EVT3668,"September 21, 2013",Light Heavyweight
+EVT3669,"September 21, 2013",Bantamweight
+EVT3670,"September 21, 2013",Heavyweight
+EVT3671,"September 21, 2013",Middleweight
+EVT3672,"September 21, 2013",Lightweight
+EVT3673,"September 21, 2013",Welterweight
+EVT3674,"September 04, 2013",Light Heavyweight
+EVT3675,"September 04, 2013",Middleweight
+EVT3676,"September 04, 2013",Flyweight
+EVT3677,"September 04, 2013",Lightweight
+EVT3678,"September 04, 2013",Featherweight
+EVT3679,"September 04, 2013",Bantamweight
+EVT3680,"September 04, 2013",Welterweight
+EVT3681,"August 31, 2013",Lightweight
+EVT3682,"August 31, 2013",Heavyweight
+EVT3683,"August 31, 2013",Featherweight
+EVT3684,"August 31, 2013",Flyweight
+EVT3685,"August 31, 2013",Welterweight
+EVT3686,"August 31, 2013",Bantamweight
+EVT3687,"August 31, 2013",Middleweight
+EVT3688,"August 28, 2013",Welterweight
+EVT3689,"August 28, 2013",Lightweight
+EVT3690,"August 28, 2013",Bantamweight
+EVT3691,"August 28, 2013",Middleweight
+EVT3692,"August 28, 2013",Featherweight
+EVT3693,"August 17, 2013",Light Heavyweight
+EVT3694,"August 17, 2013",Heavyweight
+EVT3695,"August 17, 2013",Bantamweight
+EVT3696,"August 17, 2013",Welterweight
+EVT3697,"August 17, 2013",Middleweight
+EVT3698,"August 17, 2013",Lightweight
+EVT3699,"August 17, 2013",Featherweight
+EVT3700,"August 03, 2013",Featherweight
+EVT3701,"August 03, 2013",Light Heavyweight
+EVT3702,"August 03, 2013",Middleweight
+EVT3703,"August 03, 2013",Flyweight
+EVT3704,"August 03, 2013",Women's Bantamweight
+EVT3705,"August 03, 2013",Welterweight
+EVT3706,"July 27, 2013",Flyweight
+EVT3707,"July 27, 2013",Welterweight
+EVT3708,"July 27, 2013",Women's Bantamweight
+EVT3709,"July 27, 2013",Lightweight
+EVT3710,"July 27, 2013",Middleweight
+EVT3711,"July 27, 2013",Bantamweight
+EVT3712,"July 06, 2013",Middleweight
+EVT3713,"July 06, 2013",Featherweight
+EVT3714,"July 06, 2013",Lightweight
+EVT3715,"July 06, 2013",Heavyweight
+EVT3716,"July 06, 2013",Welterweight
+EVT3717,"June 15, 2013",Light Heavyweight
+EVT3718,"June 15, 2013",Heavyweight
+EVT3719,"June 15, 2013",Women's Bantamweight
+EVT3720,"June 15, 2013",Welterweight
+EVT3721,"June 15, 2013",Lightweight
+EVT3722,"June 15, 2013",Bantamweight
+EVT3723,"June 08, 2013",Heavyweight
+EVT3724,"June 08, 2013",Welterweight
+EVT3725,"June 08, 2013",Light Heavyweight
+EVT3726,"June 08, 2013",Middleweight
+EVT3727,"June 08, 2013",Featherweight
+EVT3728,"June 08, 2013",Bantamweight
+EVT3729,"May 25, 2013",Heavyweight
+EVT3730,"May 25, 2013",Light Heavyweight
+EVT3731,"May 25, 2013",Lightweight
+EVT3732,"May 25, 2013",Welterweight
+EVT3733,"May 25, 2013",Featherweight
+EVT3734,"May 25, 2013",Bantamweight
+EVT3735,"May 18, 2013",Middleweight
+EVT3736,"May 18, 2013",Lightweight
+EVT3737,"May 18, 2013",Featherweight
+EVT3738,"May 18, 2013",Welterweight
+EVT3739,"May 18, 2013",Bantamweight
+EVT3740,"May 18, 2013",Light Heavyweight
+EVT3741,"May 18, 2013",Flyweight
+EVT3742,"April 27, 2013",Light Heavyweight
+EVT3743,"April 27, 2013",Middleweight
+EVT3744,"April 27, 2013",Heavyweight
+EVT3745,"April 27, 2013",Lightweight
+EVT3746,"April 27, 2013",Women's Bantamweight
+EVT3747,"April 27, 2013",Bantamweight
+EVT3748,"April 27, 2013",Featherweight
+EVT3749,"April 20, 2013",Lightweight
+EVT3750,"April 20, 2013",Heavyweight
+EVT3751,"April 20, 2013",Welterweight
+EVT3752,"April 20, 2013",Featherweight
+EVT3753,"April 20, 2013",Middleweight
+EVT3754,"April 20, 2013",Flyweight
+EVT3755,"April 20, 2013",Bantamweight
+EVT3756,"April 13, 2013",Bantamweight
+EVT3757,"April 13, 2013",Middleweight
+EVT3758,"April 13, 2013",Women's Bantamweight
+EVT3759,"April 13, 2013",Heavyweight
+EVT3760,"April 13, 2013",Featherweight
+EVT3761,"April 06, 2013",Light Heavyweight
+EVT3762,"April 06, 2013",Lightweight
+EVT3763,"April 06, 2013",Heavyweight
+EVT3764,"April 06, 2013",Bantamweight
+EVT3765,"April 06, 2013",Featherweight
+EVT3766,"April 06, 2013",Middleweight
+EVT3767,"April 06, 2013",Welterweight
+EVT3768,"March 16, 2013",Welterweight
+EVT3769,"March 16, 2013",Middleweight
+EVT3770,"March 16, 2013",Lightweight
+EVT3771,"March 16, 2013",Featherweight
+EVT3772,"March 16, 2013",Bantamweight
+EVT3773,"March 02, 2013",Light Heavyweight
+EVT3774,"March 02, 2013",Heavyweight
+EVT3775,"March 02, 2013",Lightweight
+EVT3776,"March 02, 2013",Middleweight
+EVT3777,"March 02, 2013",Featherweight
+EVT3778,"March 02, 2013",Welterweight
+EVT3779,"March 02, 2013",Bantamweight
+EVT3780,"February 23, 2013",Women's Bantamweight
+EVT3781,"February 23, 2013",Light Heavyweight
+EVT3782,"February 23, 2013",Bantamweight
+EVT3783,"February 23, 2013",Welterweight
+EVT3784,"February 23, 2013",Heavyweight
+EVT3785,"February 23, 2013",Lightweight
+EVT3786,"February 23, 2013",Featherweight
+EVT3787,"February 16, 2013",Bantamweight
+EVT3788,"February 16, 2013",Featherweight
+EVT3789,"February 16, 2013",Light Heavyweight
+EVT3790,"February 16, 2013",Welterweight
+EVT3791,"February 16, 2013",Lightweight
+EVT3792,"February 16, 2013",Middleweight
+EVT3793,"February 16, 2013",Flyweight
+EVT3794,"February 02, 2013",Featherweight
+EVT3795,"February 02, 2013",Light Heavyweight
+EVT3796,"February 02, 2013",Heavyweight
+EVT3797,"February 02, 2013",Welterweight
+EVT3798,"February 02, 2013",Flyweight
+EVT3799,"February 02, 2013",Lightweight
+EVT3800,"February 02, 2013",Bantamweight
+EVT3801,"January 26, 2013",Flyweight
+EVT3802,"January 26, 2013",Light Heavyweight
+EVT3803,"January 26, 2013",Lightweight
+EVT3804,"January 26, 2013",Featherweight
+EVT3805,"January 26, 2013",Welterweight
+EVT3806,"January 26, 2013",Heavyweight
+EVT3807,"January 26, 2013",Middleweight
+EVT3808,"January 19, 2013",Middleweight
+EVT3809,"January 19, 2013",Heavyweight
+EVT3810,"January 19, 2013",Lightweight
+EVT3811,"January 19, 2013",Featherweight
+EVT3812,"January 19, 2013",Bantamweight
+EVT3813,"January 19, 2013",Light Heavyweight
+EVT3814,"December 29, 2012",Heavyweight
+EVT3815,"December 29, 2012",Lightweight
+EVT3816,"December 29, 2012",Middleweight
+EVT3817,"December 29, 2012",Bantamweight
+EVT3818,"December 29, 2012",Featherweight
+EVT3819,"December 29, 2012",Flyweight
+EVT3820,"December 15, 2012",Heavyweight
+EVT3821,"December 15, 2012",Welterweight
+EVT3822,"December 15, 2012",Featherweight
+EVT3823,"December 15, 2012",Bantamweight
+EVT3824,"December 15, 2012",Lightweight
+EVT3825,"December 15, 2012",Flyweight
+EVT3826,"December 14, 2012",Lightweight
+EVT3827,"December 14, 2012",Welterweight
+EVT3828,"December 14, 2012",Middleweight
+EVT3829,"December 14, 2012",Featherweight
+EVT3830,"December 14, 2012",Light Heavyweight
+EVT3831,"December 08, 2012",Lightweight
+EVT3832,"December 08, 2012",Light Heavyweight
+EVT3833,"December 08, 2012",Welterweight
+EVT3834,"December 08, 2012",Bantamweight
+EVT3835,"December 08, 2012",Featherweight
+EVT3836,"November 17, 2012",Welterweight
+EVT3837,"November 17, 2012",Middleweight
+EVT3838,"November 17, 2012",Lightweight
+EVT3839,"November 17, 2012",Featherweight
+EVT3840,"November 17, 2012",Light Heavyweight
+EVT3841,"November 17, 2012",Bantamweight
+EVT3842,"November 10, 2012",Middleweight
+EVT3843,"November 10, 2012",Light Heavyweight
+EVT3844,"November 10, 2012",Welterweight
+EVT3845,"November 10, 2012",Lightweight
+EVT3846,"November 10, 2012",Bantamweight
+EVT3847,"November 10, 2012",Flyweight
+EVT3848,"October 13, 2012",Light Heavyweight
+EVT3849,"October 13, 2012",Heavyweight
+EVT3850,"October 13, 2012",Welterweight
+EVT3851,"October 13, 2012",Featherweight
+EVT3852,"October 13, 2012",Lightweight
+EVT3853,"October 13, 2012",Middleweight
+EVT3854,"October 05, 2012",Heavyweight
+EVT3855,"October 05, 2012",Welterweight
+EVT3856,"October 05, 2012",Flyweight
+EVT3857,"October 05, 2012",Lightweight
+EVT3858,"October 05, 2012",Featherweight
+EVT3859,"September 29, 2012",Heavyweight
+EVT3860,"September 29, 2012",Welterweight
+EVT3861,"September 29, 2012",Bantamweight
+EVT3862,"September 29, 2012",Lightweight
+EVT3863,"September 29, 2012",Light Heavyweight
+EVT3864,"September 29, 2012",Featherweight
+EVT3865,"September 29, 2012",Middleweight
+EVT3866,"September 29, 2012",Catch Weight
+EVT3867,"September 22, 2012",Light Heavyweight
+EVT3868,"September 22, 2012",Flyweight
+EVT3869,"September 22, 2012",Middleweight
+EVT3870,"September 22, 2012",Featherweight
+EVT3871,"September 22, 2012",Lightweight
+EVT3872,"September 22, 2012",Welterweight
+EVT3873,"September 22, 2012",Bantamweight
+EVT3874,"August 11, 2012",Lightweight
+EVT3875,"August 11, 2012",Middleweight
+EVT3876,"August 11, 2012",Featherweight
+EVT3877,"August 11, 2012",Bantamweight
+EVT3878,"August 04, 2012",Light Heavyweight
+EVT3879,"August 04, 2012",Lightweight
+EVT3880,"August 04, 2012",Welterweight
+EVT3881,"August 04, 2012",Featherweight
+EVT3882,"August 04, 2012",Heavyweight
+EVT3883,"August 04, 2012",Flyweight
+EVT3884,"July 21, 2012",Bantamweight
+EVT3885,"July 21, 2012",Middleweight
+EVT3886,"July 21, 2012",Heavyweight
+EVT3887,"July 21, 2012",Welterweight
+EVT3888,"July 21, 2012",Light Heavyweight
+EVT3889,"July 21, 2012",Featherweight
+EVT3890,"July 21, 2012",Lightweight
+EVT3891,"July 11, 2012",Middleweight
+EVT3892,"July 11, 2012",Light Heavyweight
+EVT3893,"July 11, 2012",Welterweight
+EVT3894,"July 11, 2012",Bantamweight
+EVT3895,"July 11, 2012",Lightweight
+EVT3896,"July 11, 2012",Flyweight
+EVT3897,"July 07, 2012",Middleweight
+EVT3898,"July 07, 2012",Light Heavyweight
+EVT3899,"July 07, 2012",Welterweight
+EVT3900,"July 07, 2012",Featherweight
+EVT3901,"July 07, 2012",Bantamweight
+EVT3902,"July 07, 2012",Lightweight
+EVT3903,"June 23, 2012",Catch Weight
+EVT3904,"June 23, 2012",Middleweight
+EVT3905,"June 23, 2012",Featherweight
+EVT3906,"June 23, 2012",Heavyweight
+EVT3907,"June 22, 2012",Lightweight
+EVT3908,"June 22, 2012",Welterweight
+EVT3909,"June 22, 2012",Featherweight
+EVT3910,"June 22, 2012",Middleweight
+EVT3911,"June 22, 2012",Bantamweight
+EVT3912,"June 08, 2012",Flyweight
+EVT3913,"June 08, 2012",Welterweight
+EVT3914,"June 08, 2012",Bantamweight
+EVT3915,"June 08, 2012",Featherweight
+EVT3916,"June 08, 2012",Lightweight
+EVT3917,"June 08, 2012",Middleweight
+EVT3918,"June 01, 2012",Welterweight
+EVT3919,"June 01, 2012",Lightweight
+EVT3920,"June 01, 2012",Featherweight
+EVT3921,"June 01, 2012",Bantamweight
+EVT3922,"May 26, 2012",Heavyweight
+EVT3923,"May 26, 2012",Featherweight
+EVT3924,"May 26, 2012",Lightweight
+EVT3925,"May 26, 2012",Middleweight
+EVT3926,"May 26, 2012",Welterweight
+EVT3927,"May 26, 2012",Light Heavyweight
+EVT3928,"May 15, 2012",Featherweight
+EVT3929,"May 15, 2012",Welterweight
+EVT3930,"May 15, 2012",Lightweight
+EVT3931,"May 15, 2012",Bantamweight
+EVT3932,"May 15, 2012",Light Heavyweight
+EVT3933,"May 15, 2012",Middleweight
+EVT3934,"May 05, 2012",Lightweight
+EVT3935,"May 05, 2012",Welterweight
+EVT3936,"May 05, 2012",Middleweight
+EVT3937,"May 05, 2012",Heavyweight
+EVT3938,"May 05, 2012",Flyweight
+EVT3939,"May 05, 2012",Featherweight
+EVT3940,"May 05, 2012",Bantamweight
+EVT3941,"April 21, 2012",Light Heavyweight
+EVT3942,"April 21, 2012",Welterweight
+EVT3943,"April 21, 2012",Heavyweight
+EVT3944,"April 21, 2012",Bantamweight
+EVT3945,"April 21, 2012",Featherweight
+EVT3946,"April 21, 2012",Lightweight
+EVT3947,"April 14, 2012",Light Heavyweight
+EVT3948,"April 14, 2012",Middleweight
+EVT3949,"April 14, 2012",Welterweight
+EVT3950,"April 14, 2012",Featherweight
+EVT3951,"April 14, 2012",Bantamweight
+EVT3952,"April 14, 2012",Lightweight
+EVT3953,"March 02, 2012",Welterweight
+EVT3954,"March 02, 2012",Flyweight
+EVT3955,"March 02, 2012",Middleweight
+EVT3956,"March 02, 2012",Light Heavyweight
+EVT3957,"March 02, 2012",Featherweight
+EVT3958,"March 02, 2012",Heavyweight
+EVT3959,"February 25, 2012",Lightweight
+EVT3960,"February 25, 2012",Light Heavyweight
+EVT3961,"February 25, 2012",Heavyweight
+EVT3962,"February 25, 2012",Welterweight
+EVT3963,"February 25, 2012",Middleweight
+EVT3964,"February 25, 2012",Featherweight
+EVT3965,"February 25, 2012",Bantamweight
+EVT3966,"February 15, 2012",Welterweight
+EVT3967,"February 15, 2012",Heavyweight
+EVT3968,"February 15, 2012",Middleweight
+EVT3969,"February 15, 2012",Bantamweight
+EVT3970,"February 15, 2012",Featherweight
+EVT3971,"February 15, 2012",Lightweight
+EVT3972,"February 04, 2012",Welterweight
+EVT3973,"February 04, 2012",Heavyweight
+EVT3974,"February 04, 2012",Bantamweight
+EVT3975,"February 04, 2012",Middleweight
+EVT3976,"February 04, 2012",Featherweight
+EVT3977,"January 28, 2012",Light Heavyweight
+EVT3978,"January 28, 2012",Middleweight
+EVT3979,"January 28, 2012",Lightweight
+EVT3980,"January 28, 2012",Heavyweight
+EVT3981,"January 28, 2012",Featherweight
+EVT3982,"January 20, 2012",Lightweight
+EVT3983,"January 20, 2012",Welterweight
+EVT3984,"January 20, 2012",Bantamweight
+EVT3985,"January 20, 2012",Heavyweight
+EVT3986,"January 20, 2012",Middleweight
+EVT3987,"January 20, 2012",Featherweight
+EVT3988,"January 14, 2012",Featherweight
+EVT3989,"January 14, 2012",Middleweight
+EVT3990,"January 14, 2012",Welterweight
+EVT3991,"January 14, 2012",Lightweight
+EVT3992,"January 14, 2012",Heavyweight
+EVT3993,"December 30, 2011",Heavyweight
+EVT3994,"December 30, 2011",Lightweight
+EVT3995,"December 30, 2011",Welterweight
+EVT3996,"December 30, 2011",Light Heavyweight
+EVT3997,"December 30, 2011",Featherweight
+EVT3998,"December 10, 2011",Light Heavyweight
+EVT3999,"December 10, 2011",Heavyweight
+EVT4000,"December 10, 2011",Welterweight
+EVT4001,"December 10, 2011",Featherweight
+EVT4002,"December 10, 2011",Middleweight
+EVT4003,"December 10, 2011",Lightweight
+EVT4004,"December 10, 2011",Bantamweight
+EVT4005,"December 03, 2011",Middleweight
+EVT4006,"December 03, 2011",Featherweight
+EVT4007,"December 03, 2011",Bantamweight
+EVT4008,"December 03, 2011",Lightweight
+EVT4009,"November 19, 2011",Light Heavyweight
+EVT4010,"November 19, 2011",Middleweight
+EVT4011,"November 19, 2011",Bantamweight
+EVT4012,"November 19, 2011",Welterweight
+EVT4013,"November 19, 2011",Lightweight
+EVT4014,"November 12, 2011",Heavyweight
+EVT4015,"November 12, 2011",Lightweight
+EVT4016,"November 12, 2011",Featherweight
+EVT4017,"November 12, 2011",Welterweight
+EVT4018,"November 12, 2011",Bantamweight
+EVT4019,"November 12, 2011",Light Heavyweight
+EVT4020,"November 05, 2011",Middleweight
+EVT4021,"November 05, 2011",Bantamweight
+EVT4022,"November 05, 2011",Welterweight
+EVT4023,"November 05, 2011",Light Heavyweight
+EVT4024,"November 05, 2011",Lightweight
+EVT4025,"November 05, 2011",Heavyweight
+EVT4026,"November 05, 2011",Featherweight
+EVT4027,"October 29, 2011",Welterweight
+EVT4028,"October 29, 2011",Heavyweight
+EVT4029,"October 29, 2011",Bantamweight
+EVT4030,"October 29, 2011",Featherweight
+EVT4031,"October 29, 2011",Lightweight
+EVT4032,"October 29, 2011",Light Heavyweight
+EVT4033,"October 29, 2011",Middleweight
+EVT4034,"October 08, 2011",Lightweight
+EVT4035,"October 08, 2011",Featherweight
+EVT4036,"October 08, 2011",Middleweight
+EVT4037,"October 08, 2011",Heavyweight
+EVT4038,"October 01, 2011",Bantamweight
+EVT4039,"October 01, 2011",Heavyweight
+EVT4040,"October 01, 2011",Welterweight
+EVT4041,"October 01, 2011",Lightweight
+EVT4042,"September 24, 2011",Light Heavyweight
+EVT4043,"September 24, 2011",Welterweight
+EVT4044,"September 24, 2011",Heavyweight
+EVT4045,"September 24, 2011",Lightweight
+EVT4046,"September 24, 2011",Middleweight
+EVT4047,"September 24, 2011",Featherweight
+EVT4048,"September 24, 2011",Bantamweight
+EVT4049,"September 17, 2011",Welterweight
+EVT4050,"September 17, 2011",Middleweight
+EVT4051,"September 17, 2011",Featherweight
+EVT4052,"September 17, 2011",Lightweight
+EVT4053,"September 17, 2011",Bantamweight
+EVT4054,"August 27, 2011",Middleweight
+EVT4055,"August 27, 2011",Light Heavyweight
+EVT4056,"August 27, 2011",Lightweight
+EVT4057,"August 27, 2011",Heavyweight
+EVT4058,"August 27, 2011",Welterweight
+EVT4059,"August 27, 2011",Bantamweight
+EVT4060,"August 27, 2011",Featherweight
+EVT4061,"August 14, 2011",Welterweight
+EVT4062,"August 14, 2011",Lightweight
+EVT4063,"August 14, 2011",Middleweight
+EVT4064,"August 14, 2011",Bantamweight
+EVT4065,"August 14, 2011",Light Heavyweight
+EVT4066,"August 14, 2011",Featherweight
+EVT4067,"August 06, 2011",Light Heavyweight
+EVT4068,"August 06, 2011",Middleweight
+EVT4069,"August 06, 2011",Welterweight
+EVT4070,"August 06, 2011",Featherweight
+EVT4071,"August 06, 2011",Bantamweight
+EVT4072,"July 02, 2011",Bantamweight
+EVT4073,"July 02, 2011",Middleweight
+EVT4074,"July 02, 2011",Lightweight
+EVT4075,"July 02, 2011",Light Heavyweight
+EVT4076,"July 02, 2011",Welterweight
+EVT4077,"June 26, 2011",Heavyweight
+EVT4078,"June 26, 2011",Welterweight
+EVT4079,"June 26, 2011",Featherweight
+EVT4080,"June 26, 2011",Lightweight
+EVT4081,"June 11, 2011",Heavyweight
+EVT4082,"June 11, 2011",Featherweight
+EVT4083,"June 11, 2011",Middleweight
+EVT4084,"June 11, 2011",Lightweight
+EVT4085,"June 11, 2011",Light Heavyweight
+EVT4086,"June 04, 2011",Welterweight
+EVT4087,"June 04, 2011",Lightweight
+EVT4088,"June 04, 2011",Middleweight
+EVT4089,"June 04, 2011",Light Heavyweight
+EVT4090,"June 04, 2011",Featherweight
+EVT4091,"June 04, 2011",Bantamweight
+EVT4092,"May 28, 2011",Light Heavyweight
+EVT4093,"May 28, 2011",Heavyweight
+EVT4094,"May 28, 2011",Welterweight
+EVT4095,"May 28, 2011",Middleweight
+EVT4096,"May 28, 2011",Bantamweight
+EVT4097,"May 28, 2011",Lightweight
+EVT4098,"April 30, 2011",Welterweight
+EVT4099,"April 30, 2011",Featherweight
+EVT4100,"April 30, 2011",Light Heavyweight
+EVT4101,"April 30, 2011",Lightweight
+EVT4102,"April 30, 2011",Bantamweight
+EVT4103,"April 30, 2011",Middleweight
+EVT4104,"March 26, 2011",Light Heavyweight
+EVT4105,"March 26, 2011",Welterweight
+EVT4106,"March 26, 2011",Featherweight
+EVT4107,"March 26, 2011",Heavyweight
+EVT4108,"March 26, 2011",Bantamweight
+EVT4109,"March 26, 2011",Middleweight
+EVT4110,"March 26, 2011",Lightweight
+EVT4111,"March 19, 2011",Light Heavyweight
+EVT4112,"March 19, 2011",Bantamweight
+EVT4113,"March 19, 2011",Lightweight
+EVT4114,"March 19, 2011",Middleweight
+EVT4115,"March 19, 2011",Heavyweight
+EVT4116,"March 19, 2011",Welterweight
+EVT4117,"March 19, 2011",Catch Weight
+EVT4118,"March 19, 2011",Featherweight
+EVT4119,"March 03, 2011",Welterweight
+EVT4120,"March 03, 2011",Middleweight
+EVT4121,"March 03, 2011",Bantamweight
+EVT4122,"March 03, 2011",Light Heavyweight
+EVT4123,"March 03, 2011",Lightweight
+EVT4124,"February 26, 2011",Welterweight
+EVT4125,"February 26, 2011",Middleweight
+EVT4126,"February 26, 2011",Lightweight
+EVT4127,"February 26, 2011",Light Heavyweight
+EVT4128,"February 26, 2011",Featherweight
+EVT4129,"February 26, 2011",Heavyweight
+EVT4130,"February 05, 2011",Middleweight
+EVT4131,"February 05, 2011",Light Heavyweight
+EVT4132,"February 05, 2011",Welterweight
+EVT4133,"February 05, 2011",Bantamweight
+EVT4134,"February 05, 2011",Lightweight
+EVT4135,"February 05, 2011",Featherweight
+EVT4136,"January 22, 2011",Lightweight
+EVT4137,"January 22, 2011",Heavyweight
+EVT4138,"January 22, 2011",Featherweight
+EVT4139,"January 22, 2011",Welterweight
+EVT4140,"January 22, 2011",Bantamweight
+EVT4141,"January 01, 2011",Lightweight
+EVT4142,"January 01, 2011",Middleweight
+EVT4143,"January 01, 2011",Light Heavyweight
+EVT4144,"January 01, 2011",Welterweight
+EVT4145,"January 01, 2011",Featherweight
+EVT4146,"December 11, 2010",Welterweight
+EVT4147,"December 11, 2010",Heavyweight
+EVT4148,"December 11, 2010",Lightweight
+EVT4149,"December 11, 2010",Middleweight
+EVT4150,"December 04, 2010",Lightweight
+EVT4151,"December 04, 2010",Light Heavyweight
+EVT4152,"December 04, 2010",Middleweight
+EVT4153,"December 04, 2010",Welterweight
+EVT4154,"December 04, 2010",Featherweight
+EVT4155,"December 04, 2010",Bantamweight
+EVT4156,"November 20, 2010",Light Heavyweight
+EVT4157,"November 20, 2010",Welterweight
+EVT4158,"November 20, 2010",Middleweight
+EVT4159,"November 20, 2010",Lightweight
+EVT4160,"November 13, 2010",Middleweight
+EVT4161,"November 13, 2010",Lightweight
+EVT4162,"November 13, 2010",Welterweight
+EVT4163,"November 13, 2010",Light Heavyweight
+EVT4164,"October 23, 2010",Heavyweight
+EVT4165,"October 23, 2010",Welterweight
+EVT4166,"October 23, 2010",Light Heavyweight
+EVT4167,"October 23, 2010",Middleweight
+EVT4168,"October 23, 2010",Lightweight
+EVT4169,"October 16, 2010",Middleweight
+EVT4170,"October 16, 2010",Welterweight
+EVT4171,"October 16, 2010",Heavyweight
+EVT4172,"October 16, 2010",Light Heavyweight
+EVT4173,"October 16, 2010",Lightweight
+EVT4174,"September 25, 2010",Heavyweight
+EVT4175,"September 25, 2010",Light Heavyweight
+EVT4176,"September 25, 2010",Welterweight
+EVT4177,"September 25, 2010",Lightweight
+EVT4178,"September 25, 2010",Middleweight
+EVT4179,"September 15, 2010",Middleweight
+EVT4180,"September 15, 2010",Lightweight
+EVT4181,"September 15, 2010",Light Heavyweight
+EVT4182,"September 15, 2010",Welterweight
+EVT4183,"August 28, 2010",Lightweight
+EVT4184,"August 28, 2010",Heavyweight
+EVT4185,"August 28, 2010",Middleweight
+EVT4186,"August 28, 2010",Welterweight
+EVT4187,"August 07, 2010",Middleweight
+EVT4188,"August 07, 2010",Welterweight
+EVT4189,"August 07, 2010",Lightweight
+EVT4190,"August 07, 2010",Heavyweight
+EVT4191,"August 07, 2010",Light Heavyweight
+EVT4192,"August 01, 2010",Light Heavyweight
+EVT4193,"August 01, 2010",Middleweight
+EVT4194,"August 01, 2010",Welterweight
+EVT4195,"August 01, 2010",Lightweight
+EVT4196,"July 03, 2010",Heavyweight
+EVT4197,"July 03, 2010",Middleweight
+EVT4198,"July 03, 2010",Welterweight
+EVT4199,"July 03, 2010",Light Heavyweight
+EVT4200,"July 03, 2010",Lightweight
+EVT4201,"June 19, 2010",Middleweight
+EVT4202,"June 19, 2010",Light Heavyweight
+EVT4203,"June 19, 2010",Lightweight
+EVT4204,"June 19, 2010",Heavyweight
+EVT4205,"June 12, 2010",Light Heavyweight
+EVT4206,"June 12, 2010",Heavyweight
+EVT4207,"June 12, 2010",Welterweight
+EVT4208,"June 12, 2010",Lightweight
+EVT4209,"June 12, 2010",Middleweight
+EVT4210,"May 29, 2010",Light Heavyweight
+EVT4211,"May 29, 2010",Middleweight
+EVT4212,"May 29, 2010",Heavyweight
+EVT4213,"May 29, 2010",Welterweight
+EVT4214,"May 29, 2010",Lightweight
+EVT4215,"May 08, 2010",Light Heavyweight
+EVT4216,"May 08, 2010",Welterweight
+EVT4217,"May 08, 2010",Lightweight
+EVT4218,"May 08, 2010",Heavyweight
+EVT4219,"May 08, 2010",Middleweight
+EVT4220,"April 10, 2010",Middleweight
+EVT4221,"April 10, 2010",Lightweight
+EVT4222,"April 10, 2010",Welterweight
+EVT4223,"April 10, 2010",Light Heavyweight
+EVT4224,"April 10, 2010",Heavyweight
+EVT4225,"March 31, 2010",Lightweight
+EVT4226,"March 31, 2010",Heavyweight
+EVT4227,"March 31, 2010",Middleweight
+EVT4228,"March 31, 2010",Welterweight
+EVT4229,"March 27, 2010",Welterweight
+EVT4230,"March 27, 2010",Heavyweight
+EVT4231,"March 27, 2010",Lightweight
+EVT4232,"March 27, 2010",Middleweight
+EVT4233,"March 27, 2010",Light Heavyweight
+EVT4234,"March 21, 2010",Light Heavyweight
+EVT4235,"March 21, 2010",Heavyweight
+EVT4236,"March 21, 2010",Middleweight
+EVT4237,"March 21, 2010",Lightweight
+EVT4238,"March 21, 2010",Welterweight
+EVT4239,"February 20, 2010",Heavyweight
+EVT4240,"February 20, 2010",Middleweight
+EVT4241,"February 20, 2010",Lightweight
+EVT4242,"February 20, 2010",Light Heavyweight
+EVT4243,"February 20, 2010",Welterweight
+EVT4244,"February 06, 2010",Light Heavyweight
+EVT4245,"February 06, 2010",Middleweight
+EVT4246,"February 06, 2010",Welterweight
+EVT4247,"February 06, 2010",Lightweight
+EVT4248,"February 06, 2010",Heavyweight
+EVT4249,"January 11, 2010",Lightweight
+EVT4250,"January 11, 2010",Middleweight
+EVT4251,"January 11, 2010",Welterweight
+EVT4252,"January 02, 2010",Light Heavyweight
+EVT4253,"January 02, 2010",Welterweight
+EVT4254,"January 02, 2010",Lightweight
+EVT4255,"January 02, 2010",Heavyweight
+EVT4256,"January 02, 2010",Middleweight
+EVT4257,"December 12, 2009",Lightweight
+EVT4258,"December 12, 2009",Heavyweight
+EVT4259,"December 12, 2009",Welterweight
+EVT4260,"December 12, 2009",Catch Weight
+EVT4261,"December 12, 2009",Middleweight
+EVT4262,"December 05, 2009",Heavyweight
+EVT4263,"December 05, 2009",Light Heavyweight
+EVT4264,"December 05, 2009",Catch Weight
+EVT4265,"December 05, 2009",Lightweight
+EVT4266,"December 05, 2009",Welterweight
+EVT4267,"November 21, 2009",Light Heavyweight
+EVT4268,"November 21, 2009",Welterweight
+EVT4269,"November 21, 2009",Middleweight
+EVT4270,"November 21, 2009",Lightweight
+EVT4271,"November 14, 2009",Light Heavyweight
+EVT4272,"November 14, 2009",Welterweight
+EVT4273,"November 14, 2009",Middleweight
+EVT4274,"November 14, 2009",Lightweight
+EVT4275,"October 24, 2009",Light Heavyweight
+EVT4276,"October 24, 2009",Heavyweight
+EVT4277,"October 24, 2009",Lightweight
+EVT4278,"October 24, 2009",Welterweight
+EVT4279,"October 24, 2009",Middleweight
+EVT4280,"September 19, 2009",Catch Weight
+EVT4281,"September 19, 2009",Heavyweight
+EVT4282,"September 19, 2009",Welterweight
+EVT4283,"September 19, 2009",Lightweight
+EVT4284,"September 19, 2009",Middleweight
+EVT4285,"September 19, 2009",Light Heavyweight
+EVT4286,"September 16, 2009",Lightweight
+EVT4287,"September 16, 2009",Welterweight
+EVT4288,"September 16, 2009",Middleweight
+EVT4289,"September 16, 2009",Light Heavyweight
+EVT4290,"August 29, 2009",Heavyweight
+EVT4291,"August 29, 2009",Light Heavyweight
+EVT4292,"August 29, 2009",Middleweight
+EVT4293,"August 29, 2009",Lightweight
+EVT4294,"August 08, 2009",Lightweight
+EVT4295,"August 08, 2009",Light Heavyweight
+EVT4296,"August 08, 2009",Welterweight
+EVT4297,"August 08, 2009",Middleweight
+EVT4298,"July 11, 2009",Welterweight
+EVT4299,"July 11, 2009",Heavyweight
+EVT4300,"July 11, 2009",Middleweight
+EVT4301,"July 11, 2009",Light Heavyweight
+EVT4302,"July 11, 2009",Lightweight
+EVT4303,"June 20, 2009",Lightweight
+EVT4304,"June 20, 2009",Welterweight
+EVT4305,"June 20, 2009",Light Heavyweight
+EVT4306,"June 13, 2009",Catch Weight
+EVT4307,"June 13, 2009",Heavyweight
+EVT4308,"June 13, 2009",Welterweight
+EVT4309,"June 13, 2009",Lightweight
+EVT4310,"May 23, 2009",Light Heavyweight
+EVT4311,"May 23, 2009",Welterweight
+EVT4312,"May 23, 2009",Middleweight
+EVT4313,"May 23, 2009",Lightweight
+EVT4314,"May 23, 2009",Heavyweight
+EVT4315,"April 18, 2009",Middleweight
+EVT4316,"April 18, 2009",Lightweight
+EVT4317,"April 18, 2009",Light Heavyweight
+EVT4318,"April 18, 2009",Heavyweight
+EVT4319,"April 18, 2009",Welterweight
+EVT4320,"April 01, 2009",Welterweight
+EVT4321,"April 01, 2009",Light Heavyweight
+EVT4322,"April 01, 2009",Lightweight
+EVT4323,"April 01, 2009",Middleweight
+EVT4324,"March 07, 2009",Light Heavyweight
+EVT4325,"March 07, 2009",Heavyweight
+EVT4326,"March 07, 2009",Welterweight
+EVT4327,"March 07, 2009",Lightweight
+EVT4328,"March 07, 2009",Middleweight
+EVT4329,"February 21, 2009",Lightweight
+EVT4330,"February 21, 2009",Welterweight
+EVT4331,"February 21, 2009",Middleweight
+EVT4332,"February 21, 2009",Heavyweight
+EVT4333,"February 07, 2009",Lightweight
+EVT4334,"February 07, 2009",Heavyweight
+EVT4335,"February 07, 2009",Welterweight
+EVT4336,"February 07, 2009",Middleweight
+EVT4337,"January 31, 2009",Welterweight
+EVT4338,"January 31, 2009",Light Heavyweight
+EVT4339,"January 31, 2009",Lightweight
+EVT4340,"January 17, 2009",Light Heavyweight
+EVT4341,"January 17, 2009",Middleweight
+EVT4342,"January 17, 2009",Welterweight
+EVT4343,"January 17, 2009",Lightweight
+EVT4344,"December 27, 2008",Light Heavyweight
+EVT4345,"December 27, 2008",Heavyweight
+EVT4346,"December 27, 2008",Middleweight
+EVT4347,"December 27, 2008",Welterweight
+EVT4348,"December 13, 2008",Lightweight
+EVT4349,"December 13, 2008",Light Heavyweight
+EVT4350,"December 13, 2008",Welterweight
+EVT4351,"December 13, 2008",Middleweight
+EVT4352,"December 10, 2008",Welterweight
+EVT4353,"December 10, 2008",Light Heavyweight
+EVT4354,"December 10, 2008",Middleweight
+EVT4355,"December 10, 2008",Lightweight
+EVT4356,"December 10, 2008",Catch Weight
+EVT4357,"December 10, 2008",Heavyweight
+EVT4358,"November 15, 2008",Heavyweight
+EVT4359,"November 15, 2008",Lightweight
+EVT4360,"November 15, 2008",Welterweight
+EVT4361,"November 15, 2008",Middleweight
+EVT4362,"October 25, 2008",Middleweight
+EVT4363,"October 25, 2008",Welterweight
+EVT4364,"October 25, 2008",Lightweight
+EVT4365,"October 25, 2008",Heavyweight
+EVT4366,"October 18, 2008",Middleweight
+EVT4367,"October 18, 2008",Light Heavyweight
+EVT4368,"October 18, 2008",Welterweight
+EVT4369,"October 18, 2008",Heavyweight
+EVT4370,"October 18, 2008",Lightweight
+EVT4371,"September 17, 2008",Lightweight
+EVT4372,"September 17, 2008",Middleweight
+EVT4373,"September 17, 2008",Light Heavyweight
+EVT4374,"September 06, 2008",Light Heavyweight
+EVT4375,"September 06, 2008",Middleweight
+EVT4376,"September 06, 2008",Welterweight
+EVT4377,"September 06, 2008",Lightweight
+EVT4378,"August 09, 2008",Welterweight
+EVT4379,"August 09, 2008",Heavyweight
+EVT4380,"August 09, 2008",Lightweight
+EVT4381,"August 09, 2008",Middleweight
+EVT4382,"August 09, 2008",Light Heavyweight
+EVT4383,"July 19, 2008",Light Heavyweight
+EVT4384,"July 19, 2008",Lightweight
+EVT4385,"July 19, 2008",Heavyweight
+EVT4386,"July 19, 2008",Welterweight
+EVT4387,"July 19, 2008",Middleweight
+EVT4388,"July 05, 2008",Light Heavyweight
+EVT4389,"July 05, 2008",Middleweight
+EVT4390,"July 05, 2008",Lightweight
+EVT4391,"July 05, 2008",Welterweight
+EVT4392,"July 05, 2008",Heavyweight
+EVT4393,"June 21, 2008",Middleweight
+EVT4394,"June 21, 2008",Welterweight
+EVT4395,"June 21, 2008",Lightweight
+EVT4396,"June 07, 2008",Welterweight
+EVT4397,"June 07, 2008",Middleweight
+EVT4398,"June 07, 2008",Heavyweight
+EVT4399,"June 07, 2008",Lightweight
+EVT4400,"June 07, 2008",Light Heavyweight
+EVT4401,"May 24, 2008",Lightweight
+EVT4402,"May 24, 2008",Light Heavyweight
+EVT4403,"May 24, 2008",Middleweight
+EVT4404,"May 24, 2008",Welterweight
+EVT4405,"May 24, 2008",Heavyweight
+EVT4406,"April 19, 2008",Welterweight
+EVT4407,"April 19, 2008",Middleweight
+EVT4408,"April 19, 2008",Lightweight
+EVT4409,"April 19, 2008",Heavyweight
+EVT4410,"April 02, 2008",Lightweight
+EVT4411,"April 02, 2008",Welterweight
+EVT4412,"April 02, 2008",Light Heavyweight
+EVT4413,"March 01, 2008",Middleweight
+EVT4414,"March 01, 2008",Heavyweight
+EVT4415,"March 01, 2008",Welterweight
+EVT4416,"March 01, 2008",Lightweight
+EVT4417,"February 02, 2008",Heavyweight
+EVT4418,"February 02, 2008",Middleweight
+EVT4419,"February 02, 2008",Lightweight
+EVT4420,"February 02, 2008",Welterweight
+EVT4421,"February 02, 2008",Light Heavyweight
+EVT4422,"January 23, 2008",Welterweight
+EVT4423,"January 23, 2008",Middleweight
+EVT4424,"January 23, 2008",Lightweight
+EVT4425,"January 19, 2008",Lightweight
+EVT4426,"January 19, 2008",Heavyweight
+EVT4427,"January 19, 2008",Welterweight
+EVT4428,"January 19, 2008",Light Heavyweight
+EVT4429,"January 19, 2008",Middleweight
+EVT4430,"December 29, 2007",Welterweight
+EVT4431,"December 29, 2007",Light Heavyweight
+EVT4432,"December 29, 2007",Heavyweight
+EVT4433,"December 29, 2007",Lightweight
+EVT4434,"December 29, 2007",Middleweight
+EVT4435,"December 08, 2007",Lightweight
+EVT4436,"December 08, 2007",Welterweight
+EVT4437,"November 17, 2007",Light Heavyweight
+EVT4438,"November 17, 2007",Welterweight
+EVT4439,"November 17, 2007",Middleweight
+EVT4440,"November 17, 2007",Lightweight
+EVT4441,"October 20, 2007",Middleweight
+EVT4442,"October 20, 2007",Heavyweight
+EVT4443,"October 20, 2007",Lightweight
+EVT4444,"October 20, 2007",Light Heavyweight
+EVT4445,"October 20, 2007",Welterweight
+EVT4446,"September 22, 2007",Light Heavyweight
+EVT4447,"September 22, 2007",Welterweight
+EVT4448,"September 22, 2007",Lightweight
+EVT4449,"September 22, 2007",Heavyweight
+EVT4450,"September 19, 2007",Lightweight
+EVT4451,"September 19, 2007",Middleweight
+EVT4452,"September 19, 2007",Welterweight
+EVT4453,"September 08, 2007",Light Heavyweight
+EVT4454,"September 08, 2007",Heavyweight
+EVT4455,"September 08, 2007",Welterweight
+EVT4456,"September 08, 2007",Lightweight
+EVT4457,"August 25, 2007",Heavyweight
+EVT4458,"August 25, 2007",Welterweight
+EVT4459,"August 25, 2007",Lightweight
+EVT4460,"August 25, 2007",Middleweight
+EVT4461,"August 25, 2007",Light Heavyweight
+EVT4462,"July 07, 2007",Lightweight
+EVT4463,"July 07, 2007",Middleweight
+EVT4464,"July 07, 2007",Light Heavyweight
+EVT4465,"July 07, 2007",Heavyweight
+EVT4466,"July 07, 2007",Welterweight
+EVT4467,"June 23, 2007",Lightweight
+EVT4468,"June 23, 2007",Middleweight
+EVT4469,"June 16, 2007",Middleweight
+EVT4470,"June 16, 2007",Light Heavyweight
+EVT4471,"June 16, 2007",Lightweight
+EVT4472,"June 16, 2007",Welterweight
+EVT4473,"June 16, 2007",Heavyweight
+EVT4474,"June 12, 2007",Lightweight
+EVT4475,"June 12, 2007",Welterweight
+EVT4476,"June 12, 2007",Middleweight
+EVT4477,"May 26, 2007",Light Heavyweight
+EVT4478,"May 26, 2007",Welterweight
+EVT4479,"May 26, 2007",Middleweight
+EVT4480,"May 26, 2007",Lightweight
+EVT4481,"April 21, 2007",Heavyweight
+EVT4482,"April 21, 2007",Light Heavyweight
+EVT4483,"April 21, 2007",Lightweight
+EVT4484,"April 21, 2007",Welterweight
+EVT4485,"April 07, 2007",Welterweight
+EVT4486,"April 07, 2007",Lightweight
+EVT4487,"April 07, 2007",Middleweight
+EVT4488,"April 07, 2007",Heavyweight
+EVT4489,"April 05, 2007",Lightweight
+EVT4490,"April 05, 2007",Heavyweight
+EVT4491,"April 05, 2007",Light Heavyweight
+EVT4492,"April 05, 2007",Welterweight
+EVT4493,"March 03, 2007",Heavyweight
+EVT4494,"March 03, 2007",Middleweight
+EVT4495,"March 03, 2007",Welterweight
+EVT4496,"March 03, 2007",Light Heavyweight
+EVT4497,"March 03, 2007",Lightweight
+EVT4498,"February 03, 2007",Middleweight
+EVT4499,"February 03, 2007",Heavyweight
+EVT4500,"February 03, 2007",Lightweight
+EVT4501,"February 03, 2007",Light Heavyweight
+EVT4502,"January 25, 2007",Light Heavyweight
+EVT4503,"January 25, 2007",Heavyweight
+EVT4504,"January 25, 2007",Lightweight
+EVT4505,"January 25, 2007",Middleweight
+EVT4506,"January 25, 2007",Welterweight
+EVT4507,"December 30, 2006",Light Heavyweight
+EVT4508,"December 30, 2006",Middleweight
+EVT4509,"December 30, 2006",Heavyweight
+EVT4510,"December 30, 2006",Welterweight
+EVT4511,"December 13, 2006",Welterweight
+EVT4512,"December 13, 2006",Light Heavyweight
+EVT4513,"December 13, 2006",Middleweight
+EVT4514,"November 18, 2006",Welterweight
+EVT4515,"November 18, 2006",Heavyweight
+EVT4516,"November 18, 2006",Light Heavyweight
+EVT4517,"November 18, 2006",Lightweight
+EVT4518,"November 11, 2006",Welterweight
+EVT4519,"November 11, 2006",Middleweight
+EVT4520,"November 11, 2006",Lightweight
+EVT4521,"October 14, 2006",Middleweight
+EVT4522,"October 14, 2006",Lightweight
+EVT4523,"October 14, 2006",Welterweight
+EVT4524,"October 14, 2006",Heavyweight
+EVT4525,"October 10, 2006",Light Heavyweight
+EVT4526,"October 10, 2006",Middleweight
+EVT4527,"October 10, 2006",Welterweight
+EVT4528,"September 23, 2006",Welterweight
+EVT4529,"September 23, 2006",Middleweight
+EVT4530,"September 23, 2006",Lightweight
+EVT4531,"September 23, 2006",Light Heavyweight
+EVT4532,"September 23, 2006",Heavyweight
+EVT4533,"August 26, 2006",Light Heavyweight
+EVT4534,"August 26, 2006",Welterweight
+EVT4535,"August 26, 2006",Heavyweight
+EVT4536,"August 26, 2006",Lightweight
+EVT4537,"August 26, 2006",Middleweight
+EVT4538,"August 17, 2006",Welterweight
+EVT4539,"August 17, 2006",Middleweight
+EVT4540,"August 17, 2006",Heavyweight
+EVT4541,"July 08, 2006",Heavyweight
+EVT4542,"July 08, 2006",Welterweight
+EVT4543,"July 08, 2006",Light Heavyweight
+EVT4544,"July 08, 2006",Lightweight
+EVT4545,"July 08, 2006",Catch Weight
+EVT4546,"June 28, 2006",Welterweight
+EVT4547,"June 28, 2006",Middleweight
+EVT4548,"June 28, 2006",Light Heavyweight
+EVT4549,"June 28, 2006",Lightweight
+EVT4550,"June 24, 2006",Lightweight
+EVT4551,"June 24, 2006",Light Heavyweight
+EVT4552,"June 24, 2006",Middleweight
+EVT4553,"May 27, 2006",Catch Weight
+EVT4554,"May 27, 2006",Light Heavyweight
+EVT4555,"May 27, 2006",Welterweight
+EVT4556,"May 27, 2006",Heavyweight
+EVT4557,"May 27, 2006",Middleweight
+EVT4558,"May 27, 2006",Lightweight
+EVT4559,"April 15, 2006",Heavyweight
+EVT4560,"April 15, 2006",Welterweight
+EVT4561,"April 15, 2006",Light Heavyweight
+EVT4562,"April 15, 2006",Middleweight
+EVT4563,"April 06, 2006",Light Heavyweight
+EVT4564,"April 06, 2006",Welterweight
+EVT4565,"April 06, 2006",Middleweight
+EVT4566,"April 06, 2006",Heavyweight
+EVT4567,"March 04, 2006",Middleweight
+EVT4568,"March 04, 2006",Welterweight
+EVT4569,"March 04, 2006",Lightweight
+EVT4570,"March 04, 2006",Light Heavyweight
+EVT4571,"March 04, 2006",Heavyweight
+EVT4572,"February 04, 2006",Light Heavyweight
+EVT4573,"February 04, 2006",Heavyweight
+EVT4574,"February 04, 2006",Welterweight
+EVT4575,"January 16, 2006",Heavyweight
+EVT4576,"January 16, 2006",Light Heavyweight
+EVT4577,"January 16, 2006",Welterweight
+EVT4578,"January 16, 2006",Middleweight
+EVT4579,"November 19, 2005",Middleweight
+EVT4580,"November 19, 2005",Heavyweight
+EVT4581,"November 19, 2005",Welterweight
+EVT4582,"November 19, 2005",Light Heavyweight
+EVT4583,"November 05, 2005",Welterweight
+EVT4584,"November 05, 2005",Heavyweight
+EVT4585,"October 07, 2005",Heavyweight
+EVT4586,"October 07, 2005",Light Heavyweight
+EVT4587,"October 07, 2005",Welterweight
+EVT4588,"October 07, 2005",Middleweight
+EVT4589,"October 03, 2005",Middleweight
+EVT4590,"October 03, 2005",Heavyweight
+EVT4591,"October 03, 2005",Welterweight
+EVT4592,"August 20, 2005",Light Heavyweight
+EVT4593,"August 20, 2005",Heavyweight
+EVT4594,"August 20, 2005",Welterweight
+EVT4595,"August 20, 2005",Middleweight
+EVT4596,"August 06, 2005",Middleweight
+EVT4597,"August 06, 2005",Light Heavyweight
+EVT4598,"August 06, 2005",Welterweight
+EVT4599,"June 04, 2005",Heavyweight
+EVT4600,"June 04, 2005",Welterweight
+EVT4601,"June 04, 2005",Middleweight
+EVT4602,"June 04, 2005",Light Heavyweight
+EVT4603,"April 16, 2005",Light Heavyweight
+EVT4604,"April 16, 2005",Welterweight
+EVT4605,"April 16, 2005",Middleweight
+EVT4606,"April 16, 2005",Heavyweight
+EVT4607,"April 09, 2005",Light Heavyweight
+EVT4608,"April 09, 2005",Middleweight
+EVT4609,"April 09, 2005",Welterweight
+EVT4610,"February 05, 2005",Light Heavyweight
+EVT4611,"February 05, 2005",Middleweight
+EVT4612,"February 05, 2005",Heavyweight
+EVT4613,"February 05, 2005",Welterweight
+EVT4614,"October 22, 2004",Light Heavyweight
+EVT4615,"October 22, 2004",Middleweight
+EVT4616,"October 22, 2004",Welterweight
+EVT4617,"August 21, 2004",Light Heavyweight
+EVT4618,"August 21, 2004",Middleweight
+EVT4619,"August 21, 2004",Heavyweight
+EVT4620,"August 21, 2004",Welterweight
+EVT4621,"August 21, 2004",Lightweight
+EVT4622,"June 19, 2004",Heavyweight
+EVT4623,"June 19, 2004",Welterweight
+EVT4624,"June 19, 2004",Middleweight
+EVT4625,"June 19, 2004",Lightweight
+EVT4626,"April 02, 2004",Light Heavyweight
+EVT4627,"April 02, 2004",Welterweight
+EVT4628,"April 02, 2004",Lightweight
+EVT4629,"April 02, 2004",Heavyweight
+EVT4630,"January 31, 2004",Light Heavyweight
+EVT4631,"January 31, 2004",Welterweight
+EVT4632,"January 31, 2004",Heavyweight
+EVT4633,"January 31, 2004",Middleweight
+EVT4634,"January 31, 2004",Lightweight
+EVT4635,"November 21, 2003",Welterweight
+EVT4636,"November 21, 2003",Middleweight
+EVT4637,"November 21, 2003",Heavyweight
+EVT4638,"November 21, 2003",Lightweight
+EVT4639,"September 26, 2003",Light Heavyweight
+EVT4640,"September 26, 2003",Heavyweight
+EVT4641,"September 26, 2003",Middleweight
+EVT4642,"September 26, 2003",Welterweight
+EVT4643,"September 26, 2003",Lightweight
+EVT4644,"June 06, 2003",Light Heavyweight
+EVT4645,"June 06, 2003",Heavyweight
+EVT4646,"June 06, 2003",Lightweight
+EVT4647,"June 06, 2003",Middleweight
+EVT4648,"April 25, 2003",Welterweight
+EVT4649,"April 25, 2003",Heavyweight
+EVT4650,"April 25, 2003",Light Heavyweight
+EVT4651,"April 25, 2003",Lightweight
+EVT4652,"April 25, 2003",Middleweight
+EVT4653,"February 28, 2003",Heavyweight
+EVT4654,"February 28, 2003",Lightweight
+EVT4655,"February 28, 2003",Middleweight
+EVT4656,"November 22, 2002",Light Heavyweight
+EVT4657,"November 22, 2002",Welterweight
+EVT4658,"November 22, 2002",Heavyweight
+EVT4659,"November 22, 2002",Middleweight
+EVT4660,"September 27, 2002",Heavyweight
+EVT4661,"September 27, 2002",Lightweight
+EVT4662,"September 27, 2002",Middleweight
+EVT4663,"September 27, 2002",Welterweight
+EVT4664,"July 13, 2002",Welterweight
+EVT4665,"July 13, 2002",Heavyweight
+EVT4666,"July 13, 2002",Middleweight
+EVT4667,"July 13, 2002",Lightweight
+EVT4668,"July 13, 2002",Light Heavyweight
+EVT4669,"June 22, 2002",Light Heavyweight
+EVT4670,"June 22, 2002",Welterweight
+EVT4671,"June 22, 2002",Middleweight
+EVT4672,"June 22, 2002",Lightweight
+EVT4673,"May 10, 2002",Middleweight
+EVT4674,"May 10, 2002",Heavyweight
+EVT4675,"May 10, 2002",Lightweight
+EVT4676,"May 10, 2002",Welterweight
+EVT4677,"March 22, 2002",Heavyweight
+EVT4678,"March 22, 2002",Welterweight
+EVT4679,"March 22, 2002",Middleweight
+EVT4680,"March 22, 2002",Light Heavyweight
+EVT4681,"March 22, 2002",Lightweight
+EVT4682,"January 11, 2002",Lightweight
+EVT4683,"January 11, 2002",Heavyweight
+EVT4684,"January 11, 2002",Middleweight
+EVT4685,"January 11, 2002",Light Heavyweight
+EVT4686,"January 11, 2002",Welterweight
+EVT4687,"November 02, 2001",Heavyweight
+EVT4688,"November 02, 2001",Welterweight
+EVT4689,"November 02, 2001",Lightweight
+EVT4690,"November 02, 2001",Light Heavyweight
+EVT4691,"November 02, 2001",Middleweight
+EVT4692,"September 28, 2001",Light Heavyweight
+EVT4693,"September 28, 2001",Lightweight
+EVT4694,"September 28, 2001",Welterweight
+EVT4695,"September 28, 2001",Middleweight
+EVT4696,"June 29, 2001",Light Heavyweight
+EVT4697,"June 29, 2001",Lightweight
+EVT4698,"June 29, 2001",Heavyweight
+EVT4699,"June 29, 2001",Welterweight
+EVT4700,"May 04, 2001",Heavyweight
+EVT4701,"May 04, 2001",Welterweight
+EVT4702,"May 04, 2001",Light Heavyweight
+EVT4703,"May 04, 2001",Lightweight
+EVT4704,"February 23, 2001",Middleweight
+EVT4705,"February 23, 2001",Lightweight
+EVT4706,"February 23, 2001",Welterweight
+EVT4707,"February 23, 2001",Heavyweight
+EVT4708,"December 16, 2000",Middleweight
+EVT4709,"December 16, 2000",Welterweight
+EVT4710,"November 17, 2000",Heavyweight
+EVT4711,"November 17, 2000",Super Heavyweight
+EVT4712,"November 17, 2000",Lightweight
+EVT4713,"November 17, 2000",Middleweight
+EVT4714,"November 17, 2000",Welterweight
+EVT4715,"September 22, 2000",Heavyweight
+EVT4716,"September 22, 2000",Middleweight
+EVT4717,"September 22, 2000",Welterweight
+EVT4718,"June 09, 2000",Heavyweight
+EVT4719,"June 09, 2000",Middleweight
+EVT4720,"June 09, 2000",Welterweight
+EVT4721,"June 09, 2000",Lightweight
+EVT4722,"April 14, 2000",Middleweight
+EVT4723,"April 14, 2000",Heavyweight
+EVT4724,"April 14, 2000",Lightweight
+EVT4725,"March 10, 2000",Heavyweight
+EVT4726,"March 10, 2000",Middleweight
+EVT4727,"March 10, 2000",Lightweight
+EVT4728,"November 19, 1999",Heavyweight
+EVT4729,"November 19, 1999",Open Weight
+EVT4730,"November 19, 1999",Middleweight
+EVT4731,"September 24, 1999",Middleweight
+EVT4732,"September 24, 1999",Heavyweight
+EVT4733,"September 24, 1999",Lightweight
+EVT4734,"July 16, 1999",Heavyweight
+EVT4735,"July 16, 1999",Lightweight
+EVT4736,"July 16, 1999",Middleweight
+EVT4737,"May 07, 1999",Heavyweight
+EVT4738,"May 07, 1999",Middleweight
+EVT4739,"May 07, 1999",Lightweight
+EVT4740,"March 05, 1999",Middleweight
+EVT4741,"March 05, 1999",Heavyweight
+EVT4742,"January 08, 1999",Heavyweight
+EVT4743,"January 08, 1999",Lightweight
+EVT4744,"January 08, 1999",Middleweight
+EVT4745,"October 16, 1998",Middleweight
+EVT4746,"October 16, 1998",Heavyweight
+EVT4747,"October 16, 1998",Lightweight
+EVT4748,"May 15, 1998",Middleweight
+EVT4749,"May 15, 1998",Heavyweight
+EVT4750,"March 13, 1998",Middleweight
+EVT4751,"March 13, 1998",Heavyweight
+EVT4752,"March 13, 1998",Lightweight
+EVT4753,"December 21, 1997",Heavyweight
+EVT4754,"December 21, 1997",Lightweight
+EVT4755,"October 17, 1997",Heavyweight
+EVT4756,"July 27, 1997",Heavyweight
+EVT4757,"July 27, 1997",Lightweight
+EVT4758,"May 30, 1997",Heavyweight
+EVT4759,"May 30, 1997",Lightweight
+EVT4760,"February 07, 1997",Heavyweight
+EVT4761,"February 07, 1997",Lightweight
+EVT4762,"December 07, 1996",Open Weight
+EVT4763,"September 20, 1996",Open Weight
+EVT4764,"July 12, 1996",Open Weight
+EVT4765,"May 17, 1996",Open Weight
+EVT4766,"February 16, 1996",Open Weight
+EVT4767,"December 16, 1995",Open Weight
+EVT4768,"September 08, 1995",Open Weight
+EVT4769,"July 14, 1995",Open Weight
+EVT4770,"April 07, 1995",Open Weight
+EVT4771,"December 16, 1994",Open Weight
+EVT4772,"September 09, 1994",Open Weight
+EVT4773,"March 11, 1994",Open Weight
