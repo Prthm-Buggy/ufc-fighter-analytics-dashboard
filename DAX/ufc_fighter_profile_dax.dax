@@ -1,0 +1,413 @@
+// ============================================================
+// UFC ANALYTICS — DAX MEASURES FOR FIGHTER PROFILE PAGE
+// Power BI Desktop / Service
+// ============================================================
+// These measures power the interactive Fighter Profile page.
+// Prerequisites:
+//   1. dim_fighters, dim_events, fact_fights, fact_fight_stats, fact_odds tables loaded
+//   2. dim_fighter_images table loaded (fighter_id, image_url)
+//   3. Relationships configured between tables via fighter_id / fight_id
+//   4. A slicer on dim_fighters[fighter_name] for user selection
+// ============================================================
+
+// ─────────────────────────────────────────────────
+// SECTION A — FIGHTER SELECTION & IMAGE
+// ─────────────────────────────────────────────────
+
+// A1: Currently selected fighter name (slicer-driven)
+Selected Fighter Name =
+    SELECTEDVALUE(dim_fighters[fighter_name], "Select a Fighter")
+
+// A2: Fighter profile image URL for the HTML visual / Image visual
+Selected Fighter Image URL =
+    CALCULATE(
+        SELECTEDVALUE(dim_fighter_images[image_url]),
+        TREATAS(
+            VALUES(dim_fighters[fighter_id]),
+            dim_fighter_images[fighter_id]
+        )
+    )
+
+// A3: Fighter initials (fallback when no image)
+Selected Fighter Initials =
+    VAR FullName = [Selected Fighter Name]
+    VAR FirstInitial = LEFT(FullName, 1)
+    VAR SpacePos = FIND(" ", FullName, 1, 0)
+    VAR LastInitial = IF(SpacePos > 0, MID(FullName, SpacePos + 1, 1), "")
+    RETURN
+        FirstInitial & LastInitial
+
+
+// ─────────────────────────────────────────────────
+// SECTION B — CORE FIGHTER STATS
+// ─────────────────────────────────────────────────
+
+// B1: Total fights for selected fighter (as Fighter A or B)
+Selected Fighter Total Fights =
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fights[fighter_a_id])
+    )
+    +
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fights[fighter_b_id])
+    )
+
+// B2: Total wins for selected fighter
+Selected Fighter Wins =
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[outcome] = 1,
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fights[fighter_a_id])
+    )
+    +
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[outcome] = 0,
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fights[fighter_b_id])
+    )
+
+// B3: Total losses for selected fighter
+Selected Fighter Losses =
+    [Selected Fighter Total Fights] - [Selected Fighter Wins]
+
+// B4: Win Rate %
+Selected Fighter Win Rate % =
+    DIVIDE(
+        [Selected Fighter Wins],
+        [Selected Fighter Total Fights],
+        0
+    ) * 100
+
+// B5: Fighter record label "W - L - D"
+Selected Fighter Record Label =
+    FORMAT([Selected Fighter Wins], "0") & " - " &
+    FORMAT([Selected Fighter Losses], "0") & " - 0"
+
+// B6: Career summary sentence (for the card subtitle text)
+Selected Fighter Career Summary =
+    [Selected Fighter Name] & " has competed in " &
+    FORMAT([Selected Fighter Total Fights], "0") & " UFC fights."
+
+
+// ─────────────────────────────────────────────────
+// SECTION C — PHYSICAL ATTRIBUTES
+// ─────────────────────────────────────────────────
+
+// C1: Selected fighter age
+Selected Fighter Age =
+    SELECTEDVALUE(dim_fighters[age])
+
+// C2: Selected fighter height (inches)
+Selected Fighter Height =
+    SELECTEDVALUE(dim_fighters[height_cm])
+
+// C3: Selected fighter reach (inches)
+Selected Fighter Reach =
+    SELECTEDVALUE(dim_fighters[reach_cm])
+
+// C4: Selected fighter weight
+Selected Fighter Weight =
+    SELECTEDVALUE(dim_fighters[weight_lbs])
+
+// C5: Selected fighter weight class
+Selected Fighter Weight Class =
+    SELECTEDVALUE(dim_fighters[primary_weight_class], "All Weight Class")
+
+
+// ─────────────────────────────────────────────────
+// SECTION D — STRIKING PERFORMANCE
+// ─────────────────────────────────────────────────
+
+// D1: Total sig strikes landed by selected fighter (career)
+Selected Fighter Total Sig Strikes =
+    CALCULATE(
+        SUM(fact_fight_stats[sig_strikes_landed]),
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fight_stats[fighter_id])
+    )
+
+// D2: Sig strike accuracy %
+Selected Fighter Strike Acc % =
+    CALCULATE(
+        DIVIDE(
+            SUM(fact_fight_stats[sig_strikes_landed]),
+            SUM(fact_fight_stats[sig_strikes_attempted]),
+            0
+        ) * 100,
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fight_stats[fighter_id])
+    )
+
+// D3: Average sig strikes per fight
+Selected Fighter Avg Sig Strikes =
+    DIVIDE(
+        [Selected Fighter Total Sig Strikes],
+        [Selected Fighter Total Fights],
+        0
+    )
+
+// D4: Total knockdowns scored
+Selected Fighter Knockdowns =
+    CALCULATE(
+        SUM(fact_fight_stats[knockdowns]),
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fight_stats[fighter_id])
+    )
+
+// D5: Head strikes landed
+Selected Fighter Head Strikes =
+    CALCULATE(
+        SUM(fact_fight_stats[head_strikes_landed]),
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fight_stats[fighter_id])
+    )
+
+// D6: Body strikes landed
+Selected Fighter Body Strikes =
+    CALCULATE(
+        SUM(fact_fight_stats[body_strikes_landed]),
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fight_stats[fighter_id])
+    )
+
+// D7: Leg strikes landed
+Selected Fighter Leg Strikes =
+    CALCULATE(
+        SUM(fact_fight_stats[leg_strikes_landed]),
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fight_stats[fighter_id])
+    )
+
+
+// ─────────────────────────────────────────────────
+// SECTION E — GRAPPLING PERFORMANCE
+// ─────────────────────────────────────────────────
+
+// E1: Takedown accuracy %
+Selected Fighter TD Acc % =
+    CALCULATE(
+        DIVIDE(
+            SUM(fact_fight_stats[takedowns_landed]),
+            SUM(fact_fight_stats[takedowns_attempted]),
+            0
+        ) * 100,
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fight_stats[fighter_id])
+    )
+
+// E2: Average takedowns per fight
+Selected Fighter Avg Takedowns =
+    CALCULATE(
+        AVERAGEX(
+            fact_fight_stats,
+            fact_fight_stats[takedowns_landed]
+        ),
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fight_stats[fighter_id])
+    )
+
+// E3: Average control time (seconds → formatted)
+Selected Fighter Avg Control Time =
+    VAR AvgSecs =
+        CALCULATE(
+            AVERAGE(fact_fight_stats[control_time]),
+            TREATAS(VALUES(dim_fighters[fighter_id]), fact_fight_stats[fighter_id])
+        )
+    VAR Mins = INT(AvgSecs / 60)
+    VAR Secs = ROUND(MOD(AvgSecs, 60), 0)
+    RETURN
+        FORMAT(Mins, "0") & ":" & FORMAT(Secs, "00")
+
+// E4: Total submission attempts
+Selected Fighter Sub Attempts =
+    CALCULATE(
+        SUM(fact_fight_stats[submission_attempts]),
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fight_stats[fighter_id])
+    )
+
+
+// ─────────────────────────────────────────────────
+// SECTION F — WIN METHOD BREAKDOWN
+// ─────────────────────────────────────────────────
+
+// F1: Wins by KO/TKO
+Selected Fighter KO Wins =
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[outcome] = 1,
+        fact_fights[method] IN { "KO/TKO", "TKO - Doctor's Stoppage" },
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fights[fighter_a_id])
+    )
+    +
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[outcome] = 0,
+        fact_fights[method] IN { "KO/TKO", "TKO - Doctor's Stoppage" },
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fights[fighter_b_id])
+    )
+
+// F2: Wins by Submission
+Selected Fighter Sub Wins =
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[outcome] = 1,
+        fact_fights[method] = "Submission",
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fights[fighter_a_id])
+    )
+    +
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[outcome] = 0,
+        fact_fights[method] = "Submission",
+        TREATAS(VALUES(dim_fighters[fighter_id]), fact_fights[fighter_b_id])
+    )
+
+// F3: Wins by Decision
+Selected Fighter Dec Wins =
+    [Selected Fighter Wins] - [Selected Fighter KO Wins] - [Selected Fighter Sub Wins]
+
+// F4: KO Win Percentage
+Selected Fighter KO Win % =
+    DIVIDE([Selected Fighter KO Wins], [Selected Fighter Wins], 0) * 100
+
+// F5: Submission Win Percentage
+Selected Fighter Sub Win % =
+    DIVIDE([Selected Fighter Sub Wins], [Selected Fighter Wins], 0) * 100
+
+// F6: Decision Win Percentage
+Selected Fighter Dec Win % =
+    DIVIDE([Selected Fighter Dec Wins], [Selected Fighter Wins], 0) * 100
+
+// F7: Method distribution bar data (use with Deneb / Charticulator)
+// This creates a table for win method visualization
+Selected Fighter Method Table =
+    DATATABLE(
+        "Method", STRING,
+        "Wins", INTEGER,
+        "Color", STRING,
+        {
+            {"KO/TKO",     [Selected Fighter KO Wins],  "#EF4444"},
+            {"Submission",  [Selected Fighter Sub Wins],  "#3B82F6"},
+            {"Decision",    [Selected Fighter Dec Wins],  "#52525B"}
+        }
+    )
+
+
+// ─────────────────────────────────────────────────
+// SECTION G — CONDITIONAL FORMATTING & KPI ICONS
+// ─────────────────────────────────────────────────
+
+// G1: Win rate color (green/orange/red based on threshold)
+Selected Fighter WR Color =
+    SWITCH(
+        TRUE(),
+        [Selected Fighter Win Rate %] >= 60, "#22C55E",
+        [Selected Fighter Win Rate %] >= 45, "#F59E0B",
+        "#EF4444"
+    )
+
+// G2: Win rate badge label
+Selected Fighter WR Badge =
+    SWITCH(
+        TRUE(),
+        [Selected Fighter Win Rate %] >= 70, "ELITE",
+        [Selected Fighter Win Rate %] >= 60, "CONTENDER",
+        [Selected Fighter Win Rate %] >= 45, "ACTIVE",
+        "DEVELOPING"
+    )
+
+// G3: Striking rating icon
+Selected Fighter Striking Rating =
+    SWITCH(
+        TRUE(),
+        [Selected Fighter Strike Acc %] >= 50, "⭐⭐⭐",
+        [Selected Fighter Strike Acc %] >= 40, "⭐⭐",
+        "⭐"
+    )
+
+// G4: KO artist badge (show if 10+ KO wins)
+Selected Fighter KO Artist Badge =
+    IF(
+        [Selected Fighter KO Wins] >= 10,
+        "🔥 KO ARTIST",
+        BLANK()
+    )
+
+
+// ─────────────────────────────────────────────────
+// SECTION H — FIGHTER GRID / CATALOG TABLE
+// (Used for the main grid card view)
+// ─────────────────────────────────────────────────
+
+// H1: Fighter Catalog Table (calculated table for grid view)
+// Use: New Table → paste formula
+Fighter Profile Catalog =
+ADDCOLUMNS(
+    FILTER(
+        SUMMARIZE(
+            dim_fighters,
+            dim_fighters[fighter_id],
+            dim_fighters[fighter_name],
+            dim_fighters[primary_weight_class],
+            dim_fighters[age],
+            dim_fighters[height_cm],
+            dim_fighters[reach_cm],
+            dim_fighters[weight_lbs]
+        ),
+        -- Only include fighters with 10+ fights
+        CALCULATE(
+            COUNTROWS(fact_fights),
+            TREATAS({dim_fighters[fighter_id]}, fact_fights[fighter_a_id])
+        ) +
+        CALCULATE(
+            COUNTROWS(fact_fights),
+            TREATAS({dim_fighters[fighter_id]}, fact_fights[fighter_b_id])
+        ) >= 10
+    ),
+    "Image URL",        CALCULATE(SELECTEDVALUE(dim_fighter_images[image_url]),
+                          TREATAS({dim_fighters[fighter_id]}, dim_fighter_images[fighter_id])),
+    "Total Fights",     [Selected Fighter Total Fights],
+    "Wins",             [Selected Fighter Wins],
+    "Losses",           [Selected Fighter Losses],
+    "Win Rate %",       [Selected Fighter Win Rate %],
+    "Strike Acc %",     [Selected Fighter Strike Acc %],
+    "TD Acc %",         [Selected Fighter TD Acc %],
+    "Avg Control",      [Selected Fighter Avg Control Time],
+    "KO Wins",          [Selected Fighter KO Wins],
+    "Sub Wins",         [Selected Fighter Sub Wins],
+    "Dec Wins",         [Selected Fighter Dec Wins],
+    "Total Sig Strikes",[Selected Fighter Total Sig Strikes],
+    "Knockdowns",       [Selected Fighter Knockdowns]
+)
+
+
+// ─────────────────────────────────────────────────
+// SECTION I — IMAGE DISPLAY IN POWER BI
+// ─────────────────────────────────────────────────
+// 
+// To display fighter images in Power BI:
+//
+// METHOD 1: Using "Image URL" column
+//   1. In dim_fighter_images table → click image_url column
+//   2. In Column Tools → Data Category → set to "Image URL"
+//   3. Now use a Table/Matrix visual with image_url — it auto-renders images
+//   4. Or use an "Image" visual from the marketplace
+//
+// METHOD 2: Using HTML Content custom visual
+//   1. Download "HTML Content" visual from Charts/ folder
+//      (htmlContent443BE3AD55E043BF878BED274D3A6855.1.6.0.0.pbiviz)
+//   2. Create this measure:
+//
+//   Fighter Image HTML =
+//       "<div style='text-align:center;'>" &
+//       "<img src='" & [Selected Fighter Image URL] & "' " &
+//       "style='max-height:300px; filter:drop-shadow(0 4px 12px rgba(0,0,0,0.5));' />" &
+//       "<h2 style='color:#F4F4F5; font-family:Outfit;'>" & [Selected Fighter Name] & "</h2>" &
+//       "<p style='color:#71717A;'>" & [Selected Fighter Weight Class] & "</p>" &
+//       "</div>"
+//
+//   3. Drag this measure into the HTML Content visual
+//
+// METHOD 3: Using the Image custom visual
+//   1. Add an Image visual to the canvas
+//   2. In Image URL field, drag [Selected Fighter Image URL]
+//   3. Add a slicer for dim_fighters[fighter_name]
+//   4. When user selects a fighter, the image updates dynamically
+//
+// ============================================================
+// END OF FIGHTER PROFILE DAX MEASURES
+// ============================================================

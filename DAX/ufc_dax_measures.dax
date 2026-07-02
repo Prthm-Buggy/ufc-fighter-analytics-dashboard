@@ -1,0 +1,592 @@
+// ============================================================
+// UFC ANALYTICS POWER BI — COMPLETE DAX MEASURES LIBRARY
+// Version: 2.0  |  Compatible: Power BI Desktop / Service
+// ============================================================
+// HOW TO USE:
+//   In Power BI Desktop → Modeling tab → New Measure
+//   Copy each measure below into the formula bar.
+//   Organize measures in a dedicated "📊 UFC Measures" table
+//   (Create it via Enter Data → empty table named "📊 UFC Measures")
+// ============================================================
+
+// ─────────────────────────────────────────────────────────────
+// TABLE: 📊 UFC Measures (Placeholder — create as empty table)
+// ─────────────────────────────────────────────────────────────
+
+// ══════════════════════════════════════════════════════
+// SECTION 1 — CORE COUNTING METRICS
+// ══════════════════════════════════════════════════════
+
+// Total number of fights recorded
+Total Fights =
+    COUNTROWS(fact_fights)
+
+// Total unique fighters in the roster
+Total Fighters =
+    COUNTROWS(dim_fighters)
+
+// Total unique events held
+Total Events =
+    COUNTROWS(dim_events)
+
+// Average duration of a fight in minutes
+Avg Fight Duration (mins) =
+    AVERAGEX(
+        fact_fights,
+        fact_fights[fight_duration_mins]
+    )
+
+// Avg Fight Duration formatted as MM:SS string
+Avg Fight Duration Label =
+    VAR AvgMins = [Avg Fight Duration (mins)]
+    VAR Mins    = INT(AvgMins)
+    VAR Secs    = ROUND((AvgMins - Mins) * 60, 0)
+    RETURN
+        FORMAT(Mins, "0") & "m " & FORMAT(Secs, "00") & "s"
+
+// Total fight stats rows
+Total Fight Stat Rows =
+    COUNTROWS(fact_fight_stats)
+
+// ══════════════════════════════════════════════════════
+// SECTION 2 — WIN / LOSS METRICS
+// ══════════════════════════════════════════════════════
+
+// Wins for Fighter A (outcome = 1)
+Fighter A Wins =
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[outcome] = 1
+    )
+
+// Wins for Fighter B (outcome = 0)
+Fighter B Wins =
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[outcome] = 0
+    )
+
+// Win Rate % (Fighter A perspective)
+Win Rate % =
+    DIVIDE(
+        [Fighter A Wins],
+        [Total Fights],
+        0
+    ) * 100
+
+// ══════════════════════════════════════════════════════
+// SECTION 3 — FINISH RATE METRICS
+// ══════════════════════════════════════════════════════
+
+// Total fights ending by KO or TKO
+KO TKO Fights =
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[method] IN { "KO/TKO", "TKO - Doctor's Stoppage" }
+    )
+
+// Total fights ending by Submission
+Submission Fights =
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[method] = "Submission"
+    )
+
+// Total fights ending by any decision
+Decision Fights =
+    CALCULATE(
+        COUNTROWS(fact_fights),
+        fact_fights[method] IN {
+            "Decision - Unanimous",
+            "Decision - Split",
+            "Decision - Majority"
+        }
+    )
+
+// Total finishes (KO + Sub + Doctor stoppage)
+Total Finishes =
+    [KO TKO Fights] + [Submission Fights]
+
+// Finish Rate as percentage
+Finish Rate % =
+    DIVIDE([Total Finishes], [Total Fights], 0) * 100
+
+// KO/TKO Rate %
+KO TKO Rate % =
+    DIVIDE([KO TKO Fights], [Total Fights], 0) * 100
+
+// Submission Rate %
+Submission Rate % =
+    DIVIDE([Submission Fights], [Total Fights], 0) * 100
+
+// Decision Rate %
+Decision Rate % =
+    DIVIDE([Decision Fights], [Total Fights], 0) * 100
+
+// Finish rate icon label (for card visuals)
+Finish Rate Label =
+    FORMAT([Finish Rate %], "0.0") & "% Finish Rate"
+
+// ══════════════════════════════════════════════════════
+// SECTION 4 — STRIKING METRICS
+// ══════════════════════════════════════════════════════
+
+// Total Significant Strikes Landed (all fighters, all fights)
+Total Sig Strikes Landed =
+    SUM(fact_fight_stats[sig_strikes_landed])
+
+// Total Significant Strikes Attempted
+Total Sig Strikes Attempted =
+    SUM(fact_fight_stats[sig_strikes_attempted])
+
+// Significant Strike Accuracy %
+Sig Strike Accuracy % =
+    DIVIDE(
+        [Total Sig Strikes Landed],
+        [Total Sig Strikes Attempted],
+        0
+    ) * 100
+
+// Average Sig Strikes per fight (per fighter row)
+Avg Sig Strikes Per Fight =
+    AVERAGEX(
+        fact_fight_stats,
+        fact_fight_stats[sig_strikes_landed]
+    )
+
+// Total Head Strikes Landed
+Total Head Strikes =
+    SUM(fact_fight_stats[head_strikes_landed])
+
+// Total Body Strikes Landed
+Total Body Strikes =
+    SUM(fact_fight_stats[body_strikes_landed])
+
+// Total Leg Strikes Landed
+Total Leg Strikes =
+    SUM(fact_fight_stats[leg_strikes_landed])
+
+// Head Strike Share % of Total Significant Strikes
+Head Strike Share % =
+    DIVIDE([Total Head Strikes], [Total Sig Strikes Landed], 0) * 100
+
+// Body Strike Share %
+Body Strike Share % =
+    DIVIDE([Total Body Strikes], [Total Sig Strikes Landed], 0) * 100
+
+// Leg Strike Share %
+Leg Strike Share % =
+    DIVIDE([Total Leg Strikes], [Total Sig Strikes Landed], 0) * 100
+
+// Distance Strikes Landed
+Total Distance Strikes =
+    SUM(fact_fight_stats[distance_strikes_landed])
+
+// Clinch Strikes Landed
+Total Clinch Strikes =
+    SUM(fact_fight_stats[clinch_strikes_landed])
+
+// Ground Strikes Landed
+Total Ground Strikes =
+    SUM(fact_fight_stats[ground_strikes_landed])
+
+// Avg Knockdowns per fight
+Avg Knockdowns Per Fight =
+    AVERAGEX(
+        fact_fight_stats,
+        fact_fight_stats[knockdowns]
+    )
+
+// Total Knockdowns
+Total Knockdowns =
+    SUM(fact_fight_stats[knockdowns])
+
+// ══════════════════════════════════════════════════════
+// SECTION 5 — GRAPPLING METRICS
+// ══════════════════════════════════════════════════════
+
+// Total Takedowns Landed
+Total Takedowns Landed =
+    SUM(fact_fight_stats[takedowns_landed])
+
+// Total Takedowns Attempted
+Total Takedowns Attempted =
+    SUM(fact_fight_stats[takedowns_attempted])
+
+// Takedown Accuracy %
+Takedown Accuracy % =
+    DIVIDE(
+        [Total Takedowns Landed],
+        [Total Takedowns Attempted],
+        0
+    ) * 100
+
+// Avg Takedowns Per Fight
+Avg Takedowns Per Fight =
+    AVERAGEX(
+        fact_fight_stats,
+        fact_fight_stats[takedowns_landed]
+    )
+
+// Total Ground Control Time (minutes)
+Total Control Time (mins) =
+    SUM(fact_fight_stats[control_time])
+
+// Average Control Time per fight row
+Avg Control Time (mins) =
+    AVERAGEX(
+        fact_fight_stats,
+        fact_fight_stats[control_time]
+    )
+
+// Avg Control Time formatted as MM:SS
+Avg Control Time Label =
+    VAR AvgMins = [Avg Control Time (mins)]
+    VAR Mins    = INT(AvgMins)
+    VAR Secs    = ROUND((AvgMins - Mins) * 60, 0)
+    RETURN
+        FORMAT(Mins, "0") & "m " & FORMAT(Secs, "00") & "s"
+
+// Total Submission Attempts
+Total Submission Attempts =
+    SUM(fact_fight_stats[submission_attempts])
+
+// Total Reversals
+Total Reversals =
+    SUM(fact_fight_stats[reversals])
+
+// ══════════════════════════════════════════════════════
+// SECTION 6 — PHYSICAL ADVANTAGE METRICS
+// ══════════════════════════════════════════════════════
+
+// Avg Reach Difference (Fighter A - Fighter B)
+Avg Reach Difference =
+    AVERAGE(fact_fights[reach_diff])
+
+// Avg Age Difference (Fighter A - Fighter B)
+Avg Age Difference =
+    AVERAGE(fact_fights[age_diff])
+
+// Win Rate when Fighter A has reach advantage (>5cm)
+Win Rate Reach Advantage % =
+    VAR FightsWithReachAdv =
+        FILTER(
+            fact_fights,
+            fact_fights[reach_diff] > 5
+        )
+    RETURN
+        DIVIDE(
+            CALCULATE(COUNTROWS(fact_fights), FightsWithReachAdv, fact_fights[outcome] = 1),
+            CALCULATE(COUNTROWS(fact_fights), FightsWithReachAdv),
+            0
+        ) * 100
+
+// Win Rate when Fighter A has reach disadvantage (<-5cm)
+Win Rate Reach Disadvantage % =
+    VAR FightsWithReachDisadv =
+        FILTER(
+            fact_fights,
+            fact_fights[reach_diff] < -5
+        )
+    RETURN
+        DIVIDE(
+            CALCULATE(COUNTROWS(fact_fights), FightsWithReachDisadv, fact_fights[outcome] = 1),
+            CALCULATE(COUNTROWS(fact_fights), FightsWithReachDisadv),
+            0
+        ) * 100
+
+// Win Rate with similar reach (±5cm)
+Win Rate Similar Reach % =
+    VAR FightsSimilarReach =
+        FILTER(
+            fact_fights,
+            ABS(fact_fights[reach_diff]) <= 5
+        )
+    RETURN
+        DIVIDE(
+            CALCULATE(COUNTROWS(fact_fights), FightsSimilarReach, fact_fights[outcome] = 1),
+            CALCULATE(COUNTROWS(fact_fights), FightsSimilarReach),
+            0
+        ) * 100
+
+// Average Fighter Height (cm)
+Avg Fighter Height (cm) =
+    AVERAGE(dim_fighters[height_cm])
+
+// Average Fighter Reach (cm)
+Avg Fighter Reach (cm) =
+    AVERAGE(dim_fighters[reach_cm])
+
+// Average Fighter Age
+Avg Fighter Age =
+    AVERAGE(dim_fighters[age])
+
+// ══════════════════════════════════════════════════════
+// SECTION 7 — BETTING / ODDS METRICS
+// ══════════════════════════════════════════════════════
+
+// Average Opening Implied Probability for Fighter A
+Avg Opening Prob A =
+    AVERAGE(fact_odds[A_open_prob])
+
+// Average Opening Implied Probability for Fighter B
+Avg Opening Prob B =
+    AVERAGE(fact_odds[B_open_prob])
+
+// Fights where Fighter A was the Favorite (open prob >= 50%)
+Fights A Favorite =
+    CALCULATE(
+        COUNTROWS(fact_odds),
+        fact_odds[A_open_prob] >= 0.5
+    )
+
+// Fights where Fighter A was the Underdog (open prob < 50%)
+Fights A Underdog =
+    CALCULATE(
+        COUNTROWS(fact_odds),
+        fact_odds[A_open_prob] < 0.5
+    )
+
+// Win Rate when Fighter A is Favorite
+Favorite Win Rate % =
+    VAR FavFights =
+        CALCULATETABLE(
+            ADDCOLUMNS(
+                fact_odds,
+                "outcome", RELATED(fact_fights[outcome])
+            ),
+            fact_odds[A_open_prob] >= 0.5
+        )
+    RETURN
+        DIVIDE(
+            SUMX(FavFights, IF([outcome] = 1, 1, 0)),
+            COUNTROWS(FavFights),
+            0
+        ) * 100
+
+// Upset Rate: underdog (Fighter A) wins despite prob <50%
+Underdog Upset Rate % =
+    VAR UnderdogFights =
+        CALCULATETABLE(
+            ADDCOLUMNS(
+                fact_odds,
+                "outcome", RELATED(fact_fights[outcome])
+            ),
+            fact_odds[A_open_prob] < 0.5
+        )
+    RETURN
+        DIVIDE(
+            SUMX(UnderdogFights, IF([outcome] = 1, 1, 0)),
+            COUNTROWS(UnderdogFights),
+            0
+        ) * 100
+
+// Average Opening Odds Differential (A - B)
+Avg Opening Odds Diff =
+    AVERAGE(fact_odds[opening_odds_diff])
+
+// Betting Market Edge = Implied Prob vs Actual Win Rate
+Betting Market Edge % =
+    [Win Rate %] - ([Avg Opening Prob A] * 100)
+
+// ══════════════════════════════════════════════════════
+// SECTION 8 — YEAR OVER YEAR & TIME-INTELLIGENCE
+// ══════════════════════════════════════════════════════
+// NOTE: These measures require a Calendar/Date table linked to dim_events[event_date_parsed]
+// Create a Date Table: DateTable = CALENDAR(DATE(1993,1,1), DATE(2025,12,31))
+// Then add a Year column: Year = YEAR(DateTable[Date])
+
+// Fights This Year
+Fights This Year =
+    CALCULATE(
+        [Total Fights],
+        YEAR(RELATED(DateTable[Date])) = YEAR(TODAY())
+    )
+
+// Fights Previous Year
+Fights Prior Year =
+    CALCULATE(
+        [Total Fights],
+        SAMEPERIODLASTYEAR(DateTable[Date])
+    )
+
+// YoY Fight Count Growth %
+YoY Fight Growth % =
+    DIVIDE(
+        [Total Fights] - [Fights Prior Year],
+        [Fights Prior Year],
+        0
+    ) * 100
+
+// YoY Finish Rate Change
+YoY Finish Rate Change % =
+    VAR CurrentFinishRate = [Finish Rate %]
+    VAR PriorFinishRate   =
+        CALCULATE(
+            [Finish Rate %],
+            SAMEPERIODLASTYEAR(DateTable[Date])
+        )
+    RETURN
+        CurrentFinishRate - PriorFinishRate
+
+// Rolling 3-Year Finish Rate Average
+Rolling 3Yr Finish Rate % =
+    CALCULATE(
+        [Finish Rate %],
+        DATESINPERIOD(DateTable[Date], LASTDATE(DateTable[Date]), -3, YEAR)
+    )
+
+// ══════════════════════════════════════════════════════
+// SECTION 9 — WEIGHT CLASS BREAKDOWN
+// ══════════════════════════════════════════════════════
+
+// Total Fights in Currently Selected Weight Class
+Weight Class Total Fights =
+    CALCULATE(
+        [Total Fights],
+        ALLEXCEPT(dim_events, dim_events[weight_class])
+    )
+
+// KO Rate in Currently Selected Weight Class
+Weight Class KO Rate % =
+    CALCULATE(
+        [KO TKO Rate %],
+        ALLEXCEPT(dim_events, dim_events[weight_class])
+    )
+
+// Top Weight Class by Fight Volume (for label display)
+Top Weight Class =
+    MAXX(
+        TOPN(1, SUMMARIZE(dim_events, dim_events[weight_class], "FC", [Total Fights]), [FC], DESC),
+        dim_events[weight_class]
+    )
+
+// ══════════════════════════════════════════════════════
+// SECTION 10 — DYNAMIC RANKING & CONDITIONAL FORMATTING
+// ══════════════════════════════════════════════════════
+
+// Dynamic Color Coding: Finish Rate (Green if > 50%, else Red)
+Finish Rate Color =
+    IF([Finish Rate %] >= 50, "#00E676", "#FF1744")
+
+// Dynamic Color: Win Rate direction
+Win Rate Color =
+    IF([Win Rate %] >= 50, "#00E676", "#FF1744")
+
+// Dynamic Arrow Label: YoY growth
+YoY Growth Label =
+    VAR Growth = [YoY Fight Growth %]
+    RETURN
+        IF(Growth >= 0,
+            "▲ " & FORMAT(Growth, "0.0") & "% vs Last Year",
+            "▼ " & FORMAT(ABS(Growth), "0.0") & "% vs Last Year"
+        )
+
+// Rank Fighters by Total Sig Strikes (for leaderboard)
+Fighter Strike Rank =
+    RANKX(
+        ALL(dim_fighters),
+        [Total Sig Strikes Landed],
+        ,
+        DESC,
+        DENSE
+    )
+
+// KPI Status: Finish Rate vs 50% benchmark
+Finish Rate KPI =
+    SWITCH(
+        TRUE(),
+        [Finish Rate %] >= 60, 1,   -- Exceeds target
+        [Finish Rate %] >= 45, 0,   -- Meets target
+        -1                          -- Below target
+    )
+
+// ══════════════════════════════════════════════════════
+// SECTION 11 — FIGHTER PROFILE CARD MEASURES
+// ══════════════════════════════════════════════════════
+// Used in Fighter Detail Page / Tooltip Page
+
+// Selected Fighter Name (for slicer-driven display)
+Selected Fighter Name =
+    SELECTEDVALUE(dim_fighters[fighter_name], "All Fighters")
+
+// Selected Fighter's Total Fights
+Selected Fighter Total Fights =
+    CALCULATE([Total Fights],
+        TREATAS(VALUES(dim_fighters[fighter_id]),
+            fact_fights[fighter_a_id])
+    )
+    +
+    CALCULATE([Total Fights],
+        TREATAS(VALUES(dim_fighters[fighter_id]),
+            fact_fights[fighter_b_id])
+    )
+
+// Selected Fighter Wins
+Selected Fighter Wins =
+    CALCULATE([Fighter A Wins],
+        TREATAS(VALUES(dim_fighters[fighter_id]),
+            fact_fights[fighter_a_id])
+    )
+
+// Selected Fighter Win Rate %
+Selected Fighter Win Rate % =
+    DIVIDE(
+        [Selected Fighter Wins],
+        [Selected Fighter Total Fights],
+        0
+    ) * 100
+
+// Selected Fighter Sig Strike Accuracy
+Selected Fighter Strike Acc % =
+    CALCULATE(
+        [Sig Strike Accuracy %],
+        TREATAS(VALUES(dim_fighters[fighter_id]),
+            fact_fight_stats[fighter_id])
+    )
+
+// Selected Fighter Avg Control Time
+Selected Fighter Avg Control Time =
+    CALCULATE(
+        [Avg Control Time (mins)],
+        TREATAS(VALUES(dim_fighters[fighter_id]),
+            fact_fight_stats[fighter_id])
+    )
+
+// ══════════════════════════════════════════════════════
+// SECTION 12 — ADVANCED CALCULATED TABLES (use in DAX Studio or Modeling)
+// ══════════════════════════════════════════════════════
+
+// Fighter Win Summary Table (Calculated Table)
+// Use: New Table → paste formula
+Fighter Win Summary =
+ADDCOLUMNS(
+    SUMMARIZE(
+        dim_fighters,
+        dim_fighters[fighter_id],
+        dim_fighters[fighter_name],
+        dim_fighters[primary_weight_class]
+    ),
+    "Total Fights",    [Selected Fighter Total Fights],
+    "Wins",            [Selected Fighter Wins],
+    "Win Rate %",      [Selected Fighter Win Rate %],
+    "Strike Acc %",    [Selected Fighter Strike Acc %]
+)
+
+// Weight Class Summary Table (Calculated Table)
+Weight Class Summary =
+ADDCOLUMNS(
+    SUMMARIZE(
+        dim_events,
+        dim_events[weight_class]
+    ),
+    "Total Fights",    [Total Fights],
+    "Finish Rate %",   [Finish Rate %],
+    "KO Rate %",       [KO TKO Rate %],
+    "Sub Rate %",      [Submission Rate %],
+    "Decision Rate %", [Decision Rate %]
+)
+
+// ══════════════════════════════════════════════════════
+// END OF UFC DAX MEASURES LIBRARY
+// ══════════════════════════════════════════════════════
